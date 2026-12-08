@@ -2,5 +2,7 @@ yfinance>=0.2.40
 pandas>=2.0.0
 numpy>=1.26.0
 requests>=2.31.0
-tradingview-screener>=3.2,<4
 finvizfinance>=1.5,<2
+# tradingview-screener was removed here on 2026-12-07: the project was deleted
+# from PyPI (404, "from versions: none" — not a yank, so no version to pin back
+# to) and its GitHub repo is gone too. Replaced by scripts/tv_screener.py.
