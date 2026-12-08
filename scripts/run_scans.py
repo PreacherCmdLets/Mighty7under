@@ -36,10 +36,10 @@ from zoneinfo import ZoneInfo
 
 import pandas as pd
 
-try:
-    from tradingview_screener import Query, col
-except ImportError:                      # 2.x exported Column instead of col
-    from tradingview_screener import Query, Column as col
+# Vendored in scripts/tv_screener.py — the PyPI package `tradingview-screener`
+# was deleted upstream on 2026-12-02 (PyPI 404, GitHub repo gone), which broke
+# `pip install -r requirements.txt` and with it all three Python workflows.
+from tv_screener import Query, col
 
 # ── Columns ───────────────────────────────────────────────────────────────────
 
