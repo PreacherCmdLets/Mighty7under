@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2026-12-10T09:56:41.235483+00:00",
-  "updated_label": "2026-12-10 03:56 CST",
+  "updated_utc": "2026-12-11T06:05:19.227129+00:00",
+  "updated_label": "2026-12-11 00:05 CST",
   "source": "Finviz",
   "screens": [
     {
       "id": "hot_theme",
       "label": "Hot Theme",
       "group": "Themes & Squeeze",
-      "count": 0,
+      "count": 4,
       "ok": true,
       "url": "https://finviz.com/screener.ashx?v=111&f=sh_avgvol_o2000,sh_curvol_o1000,sh_float_u100,sh_insttrans_pos,sh_short_high,ta_perf_13w30o,ta_volatility_wo5&ft=4"
     },
@@ -31,7 +31,7 @@
       "id": "net_pos_inst",
       "label": "Net-Positive Institution",
       "group": "Institutional & Growth",
-      "count": 0,
+      "count": 46,
       "ok": true,
       "url": "https://finviz.com/screener.ashx?v=111&f=cap_midover,fa_salesqoq_high,fa_salesyoyttm_high,sh_avgvol_o500,sh_curvol_o2000,sh_insttrans_pos,ta_highlow20d_b5h,ta_highlow50d_b5h,ta_volatility_wo4&ft=4"
     },
@@ -39,7 +39,7 @@
       "id": "adr_weekly",
       "label": "ADR% Weekly",
       "group": "Institutional & Growth",
-      "count": 2,
+      "count": 47,
       "ok": true,
       "url": "https://finviz.com/screener.ashx?v=111&f=cap_midover,fa_salesqoq_high,fa_salesyoyttm_high,sh_avgvol_o2000,sh_curvol_o1000,sh_insttrans_pos,ta_highlow20d_a5h,ta_highlow50d_a5h,ta_volatility_wo4&ft=4"
     },
@@ -47,7 +47,7 @@
       "id": "fundies",
       "label": "Fundies",
       "group": "Institutional & Growth",
-      "count": 20,
+      "count": 11,
       "ok": true,
       "url": "https://finviz.com/screener.ashx?v=111&f=fa_epsqoq_o20,fa_roe_o20,fa_salesqoq_o20,geo_usa,sh_avgvol_o500,sh_price_o20,ta_highlow52w_b0to10h&ft=4"
     },
@@ -63,7 +63,7 @@
       "id": "bull_snorts",
       "label": "Bull Snorts",
       "group": "Momentum & Setups",
-      "count": 1,
+      "count": 12,
       "ok": true,
       "url": "https://finviz.com/screener.ashx?v=111&f=sh_avgvol_o500,sh_price_o20,sh_relvol_o3&ft=4"
     },
@@ -79,7 +79,7 @@
       "id": "doublers",
       "label": "Doublers",
       "group": "Momentum & Setups",
-      "count": 59,
+      "count": 52,
       "ok": true,
       "url": "https://finviz.com/screener.ashx?v=111&f=sh_avgvol_o500,sh_price_o20,ta_perf2_52w100o&ft=4"
     },
@@ -87,7 +87,7 @@
       "id": "new_high",
       "label": "New High",
       "group": "Momentum & Setups",
-      "count": 2,
+      "count": 9,
       "ok": true,
       "url": "https://finviz.com/screener.ashx?v=111&f=sh_avgvol_o500,sh_price_o20,ta_highlow52w_nh&ft=4"
     },
@@ -95,7 +95,7 @@
       "id": "pm_base",
       "label": "PM Base",
       "group": "Momentum & Setups",
-      "count": 0,
+      "count": 10,
       "ok": true,
       "url": "https://finviz.com/screener.ashx?v=111&f=cap_smallover,sh_avgvol_o1000,sh_curvol_o1000,sh_insttrans_pos,sh_price_o1,ta_alltime_b70h,ta_highlow50d_a15h,ta_highlow52w_b30h,ta_perf_ytddown,ta_sma200_-20to20-a,ta_volatility_wo4&ft=4"
     },
@@ -110,110 +110,116 @@
   ],
   "rows": [
     {
-      "ticker": "ATEN",
-      "name": "A10 Networks Inc",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "close": 37.79,
-      "chg": 0.0048,
-      "vol": 713.0,
-      "mcap": 2720000000.0,
-      "pe": 58.61,
-      "screens": [
-        "fundies",
-        "doublers"
-      ],
-      "hits": 2
-    },
-    {
-      "ticker": "AESI",
-      "name": "Atlas Energy Solutions Inc",
-      "sector": "Energy",
-      "industry": "Oil & Gas Equipment & Services",
-      "close": 5.82,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 729000000.0,
+      "ticker": "MBX",
+      "name": "MBX Biosciences Inc",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 82.95,
+      "chg": 0.032,
+      "vol": 2507152.0,
+      "mcap": 4120000000.0,
       "pe": null,
       "screens": [
-        "high_tight_flag",
-        "pm_hottest"
+        "bull_snorts",
+        "doublers",
+        "new_high"
       ],
-      "hits": 2
+      "hits": 3
     },
     {
-      "ticker": "BKV",
-      "name": "BKV Corp",
-      "sector": "Energy",
-      "industry": "Oil & Gas E&P",
-      "close": 11.51,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 1240000000.0,
-      "pe": 5.35,
-      "screens": [
-        "high_tight_flag",
-        "pm_hottest"
-      ],
-      "hits": 2
-    },
-    {
-      "ticker": "FOUR",
-      "name": "Shift4 Payments Inc",
+      "ticker": "CBRS",
+      "name": "Cerebras Systems Inc",
       "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "close": 41.68,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 3120000000.0,
-      "pe": 57.21,
+      "industry": "Semiconductors",
+      "close": 100.69,
+      "chg": -0.0503,
+      "vol": 6128372.0,
+      "mcap": 23090000000.0,
+      "pe": null,
       "screens": [
-        "high_tight_flag",
-        "pm_hottest"
+        "net_pos_inst",
+        "adr_weekly",
+        "ipo"
       ],
-      "hits": 2
+      "hits": 3
+    },
+    {
+      "ticker": "AXTI",
+      "name": "AXT Inc",
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment & Materials",
+      "close": 32.67,
+      "chg": -0.0563,
+      "vol": 4521262.0,
+      "mcap": 2150000000.0,
+      "pe": 72.12,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly",
+        "doublers"
+      ],
+      "hits": 3
+    },
+    {
+      "ticker": "SKHY",
+      "name": "SK Hynix Inc ADR",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "close": 124.62,
+      "chg": -0.0685,
+      "vol": 16637699.0,
+      "mcap": 856670000000.0,
+      "pe": 6.94,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly",
+        "ipo"
+      ],
+      "hits": 3
+    },
+    {
+      "ticker": "NAVN",
+      "name": "Navan Inc",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "close": 31.49,
+      "chg": -0.0694,
+      "vol": 7649443.0,
+      "mcap": 8210000000.0,
+      "pe": null,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly",
+        "doublers"
+      ],
+      "hits": 3
+    },
+    {
+      "ticker": "EQPT",
+      "name": "Equipmentshare.Com Inc",
+      "sector": "Industrials",
+      "industry": "Rental & Leasing Services",
+      "close": 16.24,
+      "chg": -0.0943,
+      "vol": 2557550.0,
+      "mcap": 4130000000.0,
+      "pe": 122.94,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly",
+        "ipo"
+      ],
+      "hits": 3
     },
     {
       "ticker": "GLUE",
       "name": "Monte Rosa Therapeutics Inc",
       "sector": "Healthcare",
       "industry": "Biotechnology",
-      "close": 9.66,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 825450000.0,
-      "pe": null,
-      "screens": [
-        "high_tight_flag",
-        "pm_hottest"
-      ],
-      "hits": 2
-    },
-    {
-      "ticker": "GRPN",
-      "name": "Groupon Inc",
-      "sector": "Communication Services",
-      "industry": "Internet Content & Information",
-      "close": 10.12,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 404860000.0,
-      "pe": null,
-      "screens": [
-        "high_tight_flag",
-        "pm_hottest"
-      ],
-      "hits": 2
-    },
-    {
-      "ticker": "HYMC",
-      "name": "Hycroft Mining Holding Corp",
-      "sector": "Basic Materials",
-      "industry": "Gold",
-      "close": 18.71,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 1740000000.0,
+      "close": 11.11,
+      "chg": 0.1501,
+      "vol": 4941044.0,
+      "mcap": 949350000.0,
       "pe": null,
       "screens": [
         "high_tight_flag",
@@ -226,10 +232,10 @@
       "name": "Icahn Enterprises L P",
       "sector": "Energy",
       "industry": "Oil & Gas Refining & Marketing",
-      "close": 2.43,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 1840000000.0,
+      "close": 2.76,
+      "chg": 0.1358,
+      "vol": 2788577.0,
+      "mcap": 2090000000.0,
       "pe": null,
       "screens": [
         "high_tight_flag",
@@ -238,14 +244,14 @@
       "hits": 2
     },
     {
-      "ticker": "METC",
-      "name": "Ramaco Resources Inc",
-      "sector": "Basic Materials",
-      "industry": "Coking Coal",
-      "close": 5.87,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 340640000.0,
+      "ticker": "GRPN",
+      "name": "Groupon Inc",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "close": 10.54,
+      "chg": 0.0415,
+      "vol": 1410379.0,
+      "mcap": 421660000.0,
       "pe": null,
       "screens": [
         "high_tight_flag",
@@ -254,82 +260,18 @@
       "hits": 2
     },
     {
-      "ticker": "UPST",
-      "name": "Upstart Holdings Inc",
-      "sector": "Financial",
-      "industry": "Credit Services",
-      "close": 17.27,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 1710000000.0,
-      "pe": 29.28,
+      "ticker": "KRMN",
+      "name": "Karman Holdings Inc",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "close": 35.34,
+      "chg": 0.037,
+      "vol": 4512317.0,
+      "mcap": 4680000000.0,
+      "pe": 92.83,
       "screens": [
-        "high_tight_flag",
-        "pm_hottest"
-      ],
-      "hits": 2
-    },
-    {
-      "ticker": "WHR",
-      "name": "Whirlpool Corp",
-      "sector": "Consumer Cyclical",
-      "industry": "Furnishings, Fixtures & Appliances",
-      "close": 22.67,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 1490000000.0,
-      "pe": null,
-      "screens": [
-        "high_tight_flag",
-        "pm_hottest"
-      ],
-      "hits": 2
-    },
-    {
-      "ticker": "CDNA",
-      "name": "Caredx Inc",
-      "sector": "Healthcare",
-      "industry": "Diagnostics & Research",
-      "close": 84.47,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 4440000000.0,
-      "pe": 35.28,
-      "screens": [
-        "fundies",
-        "doublers"
-      ],
-      "hits": 2
-    },
-    {
-      "ticker": "HNGE",
-      "name": "Hinge Health Inc",
-      "sector": "Healthcare",
-      "industry": "Health Information Services",
-      "close": 120.35,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 9780000000.0,
-      "pe": 60.62,
-      "screens": [
-        "fundies",
-        "doublers"
-      ],
-      "hits": 2
-    },
-    {
-      "ticker": "CRK",
-      "name": "Comstock Resources Inc",
-      "sector": "Energy",
-      "industry": "Oil & Gas E&P",
-      "close": 11.39,
-      "chg": -0.0021,
-      "vol": 25.0,
-      "mcap": 3340000000.0,
-      "pe": 8.03,
-      "screens": [
-        "high_tight_flag",
-        "pm_hottest"
+        "net_pos_inst",
+        "adr_weekly"
       ],
       "hits": 2
     },
@@ -338,11 +280,75 @@
       "name": "Xanadu Quantum Technologies Ltd",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "close": 2.41,
-      "chg": -0.0041,
-      "vol": 57374.0,
-      "mcap": 759970000.0,
+      "close": 2.47,
+      "chg": 0.0207,
+      "vol": 5441264.0,
+      "mcap": 778890000.0,
       "pe": null,
+      "screens": [
+        "high_tight_flag",
+        "pm_hottest"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "GKOS",
+      "name": "Glaukos Corp",
+      "sector": "Healthcare",
+      "industry": "Medical Devices",
+      "close": 254.74,
+      "chg": 0.0153,
+      "vol": 1287213.0,
+      "mcap": 15080000000.0,
+      "pe": null,
+      "screens": [
+        "gappers",
+        "doublers"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "NTSK",
+      "name": "Netskope Inc",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "close": 34.44,
+      "chg": 0.0032,
+      "vol": 9436193.0,
+      "mcap": 14350000000.0,
+      "pe": null,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "ONDS",
+      "name": "Ondas Inc",
+      "sector": "Technology",
+      "industry": "Communication Equipment",
+      "close": 4.11,
+      "chg": -0.0024,
+      "vol": 34100431.0,
+      "mcap": 2430000000.0,
+      "pe": 187.67,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "CRK",
+      "name": "Comstock Resources Inc",
+      "sector": "Energy",
+      "industry": "Oil & Gas E&P",
+      "close": 11.32,
+      "chg": -0.0079,
+      "vol": 2371776.0,
+      "mcap": 3320000000.0,
+      "pe": 7.98,
       "screens": [
         "high_tight_flag",
         "pm_hottest"
@@ -354,11 +360,11 @@
       "name": "SharkNinja Inc",
       "sector": "Consumer Cyclical",
       "industry": "Furnishings, Fixtures & Appliances",
-      "close": 247.18,
-      "chg": -0.007,
-      "vol": 405.0,
-      "mcap": 34830000000.0,
-      "pe": 41.49,
+      "close": 246.83,
+      "chg": -0.0084,
+      "vol": 1655088.0,
+      "mcap": 34780000000.0,
+      "pe": 41.43,
       "screens": [
         "fundies",
         "doublers"
@@ -366,14 +372,14 @@
       "hits": 2
     },
     {
-      "ticker": "NNE",
-      "name": "Nano Nuclear Energy Inc",
-      "sector": "Industrials",
-      "industry": "Specialty Industrial Machinery",
-      "close": 7.6,
-      "chg": -0.011,
-      "vol": 4603.0,
-      "mcap": 410030000.0,
+      "ticker": "AESI",
+      "name": "Atlas Energy Solutions Inc",
+      "sector": "Energy",
+      "industry": "Oil & Gas Equipment & Services",
+      "close": 5.75,
+      "chg": -0.012,
+      "vol": 4352553.0,
+      "mcap": 720230000.0,
       "pe": null,
       "screens": [
         "high_tight_flag",
@@ -382,15 +388,63 @@
       "hits": 2
     },
     {
-      "ticker": "MBX",
-      "name": "MBX Biosciences Inc",
+      "ticker": "REPL",
+      "name": "Replimune Group Inc",
       "sector": "Healthcare",
       "industry": "Biotechnology",
-      "close": 79.49,
-      "chg": -0.0111,
-      "vol": 1938.0,
-      "mcap": 3950000000.0,
+      "close": 24.33,
+      "chg": -0.0122,
+      "vol": 2126499.0,
+      "mcap": 2310000000.0,
       "pe": null,
+      "screens": [
+        "hot_theme",
+        "doublers"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "AFRM",
+      "name": "Affirm Holdings Inc",
+      "sector": "Financial",
+      "industry": "Credit Services",
+      "close": 61.64,
+      "chg": -0.0122,
+      "vol": 5790503.0,
+      "mcap": 20900000000.0,
+      "pe": 10.71,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "HNGE",
+      "name": "Hinge Health Inc",
+      "sector": "Healthcare",
+      "industry": "Health Information Services",
+      "close": 118.52,
+      "chg": -0.0152,
+      "vol": 938903.0,
+      "mcap": 9630000000.0,
+      "pe": 59.7,
+      "screens": [
+        "fundies",
+        "doublers"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "PRCH",
+      "name": "Porch Group Inc",
+      "sector": "Financial",
+      "industry": "Insurance - Property & Casualty",
+      "close": 23.47,
+      "chg": -0.0168,
+      "vol": 2385512.0,
+      "mcap": 2680000000.0,
+      "pe": 358.32,
       "screens": [
         "doublers",
         "new_high"
@@ -398,14 +452,270 @@
       "hits": 2
     },
     {
-      "ticker": "WYFI",
-      "name": "Whitefiber Inc",
+      "ticker": "CTRI",
+      "name": "Centuri Holdings Inc",
+      "sector": "Utilities",
+      "industry": "Utilities - Regulated Gas",
+      "close": 20.54,
+      "chg": -0.0191,
+      "vol": 2655582.0,
+      "mcap": 2070000000.0,
+      "pe": 37.38,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "LSCC",
+      "name": "Lattice Semiconductor Corp",
       "sector": "Technology",
-      "industry": "Information Technology Services",
-      "close": 8.7,
-      "chg": -0.0114,
-      "vol": 1934.0,
-      "mcap": 394000000.0,
+      "industry": "Semiconductors",
+      "close": 136.75,
+      "chg": -0.0192,
+      "vol": 3584119.0,
+      "mcap": 19450000000.0,
+      "pe": 431.93,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "ZETA",
+      "name": "Zeta Global Holdings Corp",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "close": 34.09,
+      "chg": -0.0212,
+      "vol": 3845377.0,
+      "mcap": 8710000000.0,
+      "pe": 231.59,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "RSI",
+      "name": "Rush Street Interactive Inc",
+      "sector": "Consumer Cyclical",
+      "industry": "Gambling",
+      "close": 12.79,
+      "chg": -0.0214,
+      "vol": 2615952.0,
+      "mcap": 2950000000.0,
+      "pe": 38.57,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "CLS",
+      "name": "Celestica Inc",
+      "sector": "Technology",
+      "industry": "Electronic Components",
+      "close": 198.4,
+      "chg": -0.0219,
+      "vol": 3514015.0,
+      "mcap": 25020000000.0,
+      "pe": 18.76,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "RKLB",
+      "name": "Rocket Lab Corp",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "close": 56.67,
+      "chg": -0.0239,
+      "vol": 12298085.0,
+      "mcap": 35820000000.0,
+      "pe": null,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "RDDT",
+      "name": "Reddit Inc",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "close": 93.52,
+      "chg": -0.0288,
+      "vol": 3270893.0,
+      "mcap": 18060000000.0,
+      "pe": 19.08,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "RKT",
+      "name": "Rocket Companies Inc",
+      "sector": "Financial",
+      "industry": "Mortgage Finance",
+      "close": 14.87,
+      "chg": -0.0363,
+      "vol": 39797781.0,
+      "mcap": 42200000000.0,
+      "pe": 32.45,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "LUNR",
+      "name": "Intuitive Machines Inc",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "close": 9.87,
+      "chg": -0.0371,
+      "vol": 6460726.0,
+      "mcap": 2290000000.0,
+      "pe": null,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "P",
+      "name": "Everpure Inc",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "close": 109.08,
+      "chg": -0.0371,
+      "vol": 2538324.0,
+      "mcap": 36350000000.0,
+      "pe": 126.76,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "RBRK",
+      "name": "Rubrik Inc",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "close": 105.17,
+      "chg": -0.0402,
+      "vol": 2631048.0,
+      "mcap": 22000000000.0,
+      "pe": null,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "NVT",
+      "name": "nVent Electric plc",
+      "sector": "Industrials",
+      "industry": "Electrical Equipment & Parts",
+      "close": 109.13,
+      "chg": -0.0419,
+      "vol": 3130478.0,
+      "mcap": 17640000000.0,
+      "pe": 26.41,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "FOUR",
+      "name": "Shift4 Payments Inc",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "close": 39.9,
+      "chg": -0.0427,
+      "vol": 1802362.0,
+      "mcap": 2990000000.0,
+      "pe": 54.76,
+      "screens": [
+        "high_tight_flag",
+        "pm_hottest"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "SNOW",
+      "name": "Snowflake Inc",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "close": 279.39,
+      "chg": -0.044,
+      "vol": 6974179.0,
+      "mcap": 99520000000.0,
+      "pe": null,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "QNST",
+      "name": "QuinStreet Inc",
+      "sector": "Communication Services",
+      "industry": "Advertising Agencies",
+      "close": 21.44,
+      "chg": -0.045,
+      "vol": 922264.0,
+      "mcap": 1230000000.0,
+      "pe": 13.29,
+      "screens": [
+        "fundies",
+        "new_high"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "BKV",
+      "name": "BKV Corp",
+      "sector": "Energy",
+      "industry": "Oil & Gas E&P",
+      "close": 10.99,
+      "chg": -0.0452,
+      "vol": 3031296.0,
+      "mcap": 1190000000.0,
+      "pe": 5.11,
+      "screens": [
+        "high_tight_flag",
+        "pm_hottest"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "METC",
+      "name": "Ramaco Resources Inc",
+      "sector": "Basic Materials",
+      "industry": "Coking Coal",
+      "close": 5.59,
+      "chg": -0.0477,
+      "vol": 1865889.0,
+      "mcap": 324390000.0,
       "pe": null,
       "screens": [
         "high_tight_flag",
@@ -418,14 +728,110 @@
       "name": "Fuelcell Energy Inc",
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
-      "close": 8.79,
-      "chg": -0.0131,
-      "vol": 59238.0,
-      "mcap": 703080000.0,
+      "close": 8.48,
+      "chg": -0.0483,
+      "vol": 4034941.0,
+      "mcap": 678010000.0,
       "pe": null,
       "screens": [
         "high_tight_flag",
         "pm_hottest"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "UPST",
+      "name": "Upstart Holdings Inc",
+      "sector": "Financial",
+      "industry": "Credit Services",
+      "close": 16.41,
+      "chg": -0.0498,
+      "vol": 3447397.0,
+      "mcap": 1620000000.0,
+      "pe": 27.82,
+      "screens": [
+        "high_tight_flag",
+        "pm_hottest"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "SOFI",
+      "name": "SoFi Technologies Inc",
+      "sector": "Financial",
+      "industry": "Credit Services",
+      "close": 12.65,
+      "chg": -0.051,
+      "vol": 63303666.0,
+      "mcap": 16420000000.0,
+      "pe": 23.28,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "SHOP",
+      "name": "Shopify Inc",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "close": 146.2,
+      "chg": -0.0511,
+      "vol": 9631564.0,
+      "mcap": 188090000000.0,
+      "pe": 89.19,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "CLOV",
+      "name": "Clover Health Investments Corp",
+      "sector": "Healthcare",
+      "industry": "Healthcare Plans",
+      "close": 3.83,
+      "chg": -0.052,
+      "vol": 3205240.0,
+      "mcap": 2050000000.0,
+      "pe": 202.65,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "WYFI",
+      "name": "Whitefiber Inc",
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "close": 8.34,
+      "chg": -0.0523,
+      "vol": 1505890.0,
+      "mcap": 377700000.0,
+      "pe": null,
+      "screens": [
+        "high_tight_flag",
+        "pm_hottest"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "MXL",
+      "name": "MaxLinear Inc",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "close": 42.42,
+      "chg": -0.0552,
+      "vol": 1606374.0,
+      "mcap": 3860000000.0,
+      "pe": null,
+      "screens": [
+        "adr_weekly",
+        "doublers"
       ],
       "hits": 2
     },
@@ -434,10 +840,10 @@
       "name": "Wolfspeed Inc",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "close": 19.01,
-      "chg": -0.0301,
-      "vol": 25001.0,
-      "mcap": 1020000000.0,
+      "close": 18.49,
+      "chg": -0.0566,
+      "vol": 1576855.0,
+      "mcap": 990720000.0,
       "pe": null,
       "screens": [
         "high_tight_flag",
@@ -446,18 +852,242 @@
       "hits": 2
     },
     {
-      "ticker": "SKHY",
-      "name": "SK Hynix Inc ADR",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "close": 129.54,
-      "chg": -0.0318,
-      "vol": 1045963.0,
-      "mcap": 890490000000.0,
-      "pe": 7.21,
+      "ticker": "ALM",
+      "name": "Almonty Industries Inc",
+      "sector": "Basic Materials",
+      "industry": "Other Industrial Metals & Mining",
+      "close": 7.27,
+      "chg": -0.0607,
+      "vol": 4248274.0,
+      "mcap": 2070000000.0,
+      "pe": 26.66,
       "screens": [
-        "adr_weekly",
-        "ipo"
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology Holdings Plc",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "close": 504.57,
+      "chg": -0.062,
+      "vol": 4048252.0,
+      "mcap": 115830000000.0,
+      "pe": 26.51,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "MP",
+      "name": "MP Materials Corp",
+      "sector": "Basic Materials",
+      "industry": "Other Industrial Metals & Mining",
+      "close": 36.29,
+      "chg": -0.063,
+      "vol": 6857781.0,
+      "mcap": 6470000000.0,
+      "pe": null,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "TTMI",
+      "name": "TTM Technologies Inc",
+      "sector": "Technology",
+      "industry": "Electronic Components",
+      "close": 59.75,
+      "chg": -0.0633,
+      "vol": 2196105.0,
+      "mcap": 6300000000.0,
+      "pe": 23.88,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "VIAV",
+      "name": "Viavi Solutions Inc",
+      "sector": "Technology",
+      "industry": "Communication Equipment",
+      "close": 30.3,
+      "chg": -0.0665,
+      "vol": 4772691.0,
+      "mcap": 7450000000.0,
+      "pe": 136.73,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "BMNR",
+      "name": "BitMine Immersion Technologies Inc",
+      "sector": "Financial",
+      "industry": "Capital Markets",
+      "close": 11.65,
+      "chg": -0.068,
+      "vol": 44031938.0,
+      "mcap": 7300000000.0,
+      "pe": null,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "AAOI",
+      "name": "Applied Optoelectronics Inc",
+      "sector": "Technology",
+      "industry": "Communication Equipment",
+      "close": 34.46,
+      "chg": -0.0692,
+      "vol": 7543587.0,
+      "mcap": 3130000000.0,
+      "pe": null,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "QXO",
+      "name": "QXO Inc",
+      "sector": "Industrials",
+      "industry": "Industrial Distribution",
+      "close": 11.6,
+      "chg": -0.0705,
+      "vol": 14932172.0,
+      "mcap": 12060000000.0,
+      "pe": null,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "AG",
+      "name": "First Majestic Silver Corp",
+      "sector": "Basic Materials",
+      "industry": "Silver",
+      "close": 12.07,
+      "chg": -0.0723,
+      "vol": 12071468.0,
+      "mcap": 5950000000.0,
+      "pe": 15.23,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "EQX",
+      "name": "Equinox Gold Corp",
+      "sector": "Basic Materials",
+      "industry": "Gold",
+      "close": 9.45,
+      "chg": -0.0771,
+      "vol": 11401117.0,
+      "mcap": 11300000000.0,
+      "pe": 11.41,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "CDE",
+      "name": "Coeur Mining Inc",
+      "sector": "Basic Materials",
+      "industry": "Gold",
+      "close": 12.59,
+      "chg": -0.0783,
+      "vol": 24656073.0,
+      "mcap": 12870000000.0,
+      "pe": 13.83,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "NNE",
+      "name": "Nano Nuclear Energy Inc",
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "close": 7.01,
+      "chg": -0.0872,
+      "vol": 2263916.0,
+      "mcap": 378410000.0,
+      "pe": null,
+      "screens": [
+        "high_tight_flag",
+        "pm_hottest"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "WHR",
+      "name": "Whirlpool Corp",
+      "sector": "Consumer Cyclical",
+      "industry": "Furnishings, Fixtures & Appliances",
+      "close": 20.49,
+      "chg": -0.0962,
+      "vol": 5914831.0,
+      "mcap": 1350000000.0,
+      "pe": null,
+      "screens": [
+        "high_tight_flag",
+        "pm_hottest"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "HYMC",
+      "name": "Hycroft Mining Holding Corp",
+      "sector": "Basic Materials",
+      "industry": "Gold",
+      "close": 16.89,
+      "chg": -0.0973,
+      "vol": 2107996.0,
+      "mcap": 1570000000.0,
+      "pe": null,
+      "screens": [
+        "high_tight_flag",
+        "pm_hottest"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "SBSW",
+      "name": "Sibanye Stillwater Limited ADR",
+      "sector": "Basic Materials",
+      "industry": "Other Precious Metals & Mining",
+      "close": 7.99,
+      "chg": -0.1132,
+      "vol": 8927143.0,
+      "mcap": 5650000000.0,
+      "pe": 6.56,
+      "screens": [
+        "net_pos_inst",
+        "adr_weekly"
       ],
       "hits": 2
     },
@@ -466,10 +1096,10 @@
       "name": "ERock Inc",
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "close": 7.32,
-      "chg": -0.0431,
-      "vol": 1262.0,
-      "mcap": 1610000000.0,
+      "close": 6.49,
+      "chg": -0.1516,
+      "vol": 7184813.0,
+      "mcap": 1420000000.0,
       "pe": null,
       "screens": [
         "high_tight_flag",
@@ -478,32 +1108,17 @@
       "hits": 2
     },
     {
-      "ticker": "MSTZ",
-      "name": "T-Rex 2X Inverse MSTR Daily Target ETF",
-      "sector": null,
-      "industry": null,
-      "close": 9.22,
-      "chg": 0.1055,
-      "vol": 1097182.0,
-      "mcap": null,
+      "ticker": "MATW",
+      "name": "Matthews International Corp",
+      "sector": "Industrials",
+      "industry": "Conglomerates",
+      "close": 20.68,
+      "chg": 0.2258,
+      "vol": 2304356.0,
+      "mcap": 645490000.0,
       "pe": null,
       "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "BTCZ",
-      "name": "T-Rex 2X Inverse Bitcoin Daily Target ETF",
-      "sector": null,
-      "industry": null,
-      "close": 7.81,
-      "chg": 0.1,
-      "vol": 128905.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
+        "gappers"
       ],
       "hits": 1
     },
@@ -512,9 +1127,9 @@
       "name": "MicroSectors Gold Miners -3X Inverse Leveraged ETNs",
       "sector": null,
       "industry": null,
-      "close": 20.45,
-      "chg": 0.0851,
-      "vol": 82210.0,
+      "close": 22.77,
+      "chg": 0.208,
+      "vol": 1742007.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -523,13 +1138,13 @@
       "hits": 1
     },
     {
-      "ticker": "CRCD",
-      "name": "T-REX 2X Inverse CRCL Daily Target ETF",
+      "ticker": "MSTZ",
+      "name": "T-Rex 2X Inverse MSTR Daily Target ETF",
       "sector": null,
       "industry": null,
-      "close": 5.04,
-      "chg": 0.0726,
-      "vol": 42153.0,
+      "close": 9.72,
+      "chg": 0.1655,
+      "vol": 15353568.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -538,13 +1153,73 @@
       "hits": 1
     },
     {
-      "ticker": "IREZ",
-      "name": "Tradr 2X Short IREN Daily ETF",
+      "ticker": "NCPL",
+      "name": "Netcapital Inc",
+      "sector": "Financial",
+      "industry": "Capital Markets",
+      "close": 0.76,
+      "chg": 0.1574,
+      "vol": 3523050.0,
+      "mcap": 6150000.0,
+      "pe": null,
+      "screens": [
+        "hot_theme"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "VKTX",
+      "name": "Viking Therapeutics Inc",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 40.39,
+      "chg": 0.1557,
+      "vol": 17479482.0,
+      "mcap": 5150000000.0,
+      "pe": null,
+      "screens": [
+        "bull_snorts"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "BMNZ",
+      "name": "Defiance Daily Target 2X Short BMNR ETF",
       "sector": null,
       "industry": null,
-      "close": 27.69,
-      "chg": 0.0669,
-      "vol": 22319.0,
+      "close": 13.98,
+      "chg": 0.144,
+      "vol": 1324099.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "BEZ",
+      "name": "Tradr 2X Short BE Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 4.54,
+      "chg": 0.1407,
+      "vol": 5229383.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AAOZ",
+      "name": "Tradr 2X Short AAOI Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 42.08,
+      "chg": 0.1396,
+      "vol": 292598.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -557,39 +1232,9 @@
       "name": "Defiance Daily Target 2X Short AMD ETF",
       "sector": null,
       "industry": null,
-      "close": 10.47,
-      "chg": 0.0576,
-      "vol": 56342.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MUZ",
-      "name": "Defiance Daily Target 2X Short MU ETF",
-      "sector": null,
-      "industry": null,
-      "close": 7.75,
-      "chg": 0.0559,
-      "vol": 1216033.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "GLL",
-      "name": "ProShares UltraShort Gold -2x Shares",
-      "sector": null,
-      "industry": null,
-      "close": 29.96,
-      "chg": 0.0512,
-      "vol": 134760.0,
+      "close": 11.26,
+      "chg": 0.1374,
+      "vol": 3405527.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -602,9 +1247,9 @@
       "name": "T-REX 2X Inverse CRWV Daily Target ETF",
       "sector": null,
       "industry": null,
-      "close": 3.7,
-      "chg": 0.0507,
-      "vol": 855910.0,
+      "close": 3.97,
+      "chg": 0.1278,
+      "vol": 19447350.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -613,28 +1258,13 @@
       "hits": 1
     },
     {
-      "ticker": "BIRK",
-      "name": "Birkenstock Holding Plc",
-      "sector": "Consumer Cyclical",
-      "industry": "Footwear & Accessories",
-      "close": 33.97,
-      "chg": 0.0453,
-      "vol": 8507.0,
-      "mcap": 6040000000.0,
-      "pe": 15.88,
-      "screens": [
-        "gappers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AAOZ",
-      "name": "Tradr 2X Short AAOI Daily ETF",
+      "ticker": "CRCD",
+      "name": "T-REX 2X Inverse CRCL Daily Target ETF",
       "sector": null,
       "industry": null,
-      "close": 38.4,
-      "chg": 0.0401,
-      "vol": 16627.0,
+      "close": 5.27,
+      "chg": 0.1213,
+      "vol": 905639.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -643,28 +1273,13 @@
       "hits": 1
     },
     {
-      "ticker": "HOG",
-      "name": "Harley-Davidson Inc",
-      "sector": "Consumer Cyclical",
-      "industry": "Recreational Vehicles",
-      "close": 33.0,
-      "chg": 0.0367,
-      "vol": 370.0,
-      "mcap": 3330000000.0,
-      "pe": null,
-      "screens": [
-        "gappers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "BEZ",
-      "name": "Tradr 2X Short BE Daily ETF",
+      "ticker": "BTCZ",
+      "name": "T-Rex 2X Inverse Bitcoin Daily Target ETF",
       "sector": null,
       "industry": null,
-      "close": 4.12,
-      "chg": 0.0354,
-      "vol": 236364.0,
+      "close": 7.92,
+      "chg": 0.1155,
+      "vol": 9070873.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -673,13 +1288,13 @@
       "hits": 1
     },
     {
-      "ticker": "AVL",
-      "name": "Direxion Daily AVGO Bull 2X ETF",
+      "ticker": "BOIL",
+      "name": "ProShares Ultra Bloomberg Natural Gas 2x Shares",
       "sector": null,
       "industry": null,
-      "close": 26.54,
-      "chg": 0.0275,
-      "vol": 129711.0,
+      "close": 20.86,
+      "chg": 0.1066,
+      "vol": 8572704.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -688,13 +1303,13 @@
       "hits": 1
     },
     {
-      "ticker": "MUD",
-      "name": "Direxion Daily MU Bear 1X ETF",
+      "ticker": "LITZ",
+      "name": "Tradr 2X Short LITE Daily ETF",
       "sector": null,
       "industry": null,
-      "close": 11.13,
-      "chg": 0.0268,
-      "vol": 233514.0,
+      "close": 32.15,
+      "chg": 0.0961,
+      "vol": 211370.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -703,13 +1318,43 @@
       "hits": 1
     },
     {
-      "ticker": "KOLD",
-      "name": "ProShares UltraShort Bloomberg Natural Gas -2x Shares",
+      "ticker": "GLL",
+      "name": "ProShares UltraShort Gold -2x Shares",
       "sector": null,
       "industry": null,
-      "close": 26.96,
-      "chg": 0.0247,
-      "vol": 180489.0,
+      "close": 31.06,
+      "chg": 0.0898,
+      "vol": 2783239.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "FAZ",
+      "name": "Direxion Financial Bear 3X ETF",
+      "sector": null,
+      "industry": null,
+      "close": 36.48,
+      "chg": 0.0835,
+      "vol": 2402023.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "IREZ",
+      "name": "Tradr 2X Short IREN Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 28.01,
+      "chg": 0.0794,
+      "vol": 591698.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -722,9 +1367,9 @@
       "name": "Direxion Daily S&P Biotech Bear 3X ETF",
       "sector": null,
       "industry": null,
-      "close": 5.91,
-      "chg": 0.0243,
-      "vol": 96719.0,
+      "close": 6.2,
+      "chg": 0.0745,
+      "vol": 34050654.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -733,28 +1378,13 @@
       "hits": 1
     },
     {
-      "ticker": "AGLT",
-      "name": "Agility Robotics Inc",
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "close": 9.89,
-      "chg": 0.0175,
-      "vol": 12693.0,
-      "mcap": 2390000000.0,
-      "pe": null,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ANUU",
-      "name": "Leverage Shares 2X Long Anthropic Daily ETF",
+      "ticker": "DXD",
+      "name": "ProShares UltraShort Dow 30-2X Shares",
       "sector": null,
       "industry": null,
-      "close": 25.45,
-      "chg": 0.0118,
-      "vol": 73974.0,
+      "close": 38.73,
+      "chg": 0.0628,
+      "vol": 245874.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -763,77 +1393,32 @@
       "hits": 1
     },
     {
-      "ticker": "FRO",
-      "name": "Frontline Plc",
-      "sector": "Energy",
-      "industry": "Oil & Gas Midstream",
-      "close": 49.28,
-      "chg": 0.0114,
-      "vol": 16143.0,
-      "mcap": 10970000000.0,
-      "pe": 5.26,
+      "ticker": "OXM",
+      "name": "Oxford Industries Inc",
+      "sector": "Consumer Cyclical",
+      "industry": "Apparel Manufacturing",
+      "close": 22.99,
+      "chg": 0.0575,
+      "vol": 3037983.0,
+      "mcap": 344350000.0,
+      "pe": 10.66,
       "screens": [
-        "doublers"
+        "bull_snorts"
       ],
       "hits": 1
     },
     {
-      "ticker": "LOFF",
-      "name": "Direxion Daily SpaceX Bull 2X ETF",
+      "ticker": "ANTY",
+      "name": "ProShares UltraShort Anthropic",
       "sector": null,
       "industry": null,
-      "close": 12.78,
-      "chg": 0.0103,
-      "vol": 38926.0,
+      "close": 12.1,
+      "chg": 0.0503,
+      "vol": 763138.0,
       "mcap": null,
       "pe": null,
       "screens": [
         "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ECO",
-      "name": "Okeanis Eco Tankers Corp",
-      "sector": "Industrials",
-      "industry": "Marine Shipping",
-      "close": 86.95,
-      "chg": 0.0095,
-      "vol": 2801.0,
-      "mcap": 3330000000.0,
-      "pe": 4.93,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ANT",
-      "name": "Anthropic PBC",
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "close": 119.22,
-      "chg": 0.0063,
-      "vol": 1236091.0,
-      "mcap": 1593570000000.0,
-      "pe": null,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "DNTH",
-      "name": "Dianthus Therapeutics Inc",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "close": 98.58,
-      "chg": 0.005,
-      "vol": 22.0,
-      "mcap": 5550000000.0,
-      "pe": null,
-      "screens": [
-        "doublers"
       ],
       "hits": 1
     },
@@ -842,9 +1427,9 @@
       "name": "Tradr 2X Short Anthropic Daily ETF",
       "sector": null,
       "industry": null,
-      "close": 11.6,
-      "chg": 0.0043,
-      "vol": 130435.0,
+      "close": 12.09,
+      "chg": 0.0468,
+      "vol": 1606723.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -853,28 +1438,13 @@
       "hits": 1
     },
     {
-      "ticker": "FRVO",
-      "name": "Fervo Energy Co",
-      "sector": "Utilities",
-      "industry": "Utilities - Renewable",
-      "close": 12.88,
-      "chg": 0.0039,
-      "vol": 4472.0,
-      "mcap": 3800000000.0,
-      "pe": null,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ANTO",
-      "name": "Direxion Daily Anthropic Bull 2X ETF",
+      "ticker": "AVL",
+      "name": "Direxion Daily AVGO Bull 2X ETF",
       "sector": null,
       "industry": null,
-      "close": 25.28,
-      "chg": 0.0032,
-      "vol": 64797.0,
+      "close": 27.01,
+      "chg": 0.0457,
+      "vol": 3237510.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -883,602 +1453,122 @@
       "hits": 1
     },
     {
-      "ticker": "VIRT",
-      "name": "Virtu Financial Inc",
-      "sector": "Financial",
-      "industry": "Capital Markets",
-      "close": 62.74,
-      "chg": 0.0024,
-      "vol": 37.0,
-      "mcap": 9740000000.0,
-      "pe": 9.2,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "GCT",
-      "name": "GigaCloud Technology Inc",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "close": 71.0,
-      "chg": 0.0007,
-      "vol": 89.0,
-      "mcap": 2530000000.0,
-      "pe": 15.29,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "XNCR",
-      "name": "Xencor Inc",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "close": 40.15,
-      "chg": 0.0002,
-      "vol": 408.0,
-      "mcap": 3010000000.0,
+      "ticker": "ANTQ",
+      "name": "Defiance 2X ANT Short Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 9.65,
+      "chg": 0.0441,
+      "vol": 909506.0,
+      "mcap": null,
       "pe": null,
       "screens": [
-        "doublers"
+        "liquid_etfs"
       ],
       "hits": 1
     },
     {
-      "ticker": "ALSN",
-      "name": "Allison Transmission Holdings Inc",
-      "sector": "Consumer Cyclical",
-      "industry": "Auto Parts",
-      "close": 129.62,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 10650000000.0,
-      "pe": 18.6,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "BAM",
-      "name": "Brookfield Asset Management Ltd",
-      "sector": "Financial",
-      "industry": "Asset Management",
-      "close": 53.43,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 85370000000.0,
-      "pe": 18.24,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "CNK",
-      "name": "Cinemark Holdings Inc",
-      "sector": "Communication Services",
-      "industry": "Entertainment",
-      "close": 39.38,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 4560000000.0,
-      "pe": 16.09,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "CRBG",
-      "name": "Corebridge Financial Inc",
-      "sector": "Financial",
-      "industry": "Asset Management",
-      "close": 33.87,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 14850000000.0,
-      "pe": 7.19,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "EXPD",
-      "name": "Expeditors International Of Washington Inc",
-      "sector": "Industrials",
-      "industry": "Integrated Freight & Logistics",
-      "close": 203.9,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 26330000000.0,
-      "pe": 25.88,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "LTC",
-      "name": "LTC Properties Inc",
-      "sector": "Real Estate",
-      "industry": "REIT - Healthcare Facilities",
-      "close": 42.96,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 2410000000.0,
-      "pe": 4.5,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "PTGX",
-      "name": "Protagonist Therapeutics Inc",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "close": 149.34,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 9750000000.0,
-      "pe": 31.63,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "QNST",
-      "name": "QuinStreet Inc",
-      "sector": "Communication Services",
-      "industry": "Advertising Agencies",
-      "close": 22.45,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 1290000000.0,
-      "pe": 13.92,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "SLDE",
-      "name": "Slide Insurance Holdings Inc",
-      "sector": "Financial",
-      "industry": "Insurance - Property & Casualty",
-      "close": 25.34,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 2970000000.0,
-      "pe": 5.76,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "TRGP",
-      "name": "Targa Resources Corp",
-      "sector": "Energy",
-      "industry": "Oil & Gas Midstream",
-      "close": 312.59,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 67040000000.0,
-      "pe": 27.62,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ACCV",
-      "name": "Accelevation Holdings Corp",
-      "sector": "Industrials",
-      "industry": "Electrical Equipment & Parts",
-      "close": 11.12,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 2500000000.0,
+      "ticker": "ANS",
+      "name": "GraniteShares 2x Short Anthropic Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 12.08,
+      "chg": 0.0423,
+      "vol": 914444.0,
+      "mcap": null,
       "pe": null,
       "screens": [
-        "ipo"
+        "liquid_etfs"
       ],
       "hits": 1
     },
     {
-      "ticker": "ARXS",
-      "name": "Arxis Inc",
-      "sector": "Industrials",
-      "industry": "Aerospace & Defense",
-      "close": 53.03,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 22840000000.0,
+      "ticker": "ANTD",
+      "name": "Direxion Daily Anthropic Bear 2X ETF",
+      "sector": null,
+      "industry": null,
+      "close": 7.29,
+      "chg": 0.0414,
+      "vol": 16565840.0,
+      "mcap": null,
       "pe": null,
       "screens": [
-        "ipo"
+        "liquid_etfs"
       ],
       "hits": 1
     },
     {
-      "ticker": "CSQR",
-      "name": "Csquare Inc",
-      "sector": "Technology",
-      "industry": "Information Technology Services",
-      "close": 16.32,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 2720000000.0,
+      "ticker": "ANDD",
+      "name": "Leverage Shares 2X Short Anthropic Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 7.26,
+      "chg": 0.0386,
+      "vol": 15444226.0,
+      "mcap": null,
       "pe": null,
       "screens": [
-        "ipo"
+        "liquid_etfs"
       ],
       "hits": 1
     },
     {
-      "ticker": "DPC",
-      "name": "DPC Holdings PLC",
-      "sector": "Industrials",
-      "industry": "Aerospace & Defense",
-      "close": 33.57,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 5020000000.0,
+      "ticker": "DRIP",
+      "name": "Direxion Daily S&P Oil & Gas Exp. & Prod. Bear 2X ETF",
+      "sector": null,
+      "industry": null,
+      "close": 41.96,
+      "chg": 0.0378,
+      "vol": 756466.0,
+      "mcap": null,
       "pe": null,
       "screens": [
-        "ipo"
+        "liquid_etfs"
       ],
       "hits": 1
     },
     {
-      "ticker": "EQPT",
-      "name": "Equipmentshare.Com Inc",
-      "sector": "Industrials",
-      "industry": "Rental & Leasing Services",
-      "close": 17.93,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 4560000000.0,
-      "pe": 135.73,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "FDXF",
-      "name": "FedEx Freight Holding Company Inc",
-      "sector": "Industrials",
-      "industry": "Integrated Freight & Logistics",
-      "close": 123.12,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 18410000000.0,
+      "ticker": "MSFD",
+      "name": "Direxion Daily MSFT Bear 1X ETF",
+      "sector": null,
+      "industry": null,
+      "close": 11.46,
+      "chg": 0.0362,
+      "vol": 1863389.0,
+      "mcap": null,
       "pe": null,
       "screens": [
-        "ipo"
+        "liquid_etfs"
       ],
       "hits": 1
     },
     {
-      "ticker": "HONA",
-      "name": "Honeywell Aerospace Inc",
-      "sector": "Industrials",
-      "industry": "Aerospace & Defense",
-      "close": 171.39,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 54340000000.0,
-      "pe": 28.62,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "INIO",
-      "name": "Innio NV",
-      "sector": "Industrials",
-      "industry": "Specialty Industrial Machinery",
-      "close": 14.63,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 10970000000.0,
-      "pe": 115.11,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "JAN",
-      "name": "Janus Living Inc",
-      "sector": "Real Estate",
-      "industry": "REIT - Residential",
-      "close": 34.94,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 11760000000.0,
+      "ticker": "ERY",
+      "name": "Direxion Daily Energy Bear 2X ETF",
+      "sector": null,
+      "industry": null,
+      "close": 9.25,
+      "chg": 0.0324,
+      "vol": 32883578.0,
+      "mcap": null,
       "pe": null,
       "screens": [
-        "ipo"
+        "liquid_etfs"
       ],
       "hits": 1
     },
     {
-      "ticker": "JMKE",
-      "name": "Jersey Mike's Subs Inc",
-      "sector": "Consumer Cyclical",
-      "industry": "Restaurants",
-      "close": 19.68,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 6250000000.0,
+      "ticker": "ANSS",
+      "name": "Leverage Shares 1X Short Anthropic Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 10.83,
+      "chg": 0.0227,
+      "vol": 1917687.0,
+      "mcap": null,
       "pe": null,
       "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "LFTO",
-      "name": "Liftoff Mobile Inc",
-      "sector": "Communication Services",
-      "industry": "Advertising Agencies",
-      "close": 26.65,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 4520000000.0,
-      "pe": 35.36,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "LIFE",
-      "name": "Ethos Technologies Inc",
-      "sector": "Financial",
-      "industry": "Insurance Brokers",
-      "close": 36.24,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 2360000000.0,
-      "pe": null,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MAIR",
-      "name": "Madison Air Solutions Corp",
-      "sector": "Industrials",
-      "industry": "Building Products & Equipment",
-      "close": 25.93,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 15350000000.0,
-      "pe": null,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MBGL",
-      "name": "Mobility Global Inc",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "close": 24.58,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 7250000000.0,
-      "pe": 41.23,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MDA",
-      "name": "MDA Space Ltd",
-      "sector": "Industrials",
-      "industry": "Aerospace & Defense",
-      "close": 31.9,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 5170000000.0,
-      "pe": 55.42,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MDLN",
-      "name": "Medline Inc",
-      "sector": "Healthcare",
-      "industry": "Medical Instruments & Supplies",
-      "close": 41.0,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 53940000000.0,
-      "pe": 61.29,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MMED",
-      "name": "MiniMed Group Inc",
-      "sector": "Healthcare",
-      "industry": "Medical Instruments & Supplies",
-      "close": 19.72,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 5550000000.0,
-      "pe": null,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MWH",
-      "name": "SOLV Energy Inc",
-      "sector": "Utilities",
-      "industry": "Utilities - Renewable",
-      "close": 28.4,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 5760000000.0,
-      "pe": 48.29,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "PBLS",
-      "name": "Parabilis Medicines Inc",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "close": 34.91,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 4370000000.0,
-      "pe": null,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ACHC",
-      "name": "Acadia Healthcare Company Inc",
-      "sector": "Healthcare",
-      "industry": "Medical Care Facilities",
-      "close": 34.06,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 3170000000.0,
-      "pe": null,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ADPT",
-      "name": "Adaptive Biotechnologies Corp",
-      "sector": "Healthcare",
-      "industry": "Diagnostics & Research",
-      "close": 31.41,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 5080000000.0,
-      "pe": null,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AMLX",
-      "name": "Amylyx Pharmaceuticals Inc",
-      "sector": "Healthcare",
-      "industry": "Drug Manufacturers - Specialty & Generic",
-      "close": 31.67,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 4070000000.0,
-      "pe": null,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AMN",
-      "name": "AMN Healthcare Services Inc",
-      "sector": "Healthcare",
-      "industry": "Medical Care Facilities",
-      "close": 34.32,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 1320000000.0,
-      "pe": 12.46,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ANRO",
-      "name": "Alto Neuroscience Inc",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "close": 29.52,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 1180000000.0,
-      "pe": null,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ATI",
-      "name": "ATI Inc",
-      "sector": "Industrials",
-      "industry": "Metal Fabrication",
-      "close": 210.19,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 28550000000.0,
-      "pe": 52.43,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "BAND",
-      "name": "Bandwidth Inc",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "close": 39.55,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 1280000000.0,
-      "pe": null,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "CAKE",
-      "name": "Cheesecake Factory Inc",
-      "sector": "Consumer Cyclical",
-      "industry": "Restaurants",
-      "close": 101.93,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 5080000000.0,
-      "pe": 24.16,
-      "screens": [
-        "doublers"
+        "liquid_etfs"
       ],
       "hits": 1
     },
@@ -1487,55 +1577,85 @@
       "name": "Cracker Barrel Old Country Store Inc",
       "sector": "Consumer Cyclical",
       "industry": "Restaurants",
-      "close": 67.43,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 1510000000.0,
-      "pe": 22.27,
+      "close": 68.83,
+      "chg": 0.0208,
+      "vol": 1031493.0,
+      "mcap": 1540000000.0,
+      "pe": 22.74,
       "screens": [
         "doublers"
       ],
       "hits": 1
     },
     {
-      "ticker": "CON",
-      "name": "Concentra Group Holdings Parent Inc",
+      "ticker": "ACHC",
+      "name": "Acadia Healthcare Company Inc",
       "sector": "Healthcare",
       "industry": "Medical Care Facilities",
-      "close": 44.04,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 5570000000.0,
-      "pe": 26.58,
+      "close": 34.67,
+      "chg": 0.0179,
+      "vol": 1435361.0,
+      "mcap": 3220000000.0,
+      "pe": null,
       "screens": [
         "doublers"
       ],
       "hits": 1
     },
     {
-      "ticker": "DCTH",
-      "name": "Delcath Systems Inc",
+      "ticker": "CNK",
+      "name": "Cinemark Holdings Inc",
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "close": 40.07,
+      "chg": 0.0175,
+      "vol": 1499847.0,
+      "mcap": 4640000000.0,
+      "pe": 16.37,
+      "screens": [
+        "fundies"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "LOFF",
+      "name": "Direxion Daily SpaceX Bull 2X ETF",
+      "sector": null,
+      "industry": null,
+      "close": 12.85,
+      "chg": 0.0158,
+      "vol": 2150528.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "KOD",
+      "name": "Kodiak Sciences Inc",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 116.82,
+      "chg": 0.0155,
+      "vol": 565380.0,
+      "mcap": 7640000000.0,
+      "pe": null,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AXGN",
+      "name": "Axogen Inc",
       "sector": "Healthcare",
       "industry": "Medical Devices",
-      "close": 20.4,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 709680000.0,
-      "pe": 131.7,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "DFTX",
-      "name": "Definium Therapeutics Inc",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "close": 33.1,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 4530000000.0,
+      "close": 61.0,
+      "chg": 0.0135,
+      "vol": 1162659.0,
+      "mcap": 3640000000.0,
       "pe": null,
       "screens": [
         "doublers"
@@ -1543,59 +1663,89 @@
       "hits": 1
     },
     {
-      "ticker": "ELVN",
-      "name": "Enliven Therapeutics Inc",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "close": 50.61,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 3720000000.0,
-      "pe": null,
+      "ticker": "UNFI",
+      "name": "United Natural Foods Inc",
+      "sector": "Consumer Defensive",
+      "industry": "Food Distribution",
+      "close": 56.28,
+      "chg": 0.0122,
+      "vol": 1113193.0,
+      "mcap": 3380000000.0,
+      "pe": 25.33,
       "screens": [
-        "doublers"
+        "new_high"
       ],
       "hits": 1
     },
     {
-      "ticker": "ETON",
-      "name": "Eton Pharmaceuticals Inc",
-      "sector": "Healthcare",
-      "industry": "Drug Manufacturers - Specialty & Generic",
-      "close": 62.86,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 1810000000.0,
-      "pe": 41.64,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "GEO",
-      "name": "Geo Group Inc",
+      "ticker": "MOD",
+      "name": "Modexus Solutions Inc",
       "sector": "Industrials",
-      "industry": "Security & Protection Services",
-      "close": 34.31,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 4540000000.0,
-      "pe": 27.45,
+      "industry": "Building Products & Equipment",
+      "close": 253.0,
+      "chg": 0.008,
+      "vol": 8976112.0,
+      "mcap": 13460000000.0,
+      "pe": 106.09,
       "screens": [
-        "doublers"
+        "bull_snorts"
       ],
       "hits": 1
     },
     {
-      "ticker": "GKOS",
-      "name": "Glaukos Corp",
+      "ticker": "APPX",
+      "name": "Tradr 2X Long APP Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 20.81,
+      "chg": 0.0068,
+      "vol": 496865.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "RYTM",
+      "name": "Rhythm Pharmaceuticals Inc",
       "sector": "Healthcare",
-      "industry": "Medical Devices",
-      "close": 250.89,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 14850000000.0,
+      "industry": "Biotechnology",
+      "close": 123.32,
+      "chg": 0.0048,
+      "vol": 730320.0,
+      "mcap": 8550000000.0,
+      "pe": null,
+      "screens": [
+        "new_high"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "LTC",
+      "name": "LTC Properties Inc",
+      "sector": "Real Estate",
+      "industry": "REIT - Healthcare Facilities",
+      "close": 43.04,
+      "chg": 0.0019,
+      "vol": 678207.0,
+      "mcap": 2420000000.0,
+      "pe": 4.5,
+      "screens": [
+        "fundies"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "PUBM",
+      "name": "PubMatic Inc",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "close": 22.85,
+      "chg": 0.0004,
+      "vol": 495867.0,
+      "mcap": 1050000000.0,
       "pe": null,
       "screens": [
         "doublers"
@@ -1618,29 +1768,284 @@
       "hits": 1
     },
     {
-      "ticker": "KNSA",
-      "name": "Kiniksa Pharmaceuticals International Plc",
+      "ticker": "AQST",
+      "name": "Aquestive Therapeutics Inc",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
-      "close": 110.89,
+      "close": 4.0,
       "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 8710000000.0,
-      "pe": 84.6,
+      "vol": 2434506.0,
+      "mcap": 502750000.0,
+      "pe": null,
+      "screens": [
+        "pm_base"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "INSW",
+      "name": "International Seaways Inc",
+      "sector": "Energy",
+      "industry": "Oil & Gas Midstream",
+      "close": 104.74,
+      "chg": -0.0003,
+      "vol": 744831.0,
+      "mcap": 5360000000.0,
+      "pe": 4.96,
       "screens": [
         "doublers"
       ],
       "hits": 1
     },
     {
-      "ticker": "KOD",
-      "name": "Kodiak Sciences Inc",
+      "ticker": "LIND",
+      "name": "Lindblad Expeditions Holdings Inc",
+      "sector": "Consumer Cyclical",
+      "industry": "Travel Services",
+      "close": 40.38,
+      "chg": -0.0007,
+      "vol": 2757111.0,
+      "mcap": 2650000000.0,
+      "pe": null,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "EPD",
+      "name": "Enterprise Products Partners L P",
+      "sector": "Energy",
+      "industry": "Oil & Gas Midstream",
+      "close": 36.93,
+      "chg": -0.0008,
+      "vol": 2536399.0,
+      "mcap": 79640000000.0,
+      "pe": 12.27,
+      "screens": [
+        "fundies"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "GEO",
+      "name": "Geo Group Inc",
+      "sector": "Industrials",
+      "industry": "Security & Protection Services",
+      "close": 34.27,
+      "chg": -0.0012,
+      "vol": 1143125.0,
+      "mcap": 4540000000.0,
+      "pe": 27.42,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "UPBD",
+      "name": "Upbound Group Inc",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "close": 30.62,
+      "chg": -0.0013,
+      "vol": 1229256.0,
+      "mcap": 1790000000.0,
+      "pe": 16.15,
+      "screens": [
+        "new_high"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CON",
+      "name": "Concentra Group Holdings Parent Inc",
+      "sector": "Healthcare",
+      "industry": "Medical Care Facilities",
+      "close": 43.89,
+      "chg": -0.0034,
+      "vol": 746688.0,
+      "mcap": 5550000000.0,
+      "pe": 26.49,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "LQDA",
+      "name": "Liquidia Corp",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "close": 63.78,
+      "chg": -0.0048,
+      "vol": 1497919.0,
+      "mcap": 5750000000.0,
+      "pe": null,
+      "screens": [
+        "adr_weekly"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "XNCR",
+      "name": "Xencor Inc",
       "sector": "Healthcare",
       "industry": "Biotechnology",
-      "close": 115.04,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 7520000000.0,
+      "close": 39.94,
+      "chg": -0.005,
+      "vol": 993481.0,
+      "mcap": 3000000000.0,
+      "pe": null,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "VG",
+      "name": "Venture Global Inc",
+      "sector": "Energy",
+      "industry": "Oil & Gas Midstream",
+      "close": 11.4,
+      "chg": -0.0052,
+      "vol": 10846227.0,
+      "mcap": 28700000000.0,
+      "pe": 5.42,
+      "screens": [
+        "net_pos_inst"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "S",
+      "name": "SentinelOne Inc",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "close": 31.92,
+      "chg": -0.0059,
+      "vol": 10088580.0,
+      "mcap": 11070000000.0,
+      "pe": null,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ECO",
+      "name": "Okeanis Eco Tankers Corp",
+      "sector": "Industrials",
+      "industry": "Marine Shipping",
+      "close": 85.57,
+      "chg": -0.0065,
+      "vol": 362868.0,
+      "mcap": 3280000000.0,
+      "pe": 4.85,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CAKE",
+      "name": "Cheesecake Factory Inc",
+      "sector": "Consumer Cyclical",
+      "industry": "Restaurants",
+      "close": 101.25,
+      "chg": -0.0067,
+      "vol": 1032496.0,
+      "mcap": 5050000000.0,
+      "pe": 24.0,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "MGNI",
+      "name": "Magnite Inc",
+      "sector": "Communication Services",
+      "industry": "Advertising Agencies",
+      "close": 30.94,
+      "chg": -0.0071,
+      "vol": 2574844.0,
+      "mcap": 4440000000.0,
+      "pe": 26.08,
+      "screens": [
+        "new_high"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "METU",
+      "name": "Direxion Daily META Bull 2X ETF",
+      "sector": null,
+      "industry": null,
+      "close": 23.21,
+      "chg": -0.0073,
+      "vol": 2142513.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "PBF",
+      "name": "PBF Energy Inc",
+      "sector": "Energy",
+      "industry": "Oil & Gas Refining & Marketing",
+      "close": 59.56,
+      "chg": -0.0075,
+      "vol": 1868240.0,
+      "mcap": 7230000000.0,
+      "pe": 2.66,
+      "screens": [
+        "adr_weekly"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "IRDM",
+      "name": "Iridium Communications Inc",
+      "sector": "Communication Services",
+      "industry": "Telecom Services",
+      "close": 45.93,
+      "chg": -0.0078,
+      "vol": 512670.0,
+      "mcap": 4880000000.0,
+      "pe": 30.41,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "FWONK",
+      "name": "Liberty Media Corp",
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "close": 111.7,
+      "chg": -0.0083,
+      "vol": 4053354.0,
+      "mcap": 27930000000.0,
+      "pe": 51.12,
+      "screens": [
+        "new_high"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ORKA",
+      "name": "Oruka Therapeutics Inc",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 94.72,
+      "chg": -0.0092,
+      "vol": 953851.0,
+      "mcap": 6420000000.0,
       "pe": null,
       "screens": [
         "doublers"
@@ -1652,70 +2057,145 @@
       "name": "Dorian LPG Ltd",
       "sector": "Energy",
       "industry": "Oil & Gas Midstream",
-      "close": 51.45,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 2210000000.0,
-      "pe": 4.59,
+      "close": 50.95,
+      "chg": -0.0097,
+      "vol": 303621.0,
+      "mcap": 2190000000.0,
+      "pe": 4.54,
       "screens": [
         "doublers"
       ],
       "hits": 1
     },
     {
-      "ticker": "NAVN",
-      "name": "Navan Inc",
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "close": 33.84,
-      "chg": 0.0,
-      "vol": 1282.0,
-      "mcap": 8820000000.0,
-      "pe": null,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ORKA",
-      "name": "Oruka Therapeutics Inc",
+      "ticker": "PBLS",
+      "name": "Parabilis Medicines Inc",
       "sector": "Healthcare",
       "industry": "Biotechnology",
-      "close": 95.6,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 6480000000.0,
+      "close": 34.41,
+      "chg": -0.0143,
+      "vol": 1261908.0,
+      "mcap": 4310000000.0,
       "pe": null,
       "screens": [
-        "doublers"
+        "ipo"
       ],
       "hits": 1
     },
     {
-      "ticker": "PUBM",
-      "name": "PubMatic Inc",
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "close": 22.84,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 1050000000.0,
+      "ticker": "COHX",
+      "name": "Tradr 2X Long COHR Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 11.42,
+      "chg": -0.0147,
+      "vol": 2526735.0,
+      "mcap": null,
       "pe": null,
       "screens": [
-        "doublers"
+        "liquid_etfs"
       ],
       "hits": 1
     },
     {
-      "ticker": "REPL",
-      "name": "Replimune Group Inc",
+      "ticker": "JAN",
+      "name": "Janus Living Inc",
+      "sector": "Real Estate",
+      "industry": "REIT - Residential",
+      "close": 34.41,
+      "chg": -0.0152,
+      "vol": 2974353.0,
+      "mcap": 11580000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "VNO",
+      "name": "Vornado Realty Trust",
+      "sector": "Real Estate",
+      "industry": "REIT - Diversified",
+      "close": 35.77,
+      "chg": -0.0154,
+      "vol": 5716539.0,
+      "mcap": 7280000000.0,
+      "pe": null,
+      "screens": [
+        "bull_snorts"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ARXS",
+      "name": "Arxis Inc",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "close": 52.2,
+      "chg": -0.0157,
+      "vol": 2060510.0,
+      "mcap": 22480000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "TRGP",
+      "name": "Targa Resources Corp",
+      "sector": "Energy",
+      "industry": "Oil & Gas Midstream",
+      "close": 307.6,
+      "chg": -0.016,
+      "vol": 1062764.0,
+      "mcap": 65970000000.0,
+      "pe": 27.18,
+      "screens": [
+        "fundies"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "EXPD",
+      "name": "Expeditors International Of Washington Inc",
+      "sector": "Industrials",
+      "industry": "Integrated Freight & Logistics",
+      "close": 200.59,
+      "chg": -0.0162,
+      "vol": 890379.0,
+      "mcap": 25900000000.0,
+      "pe": 25.46,
+      "screens": [
+        "fundies"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "SNAP",
+      "name": "Snap Inc",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "close": 5.24,
+      "chg": -0.0169,
+      "vol": 26658518.0,
+      "mcap": 9050000000.0,
+      "pe": null,
+      "screens": [
+        "pm_base"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "TNGX",
+      "name": "Tango Therapeutics Inc",
       "sector": "Healthcare",
       "industry": "Biotechnology",
-      "close": 24.63,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 2330000000.0,
+      "close": 27.03,
+      "chg": -0.0178,
+      "vol": 1740335.0,
+      "mcap": 4580000000.0,
       "pe": null,
       "screens": [
         "doublers"
@@ -1723,29 +2203,179 @@
       "hits": 1
     },
     {
-      "ticker": "RNG",
-      "name": "RingCentral Inc",
+      "ticker": "MOS",
+      "name": "Mosaic Company",
+      "sector": "Basic Materials",
+      "industry": "Agricultural Inputs",
+      "close": 20.69,
+      "chg": -0.018,
+      "vol": 6745621.0,
+      "mcap": 6580000000.0,
+      "pe": null,
+      "screens": [
+        "pm_base"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "MDA",
+      "name": "MDA Space Ltd",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "close": 31.32,
+      "chg": -0.0182,
+      "vol": 2595631.0,
+      "mcap": 5080000000.0,
+      "pe": 54.41,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ATEN",
+      "name": "A10 Networks Inc",
       "sector": "Technology",
-      "industry": "Software - Application",
-      "close": 75.01,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 6340000000.0,
-      "pe": 10.0,
+      "industry": "Software - Infrastructure",
+      "close": 36.92,
+      "chg": -0.0183,
+      "vol": 1284878.0,
+      "mcap": 2660000000.0,
+      "pe": 57.26,
+      "screens": [
+        "fundies"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "FRO",
+      "name": "Frontline Plc",
+      "sector": "Energy",
+      "industry": "Oil & Gas Midstream",
+      "close": 47.84,
+      "chg": -0.0183,
+      "vol": 2007475.0,
+      "mcap": 10650000000.0,
+      "pe": 5.1,
       "screens": [
         "doublers"
       ],
       "hits": 1
     },
     {
-      "ticker": "ROIV",
-      "name": "Roivant Sciences Ltd",
+      "ticker": "ETON",
+      "name": "Eton Pharmaceuticals Inc",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "close": 61.69,
+      "chg": -0.0186,
+      "vol": 616770.0,
+      "mcap": 1780000000.0,
+      "pe": 40.87,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ANT",
+      "name": "Anthropic PBC",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "close": 116.2,
+      "chg": -0.0192,
+      "vol": 83773392.0,
+      "mcap": 1553200000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe Inc",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "close": 204.01,
+      "chg": -0.0196,
+      "vol": 15635402.0,
+      "mcap": 79400000000.0,
+      "pe": 11.16,
+      "screens": [
+        "bull_snorts"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "MMED",
+      "name": "MiniMed Group Inc",
+      "sector": "Healthcare",
+      "industry": "Medical Instruments & Supplies",
+      "close": 19.33,
+      "chg": -0.0198,
+      "vol": 2740890.0,
+      "mcap": 5440000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AVS",
+      "name": "Direxion Daily AVGO Bear 1X ETF",
+      "sector": null,
+      "industry": null,
+      "close": 8.4,
+      "chg": -0.0198,
+      "vol": 18827664.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "LIFE",
+      "name": "Ethos Technologies Inc",
+      "sector": "Financial",
+      "industry": "Insurance Brokers",
+      "close": 35.51,
+      "chg": -0.0201,
+      "vol": 1362697.0,
+      "mcap": 2310000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CHWY",
+      "name": "Chewy Inc",
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "close": 25.78,
+      "chg": -0.0227,
+      "vol": 18028313.0,
+      "mcap": 10360000000.0,
+      "pe": 36.44,
+      "screens": [
+        "pm_base"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ELVN",
+      "name": "Enliven Therapeutics Inc",
       "sector": "Healthcare",
       "industry": "Biotechnology",
-      "close": 45.8,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 33180000000.0,
+      "close": 49.44,
+      "chg": -0.0231,
+      "vol": 742248.0,
+      "mcap": 3640000000.0,
       "pe": null,
       "screens": [
         "doublers"
@@ -1757,10 +2387,10 @@
       "name": "Revolution Medicines Inc",
       "sector": "Healthcare",
       "industry": "Biotechnology",
-      "close": 185.34,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 40090000000.0,
+      "close": 181.04,
+      "chg": -0.0232,
+      "vol": 1436460.0,
+      "mcap": 39160000000.0,
       "pe": null,
       "screens": [
         "doublers"
@@ -1768,662 +2398,32 @@
       "hits": 1
     },
     {
-      "ticker": "RXO",
-      "name": "RXO Inc",
-      "sector": "Industrials",
-      "industry": "Trucking",
-      "close": 29.52,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 4870000000.0,
-      "pe": null,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "SYRE",
-      "name": "Spyre Therapeutics Inc",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "close": 101.76,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 9660000000.0,
-      "pe": null,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "TENB",
-      "name": "Tenable Holdings Inc",
+      "ticker": "SAIL",
+      "name": "Sailpoint Inc",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "close": 55.29,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 5780000000.0,
-      "pe": 404.46,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "TGTX",
-      "name": "TG Therapeutics Inc",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "close": 69.73,
-      "chg": 0.0,
-      "vol": 119.0,
-      "mcap": 10540000000.0,
-      "pe": 103.56,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "TNGX",
-      "name": "Tango Therapeutics Inc",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "close": 27.52,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 4660000000.0,
+      "close": 23.38,
+      "chg": -0.0234,
+      "vol": 8617179.0,
+      "mcap": 13350000000.0,
       "pe": null,
       "screens": [
-        "doublers"
+        "hot_theme"
       ],
       "hits": 1
     },
     {
-      "ticker": "TWST",
-      "name": "Twist Bioscience Corp",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "close": 110.51,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 7530000000.0,
-      "pe": null,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "TXG",
-      "name": "10x Genomics Inc",
-      "sector": "Healthcare",
-      "industry": "Medical Devices",
-      "close": 63.43,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 8340000000.0,
-      "pe": null,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "VOR",
-      "name": "Vor Biopharma Inc",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "close": 23.93,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": 1470000000.0,
-      "pe": 0.65,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MGNI",
-      "name": "Magnite Inc",
+      "ticker": "LFTO",
+      "name": "Liftoff Mobile Inc",
       "sector": "Communication Services",
       "industry": "Advertising Agencies",
-      "close": 31.16,
-      "chg": 0.0,
-      "vol": 15892.0,
-      "mcap": 4470000000.0,
-      "pe": 26.26,
-      "screens": [
-        "new_high"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ANS",
-      "name": "GraniteShares 2x Short Anthropic Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 11.59,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ANTY",
-      "name": "ProShares UltraShort Anthropic",
-      "sector": null,
-      "industry": null,
-      "close": 11.52,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ARKG",
-      "name": "ARK Genomic Revolution ETF",
-      "sector": null,
-      "industry": null,
-      "close": 44.74,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ARMG",
-      "name": "Leverage Shares 2X Long ARM Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 5.15,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "BMNZ",
-      "name": "Defiance Daily Target 2X Short BMNR ETF",
-      "sector": null,
-      "industry": null,
-      "close": 12.22,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "CIFU",
-      "name": "T-REX 2X Long CIFR Daily Target ETF",
-      "sector": null,
-      "industry": null,
-      "close": 1.29,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "CRMG",
-      "name": "Leverage Shares 2X Long CRM Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 4.24,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "DRIP",
-      "name": "Direxion Daily S&P Oil & Gas Exp. & Prod. Bear 2X ETF",
-      "sector": null,
-      "industry": null,
-      "close": 40.43,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "DRN",
-      "name": "Direxion Daily Real Estate Bull 3X ETF",
-      "sector": null,
-      "industry": null,
-      "close": 10.1,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ETHE",
-      "name": "Grayscale Ethereum Staking ETF",
-      "sector": null,
-      "industry": null,
-      "close": 12.02,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "EUV",
-      "name": "Corgi Lithography & Semiconductor Photonics ETF",
-      "sector": null,
-      "industry": null,
-      "close": 17.63,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "FAZ",
-      "name": "Direxion Financial Bear 3X ETF",
-      "sector": null,
-      "industry": null,
-      "close": 33.67,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "FETH",
-      "name": "Fidelity Ethereum Fund",
-      "sector": null,
-      "industry": null,
-      "close": 14.99,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "GSOL",
-      "name": "Grayscale Solana Staking ETF",
-      "sector": null,
-      "industry": null,
-      "close": 4.68,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "LITZ",
-      "name": "Tradr 2X Short LITE Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 29.33,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "LUNL",
-      "name": "Defiance Daily Target 2X Long LUNR ETF",
-      "sector": null,
-      "industry": null,
-      "close": 1.25,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "LYTE",
-      "name": "Roundhill Photonics & Optics ETF",
-      "sector": null,
-      "industry": null,
-      "close": 14.97,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MSBT",
-      "name": "Morgan Stanley Bitcoin Trust",
-      "sector": null,
-      "industry": null,
-      "close": 14.37,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MSOS",
-      "name": "AdvisorShares Pure US Cannabis ETF",
-      "sector": null,
-      "industry": null,
-      "close": 3.45,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MSOX",
-      "name": "AdvisorShares MSOS 2x Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 1.28,
-      "chg": 0.0,
-      "vol": 0.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "PRCH",
-      "name": "Porch Group Inc",
-      "sector": "Financial",
-      "industry": "Insurance - Property & Casualty",
-      "close": 23.86,
-      "chg": -0.0004,
-      "vol": 3140.0,
-      "mcap": 2730000000.0,
-      "pe": 364.27,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "EOG",
-      "name": "EOG Resources Inc",
-      "sector": "Energy",
-      "industry": "Oil & Gas E&P",
-      "close": 150.0,
-      "chg": -0.0007,
-      "vol": 18.0,
-      "mcap": 77770000000.0,
-      "pe": 9.69,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "SEZL",
-      "name": "Sezzle Inc",
-      "sector": "Financial",
-      "industry": "Credit Services",
-      "close": 146.0,
-      "chg": -0.0012,
-      "vol": 97.0,
-      "mcap": 4930000000.0,
-      "pe": 27.93,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "LIND",
-      "name": "Lindblad Expeditions Holdings Inc",
-      "sector": "Consumer Cyclical",
-      "industry": "Travel Services",
-      "close": 40.33,
-      "chg": -0.002,
-      "vol": 152.0,
-      "mcap": 2650000000.0,
-      "pe": null,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "INSW",
-      "name": "International Seaways Inc",
-      "sector": "Energy",
-      "industry": "Oil & Gas Midstream",
-      "close": 104.51,
-      "chg": -0.0025,
-      "vol": 822.0,
-      "mcap": 5350000000.0,
-      "pe": 4.94,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "TOST",
-      "name": "Toast Inc",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "close": 35.0,
-      "chg": -0.0026,
-      "vol": 1577.0,
-      "mcap": 20330000000.0,
-      "pe": 38.58,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "BIDU",
-      "name": "Baidu Inc ADR",
-      "sector": "Communication Services",
-      "industry": "Internet Content & Information",
-      "close": 63.9,
-      "chg": -0.0031,
-      "vol": 468469.0,
-      "mcap": 20840000000.0,
-      "pe": 18.86,
-      "screens": [
-        "bull_snorts"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "EPD",
-      "name": "Enterprise Products Partners L P",
-      "sector": "Energy",
-      "industry": "Oil & Gas Midstream",
-      "close": 36.8,
-      "chg": -0.0043,
-      "vol": 4.0,
-      "mcap": 79360000000.0,
-      "pe": 12.23,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ANSS",
-      "name": "Leverage Shares 1X Short Anthropic Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 10.54,
-      "chg": -0.0048,
-      "vol": 288902.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "IRDM",
-      "name": "Iridium Communications Inc",
-      "sector": "Communication Services",
-      "industry": "Telecom Services",
-      "close": 46.05,
-      "chg": -0.0052,
-      "vol": 409.0,
-      "mcap": 4890000000.0,
-      "pe": 30.49,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "BUG",
-      "name": "Global X Cybersecurity ETF",
-      "sector": null,
-      "industry": null,
-      "close": 55.33,
-      "chg": -0.0079,
-      "vol": 29311.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "BSP",
-      "name": "Bending Spoons S.p.A",
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "close": 41.19,
-      "chg": -0.0082,
-      "vol": 5078.0,
-      "mcap": 27050000000.0,
-      "pe": null,
+      "close": 26.0,
+      "chg": -0.0244,
+      "vol": 1975515.0,
+      "mcap": 4410000000.0,
+      "pe": 34.5,
       "screens": [
         "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "CIBR",
-      "name": "First Trust NASDAQ Cybersecurity ETF",
-      "sector": null,
-      "industry": null,
-      "close": 108.61,
-      "chg": -0.0089,
-      "vol": 6326.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "S",
-      "name": "SentinelOne Inc",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "close": 31.82,
-      "chg": -0.009,
-      "vol": 26399.0,
-      "mcap": 11040000000.0,
-      "pe": null,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ANTQ",
-      "name": "Defiance 2X ANT Short Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 9.14,
-      "chg": -0.0111,
-      "vol": 73859.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
       ],
       "hits": 1
     },
@@ -2432,399 +2432,24 @@
       "name": "Fortinet Inc",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "close": 173.8,
-      "chg": -0.0114,
-      "vol": 15643.0,
-      "mcap": 127690000000.0,
-      "pe": 56.59,
+      "close": 171.39,
+      "chg": -0.0251,
+      "vol": 6171511.0,
+      "mcap": 125920000000.0,
+      "pe": 55.8,
       "screens": [
         "doublers"
       ],
       "hits": 1
     },
     {
-      "ticker": "ANTD",
-      "name": "Direxion Daily Anthropic Bear 2X ETF",
+      "ticker": "FETH",
+      "name": "Fidelity Ethereum Fund",
       "sector": null,
       "industry": null,
-      "close": 6.92,
-      "chg": -0.0114,
-      "vol": 1223799.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "IGV",
-      "name": "iShares Expanded Tech-Software Sector ETF",
-      "sector": null,
-      "industry": null,
-      "close": 99.99,
-      "chg": -0.0122,
-      "vol": 7706.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "OKTA",
-      "name": "Okta Inc",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "close": 206.0,
-      "chg": -0.0123,
-      "vol": 8935.0,
-      "mcap": 36040000000.0,
-      "pe": 98.94,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "OCTV",
-      "name": "Octave Intelligence Plc",
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "close": 21.39,
-      "chg": -0.0129,
-      "vol": 7086.0,
-      "mcap": 5740000000.0,
-      "pe": null,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks Inc",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "close": 449.95,
-      "chg": -0.013,
-      "vol": 54089.0,
-      "mcap": 369410000000.0,
-      "pe": 729.73,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AVS",
-      "name": "Direxion Daily AVGO Bear 1X ETF",
-      "sector": null,
-      "industry": null,
-      "close": 8.45,
-      "chg": -0.014,
-      "vol": 52532.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "DELL",
-      "name": "Dell Technologies Inc",
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "close": 349.0,
-      "chg": -0.0142,
-      "vol": 87875.0,
-      "mcap": 218460000000.0,
-      "pe": 14.68,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "CSCO",
-      "name": "Cisco Systems Inc",
-      "sector": "Technology",
-      "industry": "Communication Equipment",
-      "close": 118.81,
-      "chg": -0.0146,
-      "vol": 59770.0,
-      "mcap": 468400000000.0,
-      "pe": 31.62,
-      "screens": [
-        "fundies"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "GGLL",
-      "name": "Direxion Daily GOOGL Bull 2X ETF",
-      "sector": null,
-      "industry": null,
-      "close": 62.25,
-      "chg": -0.0152,
-      "vol": 66114.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ANDD",
-      "name": "Leverage Shares 2X Short Anthropic Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 6.88,
-      "chg": -0.0157,
-      "vol": 529990.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MSFU",
-      "name": "Direxion Daily MSFT Bull 2X ETF",
-      "sector": null,
-      "industry": null,
-      "close": 28.05,
-      "chg": -0.0178,
-      "vol": 141738.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "DLLL",
-      "name": "GraniteShares 2x Long DELL Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 10.9,
-      "chg": -0.0198,
-      "vol": 50873.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "FPS",
-      "name": "Forgent Power Solutions Inc",
-      "sector": "Industrials",
-      "industry": "Electrical Equipment & Parts",
-      "close": 22.1,
-      "chg": -0.02,
-      "vol": 28813.0,
-      "mcap": 6730000000.0,
-      "pe": 53.64,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "METU",
-      "name": "Direxion Daily META Bull 2X ETF",
-      "sector": null,
-      "industry": null,
-      "close": 22.91,
-      "chg": -0.0201,
-      "vol": 44307.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MRNA",
-      "name": "Moderna Inc",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "close": 245.02,
-      "chg": -0.0213,
-      "vol": 50309.0,
-      "mcap": 99140000000.0,
-      "pe": null,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "NAIL",
-      "name": "Direxion Daily Homebuilders & Supplies Bull 3X ETF",
-      "sector": null,
-      "industry": null,
-      "close": 32.2,
-      "chg": -0.0222,
-      "vol": 1504.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "XE",
-      "name": "X-Energy Inc",
-      "sector": "Industrials",
-      "industry": "Specialty Industrial Machinery",
-      "close": 7.7,
-      "chg": -0.0228,
-      "vol": 37103.0,
-      "mcap": 3130000000.0,
-      "pe": null,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AXTI",
-      "name": "AXT Inc",
-      "sector": "Technology",
-      "industry": "Semiconductor Equipment & Materials",
-      "close": 33.79,
-      "chg": -0.024,
-      "vol": 271180.0,
-      "mcap": 2220000000.0,
-      "pe": 74.59,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "CBRS",
-      "name": "Cerebras Systems Inc",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "close": 103.41,
-      "chg": -0.0246,
-      "vol": 72666.0,
-      "mcap": 23710000000.0,
-      "pe": null,
-      "screens": [
-        "ipo"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron Technology Inc",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "close": 718.65,
-      "chg": -0.0276,
-      "vol": 1040304.0,
-      "mcap": 920540000000.0,
-      "pe": 9.68,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "DRAM",
-      "name": "Roundhill Memory ETF",
-      "sector": null,
-      "industry": null,
-      "close": 40.92,
-      "chg": -0.0276,
-      "vol": 1475159.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "FNGU",
-      "name": "MicroSectors FANG+ 3X Leveraged ETNs",
-      "sector": null,
-      "industry": null,
-      "close": 19.8,
-      "chg": -0.0285,
-      "vol": 17335.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "GDX",
-      "name": "VanEck Gold Miners ETF",
-      "sector": null,
-      "industry": null,
-      "close": 81.87,
-      "chg": -0.0285,
-      "vol": 330736.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ETHA",
-      "name": "iShares Ethereum Trust ETF",
-      "sector": null,
-      "industry": null,
-      "close": 33.02,
-      "chg": -0.0288,
-      "vol": 204753.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "BOIL",
-      "name": "ProShares Ultra Bloomberg Natural Gas 2x Shares",
-      "sector": null,
-      "industry": null,
-      "close": 18.3,
-      "chg": -0.0292,
-      "vol": 105042.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "COHX",
-      "name": "Tradr 2X Long COHR Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 11.25,
-      "chg": -0.0293,
-      "vol": 125414.0,
+      "close": 14.6,
+      "chg": -0.0263,
+      "vol": 11452527.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -2837,9 +2462,9 @@
       "name": "Grayscale Ethereum Staking Mini ETF",
       "sector": null,
       "industry": null,
-      "close": 13.92,
-      "chg": -0.0293,
-      "vol": 140499.0,
+      "close": 13.96,
+      "chg": -0.0265,
+      "vol": 4108892.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -2848,28 +2473,388 @@
       "hits": 1
     },
     {
-      "ticker": "MXL",
-      "name": "MaxLinear Inc",
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "sector": null,
+      "industry": null,
+      "close": 33.1,
+      "chg": -0.0265,
+      "vol": 9794738.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ETHE",
+      "name": "Grayscale Ethereum Staking ETF",
+      "sector": null,
+      "industry": null,
+      "close": 11.7,
+      "chg": -0.0266,
+      "vol": 2128245.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "OCGN",
+      "name": "Ocugen Inc",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 1.09,
+      "chg": -0.0268,
+      "vol": 5193804.0,
+      "mcap": 369840000.0,
+      "pe": null,
+      "screens": [
+        "pm_base"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "FLY",
+      "name": "Firefly Aerospace Inc",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "close": 20.41,
+      "chg": -0.0281,
+      "vol": 1856782.0,
+      "mcap": 3510000000.0,
+      "pe": null,
+      "screens": [
+        "adr_weekly"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "SYRE",
+      "name": "Spyre Therapeutics Inc",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 98.85,
+      "chg": -0.0286,
+      "vol": 568397.0,
+      "mcap": 9390000000.0,
+      "pe": null,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ACCV",
+      "name": "Accelevation Holdings Corp",
+      "sector": "Industrials",
+      "industry": "Electrical Equipment & Parts",
+      "close": 10.8,
+      "chg": -0.0288,
+      "vol": 978607.0,
+      "mcap": 2430000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "VOR",
+      "name": "Vor Biopharma Inc",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 23.24,
+      "chg": -0.0288,
+      "vol": 1098119.0,
+      "mcap": 1430000000.0,
+      "pe": 0.63,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "MDLN",
+      "name": "Medline Inc",
+      "sector": "Healthcare",
+      "industry": "Medical Instruments & Supplies",
+      "close": 39.78,
+      "chg": -0.0298,
+      "vol": 7924525.0,
+      "mcap": 52340000000.0,
+      "pe": 59.46,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "MBGL",
+      "name": "Mobility Global Inc",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "close": 23.84,
+      "chg": -0.0301,
+      "vol": 3877105.0,
+      "mcap": 7030000000.0,
+      "pe": 39.99,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "JETS",
+      "name": "U.S. Global Jets ETF",
+      "sector": null,
+      "industry": null,
+      "close": 27.26,
+      "chg": -0.0302,
+      "vol": 2453290.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "U",
+      "name": "Unity Software Inc",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "close": 52.49,
+      "chg": -0.0307,
+      "vol": 9070133.0,
+      "mcap": 23300000000.0,
+      "pe": null,
+      "screens": [
+        "new_high"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CIBR",
+      "name": "First Trust NASDAQ Cybersecurity ETF",
+      "sector": null,
+      "industry": null,
+      "close": 106.21,
+      "chg": -0.0308,
+      "vol": 2803743.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "GCT",
+      "name": "GigaCloud Technology Inc",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "close": 68.76,
+      "chg": -0.0309,
+      "vol": 330529.0,
+      "mcap": 2450000000.0,
+      "pe": 14.8,
+      "screens": [
+        "fundies"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "TGTX",
+      "name": "TG Therapeutics Inc",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 67.52,
+      "chg": -0.0317,
+      "vol": 1349191.0,
+      "mcap": 10210000000.0,
+      "pe": 100.28,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "BUG",
+      "name": "Global X Cybersecurity ETF",
+      "sector": null,
+      "industry": null,
+      "close": 53.93,
+      "chg": -0.033,
+      "vol": 4263684.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "SARO",
+      "name": "StandardAero Inc",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "close": 28.63,
+      "chg": -0.0334,
+      "vol": 14470945.0,
+      "mcap": 9400000000.0,
+      "pe": 27.32,
+      "screens": [
+        "bull_snorts"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "DPC",
+      "name": "DPC Holdings PLC",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "close": 32.42,
+      "chg": -0.0343,
+      "vol": 1077240.0,
+      "mcap": 4840000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "IGV",
+      "name": "iShares Expanded Tech-Software Sector ETF",
+      "sector": null,
+      "industry": null,
+      "close": 97.73,
+      "chg": -0.0346,
+      "vol": 7868632.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "JMKE",
+      "name": "Jersey Mike's Subs Inc",
+      "sector": "Consumer Cyclical",
+      "industry": "Restaurants",
+      "close": 18.97,
+      "chg": -0.0361,
+      "vol": 1969034.0,
+      "mcap": 6020000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks Inc",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "close": 439.12,
+      "chg": -0.0367,
+      "vol": 6663279.0,
+      "mcap": 360520000000.0,
+      "pe": 712.16,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "DNTH",
+      "name": "Dianthus Therapeutics Inc",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 94.45,
+      "chg": -0.0371,
+      "vol": 1561150.0,
+      "mcap": 5320000000.0,
+      "pe": null,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "MAIR",
+      "name": "Madison Air Solutions Corp",
+      "sector": "Industrials",
+      "industry": "Building Products & Equipment",
+      "close": 24.95,
+      "chg": -0.0378,
+      "vol": 3507540.0,
+      "mcap": 14770000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology Inc",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "close": 43.5,
-      "chg": -0.0312,
-      "vol": 25703.0,
-      "mcap": 3960000000.0,
-      "pe": null,
+      "close": 709.77,
+      "chg": -0.0397,
+      "vol": 46846338.0,
+      "mcap": 909170000000.0,
+      "pe": 9.56,
       "screens": [
         "doublers"
       ],
       "hits": 1
     },
     {
-      "ticker": "GDXJ",
-      "name": "VanEck Junior Gold Miners ETF",
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "close": 180.87,
+      "chg": -0.04,
+      "vol": 17906118.0,
+      "mcap": 435810000000.0,
+      "pe": 126.77,
+      "screens": [
+        "adr_weekly"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CHTR",
+      "name": "Charter Communications Inc",
+      "sector": "Communication Services",
+      "industry": "Telecom Services",
+      "close": 174.56,
+      "chg": -0.0412,
+      "vol": 2382404.0,
+      "mcap": 22510000000.0,
+      "pe": 18.07,
+      "screens": [
+        "pm_base"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ADBG",
+      "name": "Leverage Shares 2X Long ADBE Daily ETF",
       "sector": null,
       "industry": null,
-      "close": 99.05,
-      "chg": -0.032,
-      "vol": 22881.0,
+      "close": 2.54,
+      "chg": -0.0415,
+      "vol": 3701130.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -2878,28 +2863,343 @@
       "hits": 1
     },
     {
-      "ticker": "SNDK",
-      "name": "Sandisk Corp",
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "close": 90.23,
-      "chg": -0.0341,
-      "vol": 3279737.0,
-      "mcap": 102710000000.0,
-      "pe": 5.79,
+      "ticker": "ULCC",
+      "name": "Frontier Group Holdings Inc",
+      "sector": "Industrials",
+      "industry": "Airlines",
+      "close": 8.05,
+      "chg": -0.0417,
+      "vol": 2515280.0,
+      "mcap": 1850000000.0,
+      "pe": null,
+      "screens": [
+        "hot_theme"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "XE",
+      "name": "X-Energy Inc",
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "close": 7.55,
+      "chg": -0.0419,
+      "vol": 7115972.0,
+      "mcap": 3070000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "OSCR",
+      "name": "Oscar Health Inc",
+      "sector": "Healthcare",
+      "industry": "Healthcare Plans",
+      "close": 23.92,
+      "chg": -0.0424,
+      "vol": 4266695.0,
+      "mcap": 7380000000.0,
+      "pe": 10.04,
+      "screens": [
+        "net_pos_inst"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "FDXF",
+      "name": "FedEx Freight Holding Company Inc",
+      "sector": "Industrials",
+      "industry": "Integrated Freight & Logistics",
+      "close": 117.9,
+      "chg": -0.0424,
+      "vol": 1269569.0,
+      "mcap": 17630000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AMN",
+      "name": "AMN Healthcare Services Inc",
+      "sector": "Healthcare",
+      "industry": "Medical Care Facilities",
+      "close": 32.84,
+      "chg": -0.0431,
+      "vol": 363063.0,
+      "mcap": 1270000000.0,
+      "pe": 11.92,
       "screens": [
         "doublers"
       ],
       "hits": 1
     },
     {
-      "ticker": "AMZU",
-      "name": "Direxion Daily AMZN Bull 2X ETF",
+      "ticker": "ANTO",
+      "name": "Direxion Daily Anthropic Bull 2X ETF",
       "sector": null,
       "industry": null,
-      "close": 33.5,
-      "chg": -0.0343,
-      "vol": 26695.0,
+      "close": 24.11,
+      "chg": -0.0433,
+      "vol": 5104453.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ANUU",
+      "name": "Leverage Shares 2X Long Anthropic Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 24.04,
+      "chg": -0.0443,
+      "vol": 1642691.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ARKK",
+      "name": "ARK Innovation ETF",
+      "sector": null,
+      "industry": null,
+      "close": 68.83,
+      "chg": -0.0448,
+      "vol": 3206658.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "LYTE",
+      "name": "Roundhill Photonics & Optics ETF",
+      "sector": null,
+      "industry": null,
+      "close": 14.3,
+      "chg": -0.0448,
+      "vol": 441525.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "SMTC",
+      "name": "Semtech Corp",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "close": 99.38,
+      "chg": -0.0449,
+      "vol": 1355262.0,
+      "mcap": 9320000000.0,
+      "pe": 39.58,
+      "screens": [
+        "adr_weekly"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "BULL",
+      "name": "Webull Corp",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "close": 3.8,
+      "chg": -0.0452,
+      "vol": 8711382.0,
+      "mcap": 2050000000.0,
+      "pe": 57.14,
+      "screens": [
+        "net_pos_inst"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "HONA",
+      "name": "Honeywell Aerospace Inc",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "close": 163.62,
+      "chg": -0.0453,
+      "vol": 3422907.0,
+      "mcap": 51870000000.0,
+      "pe": 27.32,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "BAM",
+      "name": "Brookfield Asset Management Ltd",
+      "sector": "Financial",
+      "industry": "Asset Management",
+      "close": 50.98,
+      "chg": -0.0459,
+      "vol": 3337421.0,
+      "mcap": 81460000000.0,
+      "pe": 17.4,
+      "screens": [
+        "fundies"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "RNG",
+      "name": "RingCentral Inc",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "close": 71.57,
+      "chg": -0.0459,
+      "vol": 1215224.0,
+      "mcap": 6040000000.0,
+      "pe": 9.54,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "BAI",
+      "name": "iShares A.I. Innovation and Tech Active ETF",
+      "sector": null,
+      "industry": null,
+      "close": 33.8,
+      "chg": -0.046,
+      "vol": 3817666.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna Inc",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 238.7,
+      "chg": -0.0466,
+      "vol": 4654897.0,
+      "mcap": 96580000000.0,
+      "pe": null,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "BSP",
+      "name": "Bending Spoons S.p.A",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "close": 39.55,
+      "chg": -0.0477,
+      "vol": 3902351.0,
+      "mcap": 25970000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "GSOL",
+      "name": "Grayscale Solana Staking ETF",
+      "sector": null,
+      "industry": null,
+      "close": 4.45,
+      "chg": -0.0491,
+      "vol": 774738.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "LINE",
+      "name": "Lineage Inc",
+      "sector": "Real Estate",
+      "industry": "REIT - Industrial",
+      "close": 29.98,
+      "chg": -0.0492,
+      "vol": 4316121.0,
+      "mcap": 6830000000.0,
+      "pe": null,
+      "screens": [
+        "bull_snorts"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AIPO",
+      "name": "Defiance AI & Power Infrastructure ETF",
+      "sector": null,
+      "industry": null,
+      "close": 21.6,
+      "chg": -0.0497,
+      "vol": 1733696.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CIFU",
+      "name": "T-REX 2X Long CIFR Daily Target ETF",
+      "sector": null,
+      "industry": null,
+      "close": 1.23,
+      "chg": -0.0504,
+      "vol": 10751836.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AMLX",
+      "name": "Amylyx Pharmaceuticals Inc",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "close": 30.02,
+      "chg": -0.0521,
+      "vol": 801646.0,
+      "mcap": 3860000000.0,
+      "pe": null,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ETHT",
+      "name": "ProShares Ultra Ether ETF",
+      "sector": null,
+      "industry": null,
+      "close": 5.22,
+      "chg": -0.0526,
+      "vol": 1870466.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -2912,384 +3212,9 @@
       "name": "Bitwise Solana Staking ETF",
       "sector": null,
       "industry": null,
-      "close": 8.32,
-      "chg": -0.0344,
-      "vol": 47059.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "LITX",
-      "name": "Tradr 2X Long LITE Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 8.34,
-      "chg": -0.0353,
-      "vol": 368696.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AAOX",
-      "name": "Tradr 2X Long AAOI Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 12.66,
-      "chg": -0.0358,
-      "vol": 102563.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "EWZS",
-      "name": "iShares MSCI Brazil Small-Cap ETF",
-      "sector": null,
-      "industry": null,
-      "close": 10.45,
-      "chg": -0.036,
-      "vol": 3581.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "BMNR",
-      "name": "BitMine Immersion Technologies Inc",
-      "sector": "Financial",
-      "industry": "Capital Markets",
-      "close": 12.03,
-      "chg": -0.0378,
-      "vol": 1160013.0,
-      "mcap": 7530000000.0,
-      "pe": null,
-      "screens": [
-        "adr_weekly"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AXTX",
-      "name": "Tradr 2X Long AXTI Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 3.99,
-      "chg": -0.0389,
-      "vol": 515603.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "APPX",
-      "name": "Tradr 2X Long APP Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 19.86,
-      "chg": -0.0392,
-      "vol": 5661.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "BEX",
-      "name": "Tradr 2X Long BE Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 12.21,
-      "chg": -0.0431,
-      "vol": 182989.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "IONL",
-      "name": "GraniteShares 2x Long IONQ Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 5.97,
-      "chg": -0.0448,
-      "vol": 35356.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ARKB",
-      "name": "ARK 21Shares Bitcoin ETF",
-      "sector": null,
-      "industry": null,
-      "close": 15.87,
-      "chg": -0.0451,
-      "vol": 136761.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "BTC",
-      "name": "Grayscale Bitcoin Mini Trust ETF",
-      "sector": null,
-      "industry": null,
-      "close": 21.13,
-      "chg": -0.0469,
-      "vol": 26345.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "FBTC",
-      "name": "Fidelity Wise Origin Bitcoin Fund",
-      "sector": null,
-      "industry": null,
-      "close": 41.49,
-      "chg": -0.0478,
-      "vol": 116052.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "GBTC",
-      "name": "Grayscale Bitcoin Trust",
-      "sector": null,
-      "industry": null,
-      "close": 36.79,
-      "chg": -0.0479,
-      "vol": 120549.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "BITB",
-      "name": "Bitwise Bitcoin ETF",
-      "sector": null,
-      "industry": null,
-      "close": 25.91,
-      "chg": -0.048,
-      "vol": 342645.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "BITO",
-      "name": "ProShares Bitcoin ETF",
-      "sector": null,
-      "industry": null,
-      "close": 12.65,
-      "chg": -0.0482,
-      "vol": 89178.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "IBIT",
-      "name": "iShares Bitcoin Trust ETF",
-      "sector": null,
-      "industry": null,
-      "close": 26.99,
-      "chg": -0.0487,
-      "vol": 4474577.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "IONX",
-      "name": "Defiance Daily Target 2X Long IONQ ETF",
-      "sector": null,
-      "industry": null,
-      "close": 10.38,
-      "chg": -0.0489,
-      "vol": 70031.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MVLL",
-      "name": "GraniteShares 2x Long MRVL Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 8.73,
-      "chg": -0.0501,
-      "vol": 529922.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AMDL",
-      "name": "GraniteShares 2x Long AMD Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 30.04,
-      "chg": -0.0509,
-      "vol": 141682.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MULL",
-      "name": "GraniteShares 2x Long MU Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 8.93,
-      "chg": -0.054,
-      "vol": 1738507.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MSTY",
-      "name": "YieldMax MSTR Option Income Strategy ETF",
-      "sector": null,
-      "industry": null,
-      "close": 6.49,
-      "chg": -0.0553,
-      "vol": 85034.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MUU",
-      "name": "Direxion Daily MU Bull 2X ETF",
-      "sector": null,
-      "industry": null,
-      "close": 12.4,
-      "chg": -0.0563,
-      "vol": 5910294.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MSTW",
-      "name": "Roundhill MSTR WeeklyPay ETF",
-      "sector": null,
-      "industry": null,
-      "close": 1.49,
-      "chg": -0.0576,
-      "vol": 99049.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ETHT",
-      "name": "ProShares Ultra Ether ETF",
-      "sector": null,
-      "industry": null,
-      "close": 5.19,
-      "chg": -0.0581,
-      "vol": 211633.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "INTW",
-      "name": "GraniteShares 2x Long INTC Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 4.85,
-      "chg": -0.0599,
-      "vol": 982045.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "CRCG",
-      "name": "Leverage Shares 2X Long CRCL Daily ETF",
-      "sector": null,
-      "industry": null,
-      "close": 3.38,
-      "chg": -0.0604,
-      "vol": 139167.0,
+      "close": 8.16,
+      "chg": -0.0534,
+      "vol": 2471507.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3302,9 +3227,9 @@
       "name": "2x Ether ETF",
       "sector": null,
       "industry": null,
-      "close": 8.19,
-      "chg": -0.0608,
-      "vol": 1660648.0,
+      "close": 8.25,
+      "chg": -0.0539,
+      "vol": 5339484.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3313,13 +3238,43 @@
       "hits": 1
     },
     {
-      "ticker": "KORU",
-      "name": "Direxion Daily MSCI South Korea Bull 3X ETF",
+      "ticker": "BAND",
+      "name": "Bandwidth Inc",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "close": 37.37,
+      "chg": -0.0551,
+      "vol": 363701.0,
+      "mcap": 1210000000.0,
+      "pe": null,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ROIV",
+      "name": "Roivant Sciences Ltd",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 43.25,
+      "chg": -0.0557,
+      "vol": 8891137.0,
+      "mcap": 31340000000.0,
+      "pe": null,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "FBTC",
+      "name": "Fidelity Wise Origin Bitcoin Fund",
       "sector": null,
       "industry": null,
-      "close": 7.46,
-      "chg": -0.0664,
-      "vol": 10614592.0,
+      "close": 41.13,
+      "chg": -0.0562,
+      "vol": 7077402.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3328,13 +3283,403 @@
       "hits": 1
     },
     {
-      "ticker": "GLLD",
-      "name": "MicroSectors Gold 3X Leveraged ETNs",
+      "ticker": "MSBT",
+      "name": "Morgan Stanley Bitcoin Trust",
       "sector": null,
       "industry": null,
-      "close": 5.43,
+      "close": 13.56,
+      "chg": -0.0564,
+      "vol": 2815447.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ARKB",
+      "name": "ARK 21Shares Bitcoin ETF",
+      "sector": null,
+      "industry": null,
+      "close": 15.68,
+      "chg": -0.0566,
+      "vol": 3643483.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "GBTC",
+      "name": "Grayscale Bitcoin Trust",
+      "sector": null,
+      "industry": null,
+      "close": 36.45,
+      "chg": -0.0567,
+      "vol": 2675516.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "BTC",
+      "name": "Grayscale Bitcoin Mini Trust ETF",
+      "sector": null,
+      "industry": null,
+      "close": 20.91,
+      "chg": -0.0568,
+      "vol": 2967004.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "IBIT",
+      "name": "iShares Bitcoin Trust ETF",
+      "sector": null,
+      "industry": null,
+      "close": 26.75,
+      "chg": -0.0569,
+      "vol": 65450692.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "BITO",
+      "name": "ProShares Bitcoin ETF",
+      "sector": null,
+      "industry": null,
+      "close": 12.53,
+      "chg": -0.0572,
+      "vol": 7461531.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "DRN",
+      "name": "Direxion Daily Real Estate Bull 3X ETF",
+      "sector": null,
+      "industry": null,
+      "close": 9.52,
+      "chg": -0.0574,
+      "vol": 1770009.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "BITB",
+      "name": "Bitwise Bitcoin ETF",
+      "sector": null,
+      "industry": null,
+      "close": 25.64,
+      "chg": -0.0577,
+      "vol": 2666127.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ARQT",
+      "name": "Arcutis Biotherapeutics Inc",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 29.5,
+      "chg": -0.0578,
+      "vol": 1142152.0,
+      "mcap": 3730000000.0,
+      "pe": 136.76,
+      "screens": [
+        "adr_weekly"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "EUV",
+      "name": "Corgi Lithography & Semiconductor Photonics ETF",
+      "sector": null,
+      "industry": null,
+      "close": 16.61,
+      "chg": -0.0579,
+      "vol": 1140950.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "DRAM",
+      "name": "Roundhill Memory ETF",
+      "sector": null,
+      "industry": null,
+      "close": 39.62,
+      "chg": -0.0585,
+      "vol": 39709001.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "OKTA",
+      "name": "Okta Inc",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "close": 196.28,
+      "chg": -0.0589,
+      "vol": 4288684.0,
+      "mcap": 34340000000.0,
+      "pe": 94.27,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "OCTV",
+      "name": "Octave Intelligence Plc",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "close": 20.39,
+      "chg": -0.0591,
+      "vol": 2202489.0,
+      "mcap": 5470000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "DOCN",
+      "name": "DigitalOcean Holdings Inc",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "close": 75.82,
+      "chg": -0.0604,
+      "vol": 1667960.0,
+      "mcap": 8950000000.0,
+      "pe": 244.82,
+      "screens": [
+        "adr_weekly"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CRMG",
+      "name": "Leverage Shares 2X Long CRM Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 3.98,
+      "chg": -0.0606,
+      "vol": 489761.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AGLT",
+      "name": "Agility Robotics Inc",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "close": 9.13,
+      "chg": -0.0607,
+      "vol": 3039423.0,
+      "mcap": 2210000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ARKG",
+      "name": "ARK Genomic Revolution ETF",
+      "sector": null,
+      "industry": null,
+      "close": 42.0,
+      "chg": -0.0612,
+      "vol": 3018889.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "HIMS",
+      "name": "Hims & Hers Health Inc",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "close": 13.32,
+      "chg": -0.062,
+      "vol": 11678426.0,
+      "mcap": 3120000000.0,
+      "pe": null,
+      "screens": [
+        "net_pos_inst"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "MSOS",
+      "name": "AdvisorShares Pure US Cannabis ETF",
+      "sector": null,
+      "industry": null,
+      "close": 3.23,
+      "chg": -0.0638,
+      "vol": 5557389.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "MWH",
+      "name": "SOLV Energy Inc",
+      "sector": "Utilities",
+      "industry": "Utilities - Renewable",
+      "close": 26.58,
+      "chg": -0.0641,
+      "vol": 2674329.0,
+      "mcap": 5390000000.0,
+      "pe": 45.2,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "TTD",
+      "name": "Trade Desk Inc",
+      "sector": "Communication Services",
+      "industry": "Advertising Agencies",
+      "close": 14.54,
+      "chg": -0.065,
+      "vol": 13539783.0,
+      "mcap": 6880000000.0,
+      "pe": 21.1,
+      "screens": [
+        "pm_base"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CDNA",
+      "name": "Caredx Inc",
+      "sector": "Healthcare",
+      "industry": "Diagnostics & Research",
+      "close": 78.93,
+      "chg": -0.0656,
+      "vol": 1272132.0,
+      "mcap": 4150000000.0,
+      "pe": 32.97,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "FPS",
+      "name": "Forgent Power Solutions Inc",
+      "sector": "Industrials",
+      "industry": "Electrical Equipment & Parts",
+      "close": 21.04,
+      "chg": -0.067,
+      "vol": 7830428.0,
+      "mcap": 6410000000.0,
+      "pe": 51.07,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AMZU",
+      "name": "Direxion Daily AMZN Bull 2X ETF",
+      "sector": null,
+      "industry": null,
+      "close": 32.35,
+      "chg": -0.0675,
+      "vol": 749953.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "DELL",
+      "name": "Dell Technologies Inc",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "close": 329.99,
+      "chg": -0.0679,
+      "vol": 6671604.0,
+      "mcap": 206560000000.0,
+      "pe": 13.88,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "OUST",
+      "name": "Ouster Inc",
+      "sector": "Technology",
+      "industry": "Electronic Components",
+      "close": 27.68,
+      "chg": -0.0683,
+      "vol": 1792675.0,
+      "mcap": 2020000000.0,
+      "pe": null,
+      "screens": [
+        "adr_weekly"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "GDX",
+      "name": "VanEck Gold Miners ETF",
+      "sector": null,
+      "industry": null,
+      "close": 78.49,
       "chg": -0.0686,
-      "vol": 56099.0,
+      "vol": 37037939.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3343,13 +3688,88 @@
       "hits": 1
     },
     {
-      "ticker": "CRWG",
-      "name": "Leverage Shares 2X Long CRWV Daily ETF",
+      "ticker": "AUR",
+      "name": "Aurora Innovation Inc",
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Parts",
+      "close": 3.34,
+      "chg": -0.0696,
+      "vol": 28525354.0,
+      "mcap": 6750000000.0,
+      "pe": null,
+      "screens": [
+        "net_pos_inst"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CAI",
+      "name": "Caris Life Sciences Inc",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 16.8,
+      "chg": -0.0708,
+      "vol": 4052327.0,
+      "mcap": 4820000000.0,
+      "pe": 49.75,
+      "screens": [
+        "net_pos_inst"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "SEI",
+      "name": "Solaris Energy Infrastructure Inc",
+      "sector": "Energy",
+      "industry": "Oil & Gas Equipment & Services",
+      "close": 63.99,
+      "chg": -0.0713,
+      "vol": 1729360.0,
+      "mcap": 5130000000.0,
+      "pe": 68.64,
+      "screens": [
+        "adr_weekly"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ARIS",
+      "name": "Aris Mining Corp",
+      "sector": "Basic Materials",
+      "industry": "Gold",
+      "close": 13.89,
+      "chg": -0.0728,
+      "vol": 1248234.0,
+      "mcap": 2870000000.0,
+      "pe": 9.35,
+      "screens": [
+        "pm_base"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "RH",
+      "name": "RH",
+      "sector": "Consumer Cyclical",
+      "industry": "Specialty Retail",
+      "close": 83.29,
+      "chg": -0.0734,
+      "vol": 3117662.0,
+      "mcap": 1580000000.0,
+      "pe": 14.81,
+      "screens": [
+        "bull_snorts"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "FNGU",
+      "name": "MicroSectors FANG+ 3X Leveraged ETNs",
       "sector": null,
       "industry": null,
-      "close": 3.41,
-      "chg": -0.0707,
-      "vol": 427735.0,
+      "close": 18.87,
+      "chg": -0.0741,
+      "vol": 3834063.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3358,13 +3778,13 @@
       "hits": 1
     },
     {
-      "ticker": "BMNU",
-      "name": "T-REX 2X Long BMNR Daily Target ETF",
+      "ticker": "GDXJ",
+      "name": "VanEck Junior Gold Miners ETF",
       "sector": null,
       "industry": null,
-      "close": 3.5,
-      "chg": -0.0784,
-      "vol": 580531.0,
+      "close": 94.71,
+      "chg": -0.0744,
+      "vol": 6832368.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3373,13 +3793,13 @@
       "hits": 1
     },
     {
-      "ticker": "CONL",
-      "name": "GraniteShares 2x Long COIN Daily ETF",
+      "ticker": "GGLL",
+      "name": "Direxion Daily GOOGL Bull 2X ETF",
       "sector": null,
       "industry": null,
-      "close": 1.5,
-      "chg": -0.0854,
-      "vol": 1902879.0,
+      "close": 58.4,
+      "chg": -0.0761,
+      "vol": 1351161.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3388,13 +3808,43 @@
       "hits": 1
     },
     {
-      "ticker": "AGQ",
-      "name": "ProShares Ultra Silver 2x Shares",
+      "ticker": "GENI",
+      "name": "Genius Sports Limited",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "close": 5.55,
+      "chg": -0.0765,
+      "vol": 6690017.0,
+      "mcap": 1540000000.0,
+      "pe": null,
+      "screens": [
+        "pm_base"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "IBRX",
+      "name": "ImmunityBio Inc",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 4.58,
+      "chg": -0.0766,
+      "vol": 11263696.0,
+      "mcap": 4870000000.0,
+      "pe": null,
+      "screens": [
+        "net_pos_inst"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "MSFU",
+      "name": "Direxion Daily MSFT Bull 2X ETF",
       "sector": null,
       "industry": null,
-      "close": 34.64,
-      "chg": -0.0863,
-      "vol": 885703.0,
+      "close": 26.37,
+      "chg": -0.0766,
+      "vol": 1362233.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3403,13 +3853,58 @@
       "hits": 1
     },
     {
-      "ticker": "GDXU",
-      "name": "MicroSectors Gold Miners 3X Leveraged ETN",
+      "ticker": "TXG",
+      "name": "10x Genomics Inc",
+      "sector": "Healthcare",
+      "industry": "Medical Devices",
+      "close": 58.49,
+      "chg": -0.0779,
+      "vol": 2115960.0,
+      "mcap": 7690000000.0,
+      "pe": null,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "FRVO",
+      "name": "Fervo Energy Co",
+      "sector": "Utilities",
+      "industry": "Utilities - Renewable",
+      "close": 11.82,
+      "chg": -0.0787,
+      "vol": 5457042.0,
+      "mcap": 3490000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CRDO",
+      "name": "Credo Technology Group Holding Ltd",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "close": 86.78,
+      "chg": -0.0792,
+      "vol": 7269159.0,
+      "mcap": 16410000000.0,
+      "pe": 27.41,
+      "screens": [
+        "net_pos_inst"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "LUNL",
+      "name": "Defiance Daily Target 2X Long LUNR ETF",
       "sector": null,
       "industry": null,
-      "close": 65.8,
-      "chg": -0.0871,
-      "vol": 314825.0,
+      "close": 1.15,
+      "chg": -0.08,
+      "vol": 1281789.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3418,13 +3913,223 @@
       "hits": 1
     },
     {
-      "ticker": "IRE",
-      "name": "Defiance Daily Target 2X Long IREN ETF",
+      "ticker": "MSTY",
+      "name": "YieldMax MSTR Option Income Strategy ETF",
       "sector": null,
       "industry": null,
-      "close": 0.66,
-      "chg": -0.0971,
-      "vol": 280097.0,
+      "close": 6.3,
+      "chg": -0.083,
+      "vol": 2154614.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk Corp",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "close": 85.43,
+      "chg": -0.0855,
+      "vol": 98439865.0,
+      "mcap": 97250000000.0,
+      "pe": 5.48,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CSQR",
+      "name": "Csquare Inc",
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "close": 14.89,
+      "chg": -0.0876,
+      "vol": 1736689.0,
+      "mcap": 2480000000.0,
+      "pe": null,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "KNSA",
+      "name": "Kiniksa Pharmaceuticals International Plc",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "close": 101.17,
+      "chg": -0.0877,
+      "vol": 1608511.0,
+      "mcap": 7950000000.0,
+      "pe": 77.19,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "FIG",
+      "name": "Figma Inc",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "close": 15.55,
+      "chg": -0.0885,
+      "vol": 19652523.0,
+      "mcap": 8330000000.0,
+      "pe": null,
+      "screens": [
+        "net_pos_inst"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "TWST",
+      "name": "Twist Bioscience Corp",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 100.65,
+      "chg": -0.0892,
+      "vol": 1795297.0,
+      "mcap": 6860000000.0,
+      "pe": null,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "RXRX",
+      "name": "Recursion Pharmaceuticals Inc",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 2.84,
+      "chg": -0.0913,
+      "vol": 15612642.0,
+      "mcap": 1770000000.0,
+      "pe": null,
+      "screens": [
+        "pm_base"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "DFTX",
+      "name": "Definium Therapeutics Inc",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "close": 30.05,
+      "chg": -0.0921,
+      "vol": 1712229.0,
+      "mcap": 4110000000.0,
+      "pe": null,
+      "screens": [
+        "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "MSTW",
+      "name": "Roundhill MSTR WeeklyPay ETF",
+      "sector": null,
+      "industry": null,
+      "close": 1.42,
+      "chg": -0.0981,
+      "vol": 1505512.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "SYM",
+      "name": "Symbotic Inc",
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "close": 31.97,
+      "chg": -0.1017,
+      "vol": 6963637.0,
+      "mcap": 19360000000.0,
+      "pe": 153.04,
+      "screens": [
+        "bull_snorts"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "LITX",
+      "name": "Tradr 2X Long LITE Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 7.76,
+      "chg": -0.1024,
+      "vol": 2253267.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ARMG",
+      "name": "Leverage Shares 2X Long ARM Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 4.6,
+      "chg": -0.1071,
+      "vol": 652994.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "KOLD",
+      "name": "ProShares UltraShort Bloomberg Natural Gas -2x Shares",
+      "sector": null,
+      "industry": null,
+      "close": 23.47,
+      "chg": -0.1079,
+      "vol": 5915620.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AXTX",
+      "name": "Tradr 2X Long AXTI Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 3.7,
+      "chg": -0.1084,
+      "vol": 7864704.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "MSOX",
+      "name": "AdvisorShares MSOS 2x Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 1.14,
+      "chg": -0.1094,
+      "vol": 1927988.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3437,9 +4142,9 @@
       "name": "ProShares Ultra Bitcoin ETF",
       "sector": null,
       "industry": null,
-      "close": 4.52,
-      "chg": -0.098,
-      "vol": 897812.0,
+      "close": 4.45,
+      "chg": -0.1118,
+      "vol": 10136869.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3452,9 +4157,9 @@
       "name": "2x Bitcoin ETF",
       "sector": null,
       "industry": null,
-      "close": 5.85,
-      "chg": -0.1014,
-      "vol": 2951991.0,
+      "close": 5.77,
+      "chg": -0.1137,
+      "vol": 16230005.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3463,13 +4168,253 @@
       "hits": 1
     },
     {
-      "ticker": "ADBG",
-      "name": "Leverage Shares 2X Long ADBE Daily ETF",
+      "ticker": "INIO",
+      "name": "Innio NV",
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "close": 12.93,
+      "chg": -0.1162,
+      "vol": 6477644.0,
+      "mcap": 9700000000.0,
+      "pe": 101.73,
+      "screens": [
+        "ipo"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "BHF",
+      "name": "Brighthouse Financial Inc",
+      "sector": "Financial",
+      "industry": "Insurance - Life",
+      "close": 31.91,
+      "chg": -0.1185,
+      "vol": 4227297.0,
+      "mcap": 1840000000.0,
+      "pe": 3.23,
+      "screens": [
+        "bull_snorts"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "IRE",
+      "name": "Defiance Daily Target 2X Long IREN ETF",
       "sector": null,
       "industry": null,
-      "close": 2.37,
-      "chg": -0.1057,
-      "vol": 18590.0,
+      "close": 0.64,
+      "chg": -0.1185,
+      "vol": 11419875.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CRCG",
+      "name": "Leverage Shares 2X Long CRCL Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 3.17,
+      "chg": -0.1194,
+      "vol": 2958554.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "GLLD",
+      "name": "MicroSectors Gold 3X Leveraged ETNs",
+      "sector": null,
+      "industry": null,
+      "close": 5.11,
+      "chg": -0.1235,
+      "vol": 846398.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CONL",
+      "name": "GraniteShares 2x Long COIN Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 1.43,
+      "chg": -0.128,
+      "vol": 31615115.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CRWG",
+      "name": "Leverage Shares 2X Long CRWV Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 3.2,
+      "chg": -0.1281,
+      "vol": 13458402.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "IONL",
+      "name": "GraniteShares 2x Long IONQ Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 5.41,
+      "chg": -0.1336,
+      "vol": 1721232.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "IONX",
+      "name": "Defiance Daily Target 2X Long IONQ ETF",
+      "sector": null,
+      "industry": null,
+      "close": 9.44,
+      "chg": -0.1347,
+      "vol": 2647410.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AAOX",
+      "name": "Tradr 2X Long AAOI Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 11.35,
+      "chg": -0.1356,
+      "vol": 1324534.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "BEX",
+      "name": "Tradr 2X Long BE Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 11.03,
+      "chg": -0.1356,
+      "vol": 3131619.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "DLLL",
+      "name": "GraniteShares 2x Long DELL Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 9.61,
+      "chg": -0.1358,
+      "vol": 2335877.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AMDL",
+      "name": "GraniteShares 2x Long AMD Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 27.3,
+      "chg": -0.1374,
+      "vol": 2993131.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "BMNU",
+      "name": "T-REX 2X Long BMNR Daily Target ETF",
+      "sector": null,
+      "industry": null,
+      "close": 3.26,
+      "chg": -0.1421,
+      "vol": 13120168.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "INTW",
+      "name": "GraniteShares 2x Long INTC Daily ETF",
+      "sector": null,
+      "industry": null,
+      "close": 4.4,
+      "chg": -0.1473,
+      "vol": 10695586.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AGQ",
+      "name": "ProShares Ultra Silver 2x Shares",
+      "sector": null,
+      "industry": null,
+      "close": 32.28,
+      "chg": -0.1485,
+      "vol": 8003527.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "KORU",
+      "name": "Direxion Daily MSCI South Korea Bull 3X ETF",
+      "sector": null,
+      "industry": null,
+      "close": 6.76,
+      "chg": -0.1539,
+      "vol": 46863496.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3482,9 +4427,9 @@
       "name": "Defiance Daily Target 2x Long MSTR ETF",
       "sector": null,
       "industry": null,
-      "close": 2.7,
-      "chg": -0.106,
-      "vol": 3017533.0,
+      "close": 2.53,
+      "chg": -0.1623,
+      "vol": 24088905.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3497,13 +4442,43 @@
       "name": "T-Rex 2X Long MSTR Daily Target ETF",
       "sector": null,
       "industry": null,
-      "close": 5.96,
-      "chg": -0.1064,
-      "vol": 1136569.0,
+      "close": 5.55,
+      "chg": -0.1679,
+      "vol": 21815590.0,
       "mcap": null,
       "pe": null,
       "screens": [
         "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "GDXU",
+      "name": "MicroSectors Gold Miners 3X Leveraged ETN",
+      "sector": null,
+      "industry": null,
+      "close": 56.83,
+      "chg": -0.2116,
+      "vol": 4685931.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "BIRK",
+      "name": "Birkenstock Holding Plc",
+      "sector": "Consumer Cyclical",
+      "industry": "Footwear & Accessories",
+      "close": 25.01,
+      "chg": -0.2305,
+      "vol": 20106158.0,
+      "mcap": 4450000000.0,
+      "pe": 11.86,
+      "screens": [
+        "bull_snorts"
       ],
       "hits": 1
     }
