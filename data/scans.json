@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-16T09:36:44.227289+00:00",
-  "updated_label": "2026-12-16 03:36 CST",
+  "updated_utc": "2026-12-16T21:20:08.282783+00:00",
+  "updated_label": "2026-12-16 15:20 CST",
   "source": "TradingView Screener",
   "scans": [
     {
@@ -9,7 +9,7 @@
       "group": "Momentum",
       "mcap_group": "$300M \u2013 $10B",
       "timeframe": "1 Week",
-      "count": 3,
+      "count": 10,
       "ok": true,
       "skipped": false
     },
@@ -19,7 +19,7 @@
       "group": "Momentum",
       "mcap_group": "$300M \u2013 $10B",
       "timeframe": "1 Month",
-      "count": 6,
+      "count": 11,
       "ok": true,
       "skipped": false
     },
@@ -29,7 +29,7 @@
       "group": "Momentum",
       "mcap_group": "$300M \u2013 $10B",
       "timeframe": "3 Months",
-      "count": 3,
+      "count": 2,
       "ok": true,
       "skipped": false
     },
@@ -39,7 +39,7 @@
       "group": "Momentum",
       "mcap_group": "$300M \u2013 $10B",
       "timeframe": "6 Months",
-      "count": 6,
+      "count": 11,
       "ok": true,
       "skipped": false
     },
@@ -59,7 +59,7 @@
       "group": "Momentum",
       "mcap_group": "> $10B",
       "timeframe": "1 Month",
-      "count": 3,
+      "count": 2,
       "ok": true,
       "skipped": false
     },
@@ -79,7 +79,7 @@
       "group": "Momentum",
       "mcap_group": "> $10B",
       "timeframe": "6 Months",
-      "count": 0,
+      "count": 1,
       "ok": true,
       "skipped": false
     },
@@ -89,7 +89,7 @@
       "group": "Growth & Tightness",
       "mcap_group": null,
       "timeframe": null,
-      "count": 59,
+      "count": 58,
       "ok": true,
       "skipped": false
     },
@@ -109,7 +109,7 @@
       "group": "Growth & Tightness",
       "mcap_group": null,
       "timeframe": null,
-      "count": 2,
+      "count": 5,
       "ok": true,
       "skipped": false
     },
@@ -119,7 +119,7 @@
       "group": "Growth & Tightness",
       "mcap_group": null,
       "timeframe": null,
-      "count": 1,
+      "count": 2,
       "ok": true,
       "skipped": false
     },
@@ -129,9 +129,9 @@
       "group": "Pre-Market",
       "mcap_group": null,
       "timeframe": null,
-      "count": 3,
-      "ok": true,
-      "skipped": false
+      "count": 0,
+      "ok": false,
+      "skipped": true
     },
     {
       "id": "daily_tightness",
@@ -139,84 +139,85 @@
       "group": "Growth & Tightness",
       "mcap_group": null,
       "timeframe": null,
-      "count": 23,
+      "count": 30,
       "ok": true,
       "skipped": false
     }
   ],
   "rows": [
     {
-      "ticker": "RCEL",
-      "name": "Avita Medical, Inc.",
-      "close": 17.91,
-      "chg": -1.92,
-      "vol": 492191.0,
-      "mcap": 562736137.0,
-      "float": 24364103.0,
-      "volm": 7.69,
-      "rvol": 0.56,
+      "ticker": "PAYS",
+      "name": "Paysign, Inc.",
+      "close": 13.8,
+      "chg": 5.75,
+      "vol": 641491.0,
+      "mcap": 784589845.0,
+      "float": 41323695.0,
+      "volm": 6.09,
+      "rvol": 0.63,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
-        "mom_3m_small",
-        "fundamental_growth",
-        "mom_6m_small",
-        "strongest_jk"
-      ],
-      "hits": 4,
-      "perf_3m": 76.45,
-      "perf_6m": 346.63
-    },
-    {
-      "ticker": "PUSA",
-      "name": "Powerus Corporation",
-      "close": 2.11,
-      "chg": 8.76,
-      "vol": 3884645.0,
-      "mcap": 360469634.0,
-      "float": 33975030.0,
-      "volm": 16.82,
-      "rvol": 1.59,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "mom_1w_small",
-        "fundamental_growth",
-        "mom_1m_small"
-      ],
-      "hits": 3,
-      "perf_w": 26.35,
-      "perf_1m": 50.71
-    },
-    {
-      "ticker": "DCTH",
-      "name": "Delcath Systems, Inc.",
-      "close": 20.96,
-      "chg": 2.75,
-      "vol": 720030.0,
-      "mcap": 729157868.0,
-      "float": 32181219.0,
-      "volm": 4.43,
-      "rvol": 1.24,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
+        "mom_1m_small",
         "fundamental_growth",
         "strongest_jk",
         "daily_tightness"
       ],
-      "hits": 3
+      "hits": 4,
+      "perf_1m": 46.34
+    },
+    {
+      "ticker": "RCEL",
+      "name": "Avita Medical, Inc.",
+      "close": 18.46,
+      "chg": 3.07,
+      "vol": 471107.0,
+      "mcap": 580017246.0,
+      "float": 24364103.0,
+      "volm": 7.55,
+      "rvol": 0.53,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_3m_small",
+        "mom_6m_small",
+        "fundamental_growth",
+        "strongest_jk"
+      ],
+      "hits": 4,
+      "perf_3m": 73.33,
+      "perf_6m": 360.35
+    },
+    {
+      "ticker": "CDNA",
+      "name": "CareDx, Inc.",
+      "close": 87.45,
+      "chg": 7.04,
+      "vol": 1821204.0,
+      "mcap": 4594866433.0,
+      "float": 47826033.0,
+      "volm": 5.64,
+      "rvol": 1.3,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_6m_small",
+        "fundamental_growth",
+        "strongest_jk"
+      ],
+      "hits": 3,
+      "perf_6m": 265.44
     },
     {
       "ticker": "CRCT",
       "name": "Cricut, Inc.",
-      "close": 9.79,
-      "chg": 2.09,
-      "vol": 1532821.0,
-      "mcap": 2039292804.0,
+      "close": 10.08,
+      "chg": 2.96,
+      "vol": 1495562.0,
+      "mcap": 2099700823.0,
       "float": 45756283.0,
-      "volm": 4.91,
-      "rvol": 1.34,
+      "volm": 4.93,
+      "rvol": 1.3,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
@@ -225,19 +226,139 @@
         "daily_tightness"
       ],
       "hits": 3,
-      "perf_3m": 73.89,
-      "perf_6m": 121.49
+      "perf_3m": 78.09,
+      "perf_6m": 128.05
     },
     {
-      "ticker": "CAMP",
-      "name": "CAMP4 Therapeutics Corporation",
-      "close": 4.9,
-      "chg": 4.48,
-      "vol": 541544.0,
-      "mcap": 307495584.0,
-      "float": 30866155.0,
-      "volm": 10.35,
-      "rvol": 1.48,
+      "ticker": "PUSA",
+      "name": "Powerus Corporation",
+      "close": 2.16,
+      "chg": 2.37,
+      "vol": 3109580.0,
+      "mcap": 369011539.0,
+      "float": 33975030.0,
+      "volm": 16.41,
+      "rvol": 1.14,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_1w_small",
+        "mom_1m_small",
+        "fundamental_growth"
+      ],
+      "hits": 3,
+      "perf_w": 20.0,
+      "perf_1m": 64.89
+    },
+    {
+      "ticker": "APPN",
+      "name": "Appian Corporation",
+      "close": 55.46,
+      "chg": 1.45,
+      "vol": 919879.0,
+      "mcap": 3958961724.0,
+      "float": 36406308.0,
+      "volm": 5.5,
+      "rvol": 1.13,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_6m_small",
+        "strongest_jk",
+        "daily_tightness"
+      ],
+      "hits": 3,
+      "perf_6m": 158.8
+    },
+    {
+      "ticker": "QNT",
+      "name": "Quantinuum Inc.",
+      "close": 54.01,
+      "chg": -0.72,
+      "vol": 3191351.0,
+      "mcap": 14356725507.0,
+      "float": 41629232.0,
+      "volm": 12.4,
+      "rvol": 0.62,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_1m_large",
+        "strongest_10b_jk",
+        "daily_tightness"
+      ],
+      "hits": 3,
+      "perf_1m": 59.37
+    },
+    {
+      "ticker": "SHAZ",
+      "name": "SharonAI Holdings, Inc.",
+      "close": 27.97,
+      "chg": 16.49,
+      "vol": 2423856.0,
+      "mcap": 1076238862.0,
+      "float": 33443684.0,
+      "volm": 15.83,
+      "rvol": 0.79,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_1w_small",
+        "mom_1m_small"
+      ],
+      "hits": 2,
+      "perf_w": 25.15,
+      "perf_1m": 33.89
+    },
+    {
+      "ticker": "BRVE",
+      "name": "Braveheart Bio, Inc.",
+      "close": 35.24,
+      "chg": 10.37,
+      "vol": 813080.0,
+      "mcap": 3167031134.0,
+      "float": 21070733.0,
+      "volm": 10.49,
+      "rvol": 0.97,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_1w_small",
+        "mom_1m_small"
+      ],
+      "hits": 2,
+      "perf_w": 21.56,
+      "perf_1m": 80.44
+    },
+    {
+      "ticker": "ANF",
+      "name": "Abercrombie & Fitch Company",
+      "close": 181.77,
+      "chg": 4.06,
+      "vol": 915859.0,
+      "mcap": 7583429288.0,
+      "float": 40779075.0,
+      "volm": 5.43,
+      "rvol": 0.86,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_6m_small",
+        "daily_tightness"
+      ],
+      "hits": 2,
+      "perf_6m": 112.35
+    },
+    {
+      "ticker": "SEZL",
+      "name": "Sezzle Inc.",
+      "close": 146.98,
+      "chg": 3.62,
+      "vol": 416129.0,
+      "mcap": 4965484564.0,
+      "float": 18700294.0,
+      "volm": 7.67,
+      "rvol": 0.68,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
@@ -247,35 +368,15 @@
       "hits": 2
     },
     {
-      "ticker": "MBX",
-      "name": "MBX Biosciences, Inc.",
-      "close": 82.84,
-      "chg": 3.12,
-      "vol": 1451022.0,
-      "mcap": 4113525108.0,
-      "float": 31444830.0,
-      "volm": 8.81,
-      "rvol": 0.84,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "mom_1w_small",
-        "mom_1m_small"
-      ],
-      "hits": 2,
-      "perf_w": 41.61,
-      "perf_1m": 52.03
-    },
-    {
-      "ticker": "ATRC",
-      "name": "AtriCure, Inc.",
-      "close": 61.24,
-      "chg": 1.81,
-      "vol": 552112.0,
-      "mcap": 3118480467.0,
-      "float": 48926655.0,
-      "volm": 5.3,
-      "rvol": 0.61,
+      "ticker": "TRAX",
+      "name": "First Tracks Biotherapeutics, Inc.",
+      "close": 48.84,
+      "chg": 3.1,
+      "vol": 622391.0,
+      "mcap": 2052154306.0,
+      "float": 35854926.0,
+      "volm": 6.72,
+      "rvol": 0.87,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
@@ -283,725 +384,296 @@
         "daily_tightness"
       ],
       "hits": 2,
-      "perf_6m": 123.02
+      "perf_6m": 161.32
     },
     {
-      "ticker": "SRZN",
-      "name": "Surrozen, Inc.",
-      "close": 32.75,
-      "chg": 0.12,
-      "vol": 293680.0,
-      "mcap": 624269435.0,
-      "float": 9879508.0,
-      "volm": 6.97,
+      "ticker": "XNDU",
+      "name": "Xanadu Quantum Technologies Limited",
+      "close": 3.12,
+      "chg": 1.3,
+      "vol": 8393536.0,
+      "mcap": 983857284.0,
+      "float": 11026882.0,
+      "volm": 11.85,
       "rvol": 0.9,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
-        "mom_3m_small",
+        "mom_1w_small",
+        "mom_1m_small"
+      ],
+      "hits": 2,
+      "perf_w": 36.24,
+      "perf_1m": 40.86
+    },
+    {
+      "ticker": "ATRC",
+      "name": "AtriCure, Inc.",
+      "close": 61.97,
+      "chg": 1.19,
+      "vol": 464482.0,
+      "mcap": 3155653738.0,
+      "float": 48926655.0,
+      "volm": 5.4,
+      "rvol": 0.52,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_6m_small",
         "daily_tightness"
       ],
       "hits": 2,
-      "perf_3m": 83.58
+      "perf_6m": 125.67
     },
     {
-      "ticker": "SPWH",
-      "name": "Sportsman's Warehouse Holdings, Inc.",
-      "close": 2.68,
-      "chg": 92.81,
-      "vol": 19038730.0,
-      "mcap": 54525356.0,
-      "float": 35775953.0,
-      "volm": 8.91,
-      "rvol": 16.84,
+      "ticker": "MBX",
+      "name": "MBX Biosciences, Inc.",
+      "close": 83.49,
+      "chg": 0.78,
+      "vol": 905587.0,
+      "mcap": 4145801403.0,
+      "float": 31444830.0,
+      "volm": 8.71,
+      "rvol": 0.49,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
-        "post_earnings_base"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "KYTX",
-      "name": "Kyverna Therapeutics, Inc.",
-      "close": 4.62,
-      "chg": 16.67,
-      "vol": 2428402.0,
-      "mcap": 292085502.0,
-      "float": 39814541.0,
-      "volm": 7.54,
-      "rvol": 2.53,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "post_earnings_base"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MANE",
-      "name": "Veradermics, Incorporated",
-      "close": 147.17,
-      "chg": 14.31,
-      "vol": 1337691.0,
-      "mcap": 6209907719.0,
-      "float": 30153982.0,
-      "volm": 5.0,
-      "rvol": 2.52,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "post_earnings_base"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "SMHI",
-      "name": "SEACOR Marine Holdings Inc.",
-      "close": 9.25,
-      "chg": 14.06,
-      "vol": 3270220.0,
-      "mcap": 251147860.0,
-      "float": 20306932.0,
-      "volm": 7.32,
-      "rvol": 13.17,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "post_earnings_base"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "MITK",
-      "name": "Mitek Systems, Inc.",
-      "close": 17.98,
-      "chg": 10.04,
-      "vol": 1494499.0,
-      "mcap": 819807458.0,
-      "float": 43129331.0,
-      "volm": 7.21,
-      "rvol": 1.64,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "daily_tightness"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "LIFE",
-      "name": "Ethos Technologies Inc.",
-      "close": 41.35,
-      "chg": 7.49,
-      "vol": 2136976.0,
-      "mcap": 2688378465.0,
-      "float": 16803854.0,
-      "volm": 6.88,
-      "rvol": 0.92,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "mom_6m_small"
-      ],
-      "hits": 1,
-      "perf_6m": 160.06
-    },
-    {
-      "ticker": "QNT",
-      "name": "Quantinuum Inc.",
-      "close": 54.4,
-      "chg": 7.11,
-      "vol": 4177428.0,
-      "mcap": 14460393626.0,
-      "float": 41629232.0,
-      "volm": 12.38,
-      "rvol": 0.84,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "mom_1m_large"
-      ],
-      "hits": 1,
-      "perf_1m": 46.04
-    },
-    {
-      "ticker": "PRAX",
-      "name": "Praxis Precision Medicines, Inc.",
-      "close": 388.65,
-      "chg": 7.04,
-      "vol": 755868.0,
-      "mcap": 10863371390.0,
-      "float": 26289207.0,
-      "volm": 6.26,
-      "rvol": 1.14,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "daily_tightness"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "WYFI",
-      "name": "WhiteFiber, Inc.",
-      "close": 9.14,
-      "chg": 6.78,
-      "vol": 1076799.0,
-      "mcap": 413930057.0,
-      "float": 10967470.0,
-      "volm": 13.34,
-      "rvol": 0.59,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "daily_tightness"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "WEST",
-      "name": "Westrock Coffee Company",
-      "close": 8.0,
-      "chg": 6.46,
-      "vol": 423033.0,
-      "mcap": 800094807.0,
-      "float": 49759489.0,
-      "volm": 7.63,
-      "rvol": 0.82,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "daily_tightness"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ETON",
-      "name": "Eton Pharmaceuticals, Inc.",
-      "close": 67.11,
-      "chg": 5.97,
-      "vol": 606393.0,
-      "mcap": 1935601076.0,
-      "float": 27421174.0,
-      "volm": 6.49,
-      "rvol": 0.73,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "mom_6m_small"
-      ],
-      "hits": 1,
-      "perf_6m": 101.47
-    },
-    {
-      "ticker": "RDWR",
-      "name": "Radware Ltd.",
-      "close": 42.8,
-      "chg": 5.91,
-      "vol": 824845.0,
-      "mcap": 1801130523.0,
-      "float": 33976022.0,
-      "volm": 5.56,
-      "rvol": 1.68,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
+        "mom_1w_small",
         "mom_1m_small"
       ],
-      "hits": 1,
-      "perf_1m": 32.8
-    },
-    {
-      "ticker": "EVMN",
-      "name": "Evommune, Inc.",
-      "close": 8.27,
-      "chg": 4.68,
-      "vol": 288793.0,
-      "mcap": 341963356.0,
-      "float": 25292345.0,
-      "volm": 7.7,
-      "rvol": 0.87,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "daily_tightness"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "OFRM",
-      "name": "Once Upon a Farm, PBC",
-      "close": 12.36,
-      "chg": 4.04,
-      "vol": 495765.0,
-      "mcap": 522244047.0,
-      "float": 20311871.0,
-      "volm": 6.85,
-      "rvol": 1.12,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "CTNM",
-      "name": "Contineum Therapeutics, Inc.",
-      "close": 10.31,
-      "chg": 3.51,
-      "vol": 417154.0,
-      "mcap": 404830538.0,
-      "float": 31771457.0,
-      "volm": 7.54,
-      "rvol": 1.3,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "daily_tightness"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "YOU",
-      "name": "Clear Secure, Inc.",
-      "close": 53.24,
-      "chg": 3.04,
-      "vol": 2462334.0,
-      "mcap": 6990299431.0,
-      "float": 92468609.0,
-      "volm": 6.34,
-      "rvol": 1.35,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "LSCC",
-      "name": "Lattice Semiconductor Corporation",
-      "close": 157.19,
-      "chg": 2.26,
-      "vol": 4657634.0,
-      "mcap": 22356456821.0,
-      "float": 141043817.0,
-      "volm": 7.72,
-      "rvol": 0.78,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "mom_1m_large"
-      ],
-      "hits": 1,
-      "perf_1m": 31.69
-    },
-    {
-      "ticker": "COCO",
-      "name": "The Vita Coco Company, Inc.",
-      "close": 58.95,
-      "chg": 2.24,
-      "vol": 1117896.0,
-      "mcap": 3363914422.0,
-      "float": 48104035.0,
-      "volm": 5.87,
-      "rvol": 0.9,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "PLSE",
-      "name": "Pulse Biosciences, Inc",
-      "close": 51.09,
-      "chg": 2.18,
-      "vol": 274994.0,
-      "mcap": 3757614306.0,
-      "float": 22285464.0,
-      "volm": 6.02,
-      "rvol": 0.76,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "daily_tightness"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "HYMC",
-      "name": "Hycroft Mining Holding Corporation",
-      "close": 17.83,
-      "chg": 2.12,
-      "vol": 1891154.0,
-      "mcap": 1661462710.0,
-      "float": 48812365.0,
-      "volm": 8.61,
-      "rvol": 0.88,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "daily_tightness"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AGRO",
-      "name": "Adecoagro S.A.",
-      "close": 8.28,
-      "chg": 2.1,
-      "vol": 661044.0,
-      "mcap": 1194658807.0,
-      "float": 31141105.0,
-      "volm": 4.01,
-      "rvol": 1.71,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "CBLL",
-      "name": "CeriBell, Inc.",
-      "close": 30.3,
-      "chg": 2.05,
-      "vol": 440774.0,
-      "mcap": 1176700840.0,
-      "float": 25873476.0,
-      "volm": 3.75,
-      "rvol": 0.97,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "daily_tightness"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "SLDE",
-      "name": "Slide Insurance Holdings, Inc.",
-      "close": 25.55,
-      "chg": 1.83,
-      "vol": 1376596.0,
-      "mcap": 2995703015.0,
-      "float": 73761360.0,
-      "volm": 3.87,
-      "rvol": 0.9,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AXGN",
-      "name": "Axogen, Inc.",
-      "close": 63.95,
-      "chg": 1.8,
-      "vol": 1080012.0,
-      "mcap": 3819779315.0,
-      "float": 58265386.0,
-      "volm": 3.65,
-      "rvol": 0.76,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "VOR",
-      "name": "Vor Biopharma Inc.",
-      "close": 23.48,
-      "chg": 1.78,
-      "vol": 838005.0,
-      "mcap": 1442478407.0,
-      "float": 33678222.0,
-      "volm": 7.23,
-      "rvol": 0.47,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "daily_tightness"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "DGII",
-      "name": "Digi International Inc.",
-      "close": 60.78,
-      "chg": 1.55,
-      "vol": 548659.0,
-      "mcap": 2313802475.0,
-      "float": 36867553.0,
-      "volm": 4.52,
-      "rvol": 1.71,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "NPCE",
-      "name": "Neuropace, Inc.",
-      "close": 9.34,
-      "chg": 1.52,
-      "vol": 269409.0,
-      "mcap": 321777645.0,
-      "float": 26903496.0,
-      "volm": 6.38,
-      "rvol": 0.67,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "mom_1m_small"
-      ],
-      "hits": 1,
-      "perf_1m": 49.44
-    },
-    {
-      "ticker": "DMRA",
-      "name": "Damora Therapeutics, Inc.",
-      "close": 32.39,
-      "chg": 1.28,
-      "vol": 931640.0,
-      "mcap": 2005094603.0,
-      "float": 48252918.0,
-      "volm": 7.79,
-      "rvol": 1.24,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "mom_1m_small"
-      ],
-      "hits": 1,
-      "perf_1m": 46.49
-    },
-    {
-      "ticker": "FIX",
-      "name": "Comfort Systems USA, Inc.",
-      "close": 1104.16,
-      "chg": 1.14,
-      "vol": 427486.0,
-      "mcap": 38630032315.0,
-      "float": 34592833.0,
-      "volm": 4.7,
-      "rvol": 0.99,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "RGR",
-      "name": "Sturm, Ruger & Company, Inc.",
-      "close": 53.41,
-      "chg": 1.14,
-      "vol": 281891.0,
-      "mcap": 853398687.0,
-      "float": 13642704.0,
-      "volm": 3.67,
-      "rvol": 1.85,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "daily_tightness"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "NEXN",
-      "name": "Nexxen International Ltd.",
-      "close": 9.83,
-      "chg": 0.82,
-      "vol": 264922.0,
-      "mcap": 559832570.0,
-      "float": 34222096.0,
-      "volm": 5.05,
-      "rvol": 0.57,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "daily_tightness"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "PHAT",
-      "name": "Phathom Pharmaceuticals, Inc.",
-      "close": 5.54,
-      "chg": 0.73,
-      "vol": 1747754.0,
-      "mcap": 450355058.0,
-      "float": 51476298.0,
-      "volm": 8.62,
-      "rvol": 2.19,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "VCEL",
-      "name": "Vericel Corporation",
-      "close": 61.56,
-      "chg": 0.67,
-      "vol": 463157.0,
-      "mcap": 3141392713.0,
-      "float": 50421066.0,
-      "volm": 3.32,
-      "rvol": 0.78,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AAON",
-      "name": "AAON, Inc.",
-      "close": 82.81,
-      "chg": 0.66,
-      "vol": 884638.0,
-      "mcap": 6828721999.0,
-      "float": 68913334.0,
-      "volm": 5.78,
-      "rvol": 0.65,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
+      "hits": 2,
+      "perf_w": 21.88,
+      "perf_1m": 50.57
     },
     {
       "ticker": "CBIO",
       "name": "Crescent Biopharma, Inc.",
-      "close": 22.75,
-      "chg": 0.62,
-      "vol": 668326.0,
-      "mcap": 884871351.0,
+      "close": 22.85,
+      "chg": 0.44,
+      "vol": 714456.0,
+      "mcap": 888760871.0,
       "float": 32370269.0,
-      "volm": 10.79,
-      "rvol": 0.7,
+      "volm": 10.56,
+      "rvol": 0.75,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
+        "mom_1m_small",
         "daily_tightness"
       ],
-      "hits": 1
+      "hits": 2,
+      "perf_1m": 62.17
     },
     {
-      "ticker": "LMRI",
-      "name": "Lumexa Imaging Holdings, Inc.",
-      "close": 15.04,
-      "chg": 0.6,
-      "vol": 806286.0,
-      "mcap": 1445689689.0,
-      "float": 25578038.0,
-      "volm": 4.76,
-      "rvol": 2.25,
+      "ticker": "OOMA",
+      "name": "Ooma, Inc.",
+      "close": 22.53,
+      "chg": 0.22,
+      "vol": 359909.0,
+      "mcap": 626333970.0,
+      "float": 24425914.0,
+      "volm": 5.47,
+      "rvol": 0.68,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
+        "fundamental_growth",
         "daily_tightness"
       ],
-      "hits": 1
+      "hits": 2
     },
     {
-      "ticker": "MU",
-      "name": "Micron Technology, Inc.",
-      "close": 743.26,
-      "chg": 0.49,
-      "vol": 42431576.0,
-      "mcap": 952067278696.0,
-      "float": 1276692684.0,
-      "volm": 7.37,
-      "rvol": 1.11,
-      "pm_chg": 3.46,
-      "pm_vol": 69401.0,
-      "scans": [
-        "premarket_gappers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "LBRX",
-      "name": "LB Pharmaceuticals Inc",
-      "close": 44.03,
-      "chg": 0.46,
-      "vol": 318286.0,
-      "mcap": 1424944751.0,
-      "float": 23999783.0,
-      "volm": 6.46,
-      "rvol": 0.64,
+      "ticker": "DCTH",
+      "name": "Delcath Systems, Inc.",
+      "close": 20.98,
+      "chg": 0.1,
+      "vol": 568970.0,
+      "mcap": 729853611.0,
+      "float": 32181219.0,
+      "volm": 4.36,
+      "rvol": 0.97,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
+        "fundamental_growth",
+        "strongest_jk"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "DMRA",
+      "name": "Damora Therapeutics, Inc.",
+      "close": 31.95,
+      "chg": -1.36,
+      "vol": 413983.0,
+      "mcap": 1977856508.0,
+      "float": 48252918.0,
+      "volm": 7.46,
+      "rvol": 0.52,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_1w_small",
+        "mom_1m_small"
+      ],
+      "hits": 2,
+      "perf_w": 21.34,
+      "perf_1m": 46.06
+    },
+    {
+      "ticker": "DGII",
+      "name": "Digi International Inc.",
+      "close": 59.94,
+      "chg": -1.38,
+      "vol": 310055.0,
+      "mcap": 2294554756.0,
+      "float": 37073252.0,
+      "volm": 4.6,
+      "rvol": 0.94,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth",
         "daily_tightness"
       ],
-      "hits": 1
+      "hits": 2
     },
     {
-      "ticker": "SGHT",
-      "name": "Sight Sciences, Inc.",
-      "close": 13.53,
-      "chg": 0.37,
-      "vol": 994442.0,
-      "mcap": 751983516.0,
-      "float": 36198158.0,
-      "volm": 5.38,
-      "rvol": 1.44,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "mom_6m_small"
-      ],
-      "hits": 1,
-      "perf_6m": 164.26
-    },
-    {
-      "ticker": "FORM",
-      "name": "FormFactor, Inc.",
-      "close": 73.16,
-      "chg": 0.25,
-      "vol": 895363.0,
-      "mcap": 5735972107.0,
-      "float": 77800180.0,
-      "volm": 6.75,
+      "ticker": "BBNX",
+      "name": "Beta Bionics, Inc.",
+      "close": 23.47,
+      "chg": -2.94,
+      "vol": 1638399.0,
+      "mcap": 1275995042.0,
+      "float": 46794059.0,
+      "volm": 9.83,
       "rvol": 0.89,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
-        "fundamental_growth"
+        "mom_1w_small",
+        "mom_1m_small"
+      ],
+      "hits": 2,
+      "perf_w": 24.77,
+      "perf_1m": 44.7
+    },
+    {
+      "ticker": "INDP",
+      "name": "Indaptus Therapeutics, Inc.",
+      "close": 4.92,
+      "chg": -4.65,
+      "vol": 498303.0,
+      "mcap": 755724695.0,
+      "float": 7224871.0,
+      "volm": 12.75,
+      "rvol": 0.47,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_1w_small",
+        "mom_1m_small"
+      ],
+      "hits": 2,
+      "perf_w": 35.91,
+      "perf_1m": 55.21
+    },
+    {
+      "ticker": "LIDR",
+      "name": "AEye, Inc.",
+      "close": 1.07,
+      "chg": 82.56,
+      "vol": 194823911.0,
+      "mcap": 50084778.0,
+      "float": 44746439.0,
+      "volm": 9.26,
+      "rvol": 432.17,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "post_earnings_base"
       ],
       "hits": 1
     },
     {
-      "ticker": "KNSA",
-      "name": "Kiniksa Pharmaceuticals International, plc",
-      "close": 104.0,
-      "chg": 0.01,
-      "vol": 446046.0,
-      "mcap": 8171457012.0,
-      "float": 45530686.0,
-      "volm": 3.96,
-      "rvol": 0.54,
+      "ticker": "CANG",
+      "name": "Cango Inc.",
+      "close": 1.43,
+      "chg": 36.19,
+      "vol": 7654108.0,
+      "mcap": 57660412.0,
+      "float": 38291134.0,
+      "volm": 17.5,
+      "rvol": 15.75,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "post_earnings_base"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ETRA",
+      "name": "Electra Therapeutics, Inc.",
+      "close": 10.92,
+      "chg": 26.68,
+      "vol": 892303.0,
+      "mcap": 686505388.0,
+      "float": 38586001.0,
+      "volm": 14.25,
+      "rvol": 1.58,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_1w_small"
+      ],
+      "hits": 1,
+      "perf_w": 23.39
+    },
+    {
+      "ticker": "WOR",
+      "name": "Worthington Enterprises, Inc.",
+      "close": 64.95,
+      "chg": 19.61,
+      "vol": 1240623.0,
+      "mcap": 3199418264.0,
+      "float": 30957948.0,
+      "volm": 3.58,
+      "rvol": 4.94,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "post_earnings_base"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AZ",
+      "name": "A2Z Cust2Mate Solutions Corp.",
+      "close": 5.75,
+      "chg": 14.09,
+      "vol": 807596.0,
+      "mcap": 258849472.0,
+      "float": 35131164.0,
+      "volm": 9.08,
+      "rvol": 2.62,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "post_earnings_base"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "POWL",
+      "name": "Powell Industries, Inc.",
+      "close": 158.31,
+      "chg": 8.39,
+      "vol": 768240.0,
+      "mcap": 5771740796.0,
+      "float": 28693715.0,
+      "volm": 6.16,
+      "rvol": 1.15,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
@@ -1010,49 +682,49 @@
       "hits": 1
     },
     {
-      "ticker": "BLZE",
-      "name": "Backblaze, Inc.",
-      "close": 8.93,
-      "chg": 0.0,
-      "vol": 1132201.0,
-      "mcap": 564376026.0,
-      "float": 59800914.0,
-      "volm": 8.26,
-      "rvol": 0.72,
+      "ticker": "FICO",
+      "name": "Fair Isaac Corporation",
+      "close": 658.01,
+      "chg": 7.88,
+      "vol": 899541.0,
+      "mcap": 14068866221.0,
+      "float": 20667826.0,
+      "volm": 4.22,
+      "rvol": 1.55,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
         "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "MASS",
+      "name": "908 Devices Inc.",
+      "close": 9.8,
+      "chg": 7.57,
+      "vol": 207961.0,
+      "mcap": 407507480.0,
+      "float": 32888809.0,
+      "volm": 6.88,
+      "rvol": 0.76,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
       ],
       "hits": 1
     },
     {
       "ticker": "MTSI",
       "name": "MACOM Technology Solutions Holdings, Inc.",
-      "close": 231.37,
-      "chg": -0.01,
-      "vol": 908218.0,
-      "mcap": 17766337175.0,
+      "close": 247.8,
+      "chg": 7.1,
+      "vol": 1323304.0,
+      "mcap": 19027956845.0,
       "float": 71508990.0,
-      "volm": 7.02,
-      "rvol": 0.68,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "EME",
-      "name": "EMCOR Group, Inc.",
-      "close": 638.16,
-      "chg": -0.04,
-      "vol": 309554.0,
-      "mcap": 27939925150.0,
-      "float": 43461997.0,
-      "volm": 3.5,
-      "rvol": 0.91,
+      "volm": 7.07,
+      "rvol": 1.01,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
@@ -1063,661 +735,13 @@
     {
       "ticker": "AGX",
       "name": "Argan, Inc.",
-      "close": 306.03,
-      "chg": -0.04,
-      "vol": 236135.0,
-      "mcap": 4232615725.0,
+      "close": 327.36,
+      "chg": 6.97,
+      "vol": 272135.0,
+      "mcap": 4527625088.0,
       "float": 13358105.0,
-      "volm": 5.78,
-      "rvol": 0.79,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "PAYS",
-      "name": "Paysign, Inc.",
-      "close": 13.05,
-      "chg": -0.15,
-      "vol": 681413.0,
-      "mcap": 741949064.0,
-      "float": 41323695.0,
-      "volm": 5.94,
-      "rvol": 0.66,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "PICS",
-      "name": "PicS N.V.",
-      "close": 4.88,
-      "chg": -0.2,
-      "vol": 419887.0,
-      "mcap": 632387186.0,
-      "float": 22152580.0,
-      "volm": 10.39,
-      "rvol": 0.86,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "NESR",
-      "name": "National Energy Services Reunited Corp",
-      "close": 18.28,
-      "chg": -0.27,
-      "vol": 1135841.0,
-      "mcap": 1866811521.0,
-      "float": 93081234.0,
-      "volm": 4.9,
-      "rvol": 0.86,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "RSKD",
-      "name": "Riskified Ltd.",
-      "close": 10.18,
-      "chg": -0.39,
-      "vol": 867380.0,
-      "mcap": 1360115997.0,
-      "float": 82670339.0,
-      "volm": 5.09,
-      "rvol": 0.39,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "PI",
-      "name": "Impinj, Inc.",
-      "close": 189.44,
-      "chg": -0.53,
-      "vol": 339534.0,
-      "mcap": 5846038930.0,
-      "float": 30055337.0,
-      "volm": 6.05,
-      "rvol": 0.72,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "daily_tightness"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "KNTK",
-      "name": "Kinetik Holdings Inc.",
-      "close": 56.71,
-      "chg": -0.56,
-      "vol": 1094012.0,
-      "mcap": 9267012651.0,
-      "float": 65237952.0,
-      "volm": 2.5,
-      "rvol": 0.41,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "CHTR",
-      "name": "Charter Communications, Inc.",
-      "close": 173.47,
-      "chg": -0.62,
-      "vol": 1739305.0,
-      "mcap": 22370331121.0,
-      "float": 101318687.0,
-      "volm": 5.33,
-      "rvol": 0.55,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "mom_1m_large"
-      ],
-      "hits": 1,
-      "perf_1m": 30.29
-    },
-    {
-      "ticker": "WHD",
-      "name": "Cactus, Inc. Class A Common Stock",
-      "close": 54.16,
-      "chg": -0.7,
-      "vol": 712868.0,
-      "mcap": 4348009446.0,
-      "float": 69825387.0,
-      "volm": 3.74,
-      "rvol": 1.47,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "KPLT",
-      "name": "Katapult Holdings, Inc.",
-      "close": 9.21,
-      "chg": -0.75,
-      "vol": 110905.0,
-      "mcap": 781459751.0,
-      "float": 19833307.0,
-      "volm": 15.59,
-      "rvol": 0.33,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "daily_tightness"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ECO",
-      "name": "Okeanis Eco Tankers Corp.",
-      "close": 72.87,
-      "chg": -0.76,
-      "vol": 517445.0,
-      "mcap": 2794474336.0,
-      "float": 20001093.0,
-      "volm": 3.79,
-      "rvol": 0.73,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ECG",
-      "name": "Everus Construction Group, Inc.",
-      "close": 81.08,
-      "chg": -0.84,
-      "vol": 572448.0,
-      "mcap": 4140281873.0,
-      "float": 50846576.0,
-      "volm": 5.1,
-      "rvol": 0.9,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "STRL",
-      "name": "Sterling Infrastructure, Inc.",
-      "close": 284.35,
-      "chg": -0.92,
-      "vol": 522884.0,
-      "mcap": 8673396332.0,
-      "float": 29765194.0,
-      "volm": 6.89,
-      "rvol": 0.67,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "SBLK",
-      "name": "Star Bulk Carriers Corp.",
-      "close": 25.85,
-      "chg": -1.03,
-      "vol": 1575653.0,
-      "mcap": 3000445285.0,
-      "float": 85858183.0,
-      "volm": 2.95,
-      "rvol": 1.34,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ATI",
-      "name": "ATI Inc.",
-      "close": 202.73,
-      "chg": -1.07,
-      "vol": 2735527.0,
-      "mcap": 27535337373.0,
-      "float": 134389796.0,
-      "volm": 4.65,
-      "rvol": 1.39,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "strongest_10b_jk"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "PARR",
-      "name": "Par Pacific Holdings, Inc. Common Stock",
-      "close": 59.56,
-      "chg": -1.13,
-      "vol": 1151650.0,
-      "mcap": 2982583911.0,
-      "float": 48659571.0,
-      "volm": 4.34,
-      "rvol": 1.75,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "CDNA",
-      "name": "CareDx, Inc.",
-      "close": 81.7,
-      "chg": -1.39,
-      "vol": 1327346.0,
-      "mcap": 4292745508.0,
-      "float": 47826033.0,
-      "volm": 5.65,
+      "volm": 5.86,
       "rvol": 0.94,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "OOMA",
-      "name": "Ooma, Inc.",
-      "close": 22.48,
-      "chg": -1.4,
-      "vol": 481819.0,
-      "mcap": 624943962.0,
-      "float": 24425914.0,
-      "volm": 5.45,
-      "rvol": 0.93,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "TNK",
-      "name": "Teekay Tankers Ltd.",
-      "close": 82.07,
-      "chg": -1.69,
-      "vol": 431350.0,
-      "mcap": 2848432943.0,
-      "float": 24008457.0,
-      "volm": 3.13,
-      "rvol": 1.37,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ARW",
-      "name": "Arrow Electronics, Inc.",
-      "close": 163.99,
-      "chg": -1.7,
-      "vol": 562223.0,
-      "mcap": 8290926490.0,
-      "float": 50133019.0,
-      "volm": 3.82,
-      "rvol": 1.29,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "IESC",
-      "name": "IES Holdings, Inc.",
-      "close": 171.08,
-      "chg": -1.73,
-      "vol": 356331.0,
-      "mcap": 6828132855.0,
-      "float": 39023940.0,
-      "volm": 5.57,
-      "rvol": 0.89,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "HSHP",
-      "name": "Himalaya Shipping Ltd.",
-      "close": 14.89,
-      "chg": -1.91,
-      "vol": 320071.0,
-      "mcap": 702361287.0,
-      "float": 28243887.0,
-      "volm": 2.7,
-      "rvol": 0.89,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AUGO",
-      "name": "Aura Minerals Inc.",
-      "close": 64.88,
-      "chg": -1.92,
-      "vol": 446738.0,
-      "mcap": 5440502349.0,
-      "float": 35468753.0,
-      "volm": 5.81,
-      "rvol": 0.61,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AVAV",
-      "name": "AeroVironment, Inc.",
-      "close": 127.53,
-      "chg": -2.07,
-      "vol": 1336743.0,
-      "mcap": 6480779810.0,
-      "float": 38098538.0,
-      "volm": 7.14,
-      "rvol": 0.59,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "mom_1w_small"
-      ],
-      "hits": 1,
-      "perf_w": 27.68
-    },
-    {
-      "ticker": "FICO",
-      "name": "Fair Isaac Corporation",
-      "close": 609.96,
-      "chg": -2.14,
-      "vol": 771816.0,
-      "mcap": 13041511775.0,
-      "float": 20667826.0,
-      "volm": 4.05,
-      "rvol": 1.41,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "POWL",
-      "name": "Powell Industries, Inc.",
-      "close": 146.06,
-      "chg": -2.15,
-      "vol": 697316.0,
-      "mcap": 5325124749.0,
-      "float": 28693715.0,
-      "volm": 6.39,
-      "rvol": 1.01,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "TRIN",
-      "name": "Trinity Capital Inc.",
-      "close": 15.88,
-      "chg": -2.16,
-      "vol": 1426681.0,
-      "mcap": 1569200246.0,
-      "float": 94927785.0,
-      "volm": 1.83,
-      "rvol": 1.48,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ARDT",
-      "name": "Ardent Health, Inc.",
-      "close": 17.18,
-      "chg": -2.39,
-      "vol": 877421.0,
-      "mcap": 2421287166.0,
-      "float": 21968037.0,
-      "volm": 4.2,
-      "rvol": 0.76,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "daily_tightness"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "SCCO",
-      "name": "Southern Copper Corporation",
-      "close": 133.0,
-      "chg": -2.41,
-      "vol": 1718629.0,
-      "mcap": 113488007959.0,
-      "float": 84755887.0,
-      "volm": 3.93,
-      "rvol": 1.08,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "INSW",
-      "name": "International Seaways, Inc.",
-      "close": 90.07,
-      "chg": -2.46,
-      "vol": 841968.0,
-      "mcap": 4607561824.0,
-      "float": 43425530.0,
-      "volm": 3.57,
-      "rvol": 1.18,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "NXST",
-      "name": "Nexstar Media Group, Inc.",
-      "close": 197.67,
-      "chg": -2.6,
-      "vol": 409441.0,
-      "mcap": 6092392465.0,
-      "float": 28684642.0,
-      "volm": 4.22,
-      "rvol": 0.8,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "SBCF",
-      "name": "Seacoast Banking Corporation of Florida",
-      "close": 26.98,
-      "chg": -2.95,
-      "vol": 1052866.0,
-      "mcap": 2603086408.0,
-      "float": 94692454.0,
-      "volm": 2.68,
-      "rvol": 1.17,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "CHRD",
-      "name": "Chord Energy Corporation",
-      "close": 113.14,
-      "chg": -3.06,
-      "vol": 1309469.0,
-      "mcap": 6017146432.0,
-      "float": 50914298.0,
-      "volm": 3.31,
-      "rvol": 1.09,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "FIVE",
-      "name": "Five Below, Inc.",
-      "close": 186.02,
-      "chg": -3.06,
-      "vol": 1092138.0,
-      "mcap": 9926155012.0,
-      "float": 52426834.0,
-      "volm": 4.97,
-      "rvol": 0.65,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "IMAX",
-      "name": "Imax Corporation",
-      "close": 49.78,
-      "chg": -3.21,
-      "vol": 1363530.0,
-      "mcap": 2748000565.0,
-      "float": 44826853.0,
-      "volm": 3.42,
-      "rvol": 1.47,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ANIP",
-      "name": "ANI Pharmaceuticals, Inc.",
-      "close": 70.33,
-      "chg": -3.6,
-      "vol": 347798.0,
-      "mcap": 1598472780.0,
-      "float": 19972435.0,
-      "volm": 2.94,
-      "rvol": 1.06,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ALSN",
-      "name": "Allison Transmission Holdings, Inc.",
-      "close": 118.9,
-      "chg": -3.6,
-      "vol": 697658.0,
-      "mcap": 9765724465.0,
-      "float": 81459827.0,
-      "volm": 3.98,
-      "rvol": 0.97,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ELF",
-      "name": "e.l.f. Beauty, Inc.",
-      "close": 108.75,
-      "chg": -3.81,
-      "vol": 1450811.0,
-      "mcap": 6432305322.0,
-      "float": 57045731.0,
-      "volm": 5.06,
-      "rvol": 1.19,
-      "pm_chg": null,
-      "pm_vol": null,
-      "scans": [
-        "fundamental_growth"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "LIF",
-      "name": "Life360, Inc.",
-      "close": 35.8,
-      "chg": -4.38,
-      "vol": 988720.0,
-      "mcap": 2926840266.0,
-      "float": 78869439.0,
-      "volm": 5.03,
-      "rvol": 1.42,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
@@ -1728,13 +752,13 @@
     {
       "ticker": "LPG",
       "name": "Dorian LPG Ltd.",
-      "close": 42.9,
-      "chg": -4.58,
-      "vol": 614004.0,
-      "mcap": 1843124499.0,
+      "close": 45.86,
+      "chg": 6.9,
+      "vol": 663063.0,
+      "mcap": 1970295903.0,
       "float": 36960038.0,
-      "volm": 3.98,
-      "rvol": 1.16,
+      "volm": 4.02,
+      "rvol": 1.22,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
@@ -1743,32 +767,204 @@
       "hits": 1
     },
     {
-      "ticker": "SNDK",
-      "name": "Sandisk Corporation",
-      "close": 82.25,
-      "chg": -4.58,
-      "vol": 96877617.0,
-      "mcap": 93626390576.0,
-      "float": 1123334775.0,
-      "volm": 9.7,
-      "rvol": 0.82,
-      "pm_chg": 3.22,
-      "pm_vol": 405945.0,
+      "ticker": "FFIV",
+      "name": "F5, Inc.",
+      "close": 436.95,
+      "chg": 6.4,
+      "vol": 2256075.0,
+      "mcap": 24878223454.0,
+      "float": 56640146.0,
+      "volm": 5.44,
+      "rvol": 1.39,
+      "pm_chg": null,
+      "pm_vol": null,
       "scans": [
-        "premarket_gappers"
+        "mom_1m_large"
+      ],
+      "hits": 1,
+      "perf_1m": 43.22
+    },
+    {
+      "ticker": "AZTA",
+      "name": "Azenta, Inc.",
+      "close": 48.87,
+      "chg": 6.4,
+      "vol": 540096.0,
+      "mcap": 2049682130.0,
+      "float": 41280879.0,
+      "volm": 5.01,
+      "rvol": 0.78,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_6m_small"
+      ],
+      "hits": 1,
+      "perf_6m": 112.2
+    },
+    {
+      "ticker": "WGS",
+      "name": "GeneDx Holdings Corp.",
+      "close": 52.64,
+      "chg": 6.28,
+      "vol": 800002.0,
+      "mcap": 1577751952.0,
+      "float": 29042513.0,
+      "volm": 9.32,
+      "rvol": 0.94,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "OPTX",
+      "name": "Syntec Optics Holdings, Inc.",
+      "close": 7.45,
+      "chg": 6.28,
+      "vol": 220299.0,
+      "mcap": 300085120.0,
+      "float": 10565089.0,
+      "volm": 13.19,
+      "rvol": 0.53,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "OFRM",
+      "name": "Once Upon a Farm, PBC",
+      "close": 13.12,
+      "chg": 6.15,
+      "vol": 1421117.0,
+      "mcap": 554356120.0,
+      "float": 20311871.0,
+      "volm": 6.22,
+      "rvol": 3.19,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ECG",
+      "name": "Everus Construction Group, Inc.",
+      "close": 86.06,
+      "chg": 6.14,
+      "vol": 622405.0,
+      "mcap": 4394581657.0,
+      "float": 50846576.0,
+      "volm": 5.15,
+      "rvol": 1.08,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "FORM",
+      "name": "FormFactor, Inc.",
+      "close": 77.47,
+      "chg": 5.89,
+      "vol": 993030.0,
+      "mcap": 6073889571.0,
+      "float": 77800180.0,
+      "volm": 6.79,
+      "rvol": 1.06,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "NSIT",
+      "name": "Insight Enterprises, Inc.",
+      "close": 163.43,
+      "chg": 5.61,
+      "vol": 497384.0,
+      "mcap": 4708493649.0,
+      "float": 28407787.0,
+      "volm": 5.73,
+      "rvol": 0.9,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CRL",
+      "name": "Charles River Laboratories International, Inc.",
+      "close": 338.76,
+      "chg": 5.46,
+      "vol": 791941.0,
+      "mcap": 16232521869.0,
+      "float": 47381495.0,
+      "volm": 3.9,
+      "rvol": 0.75,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "STRL",
+      "name": "Sterling Infrastructure, Inc.",
+      "close": 299.15,
+      "chg": 5.2,
+      "vol": 650330.0,
+      "mcap": 9124834072.0,
+      "float": 29765194.0,
+      "volm": 7.02,
+      "rvol": 0.9,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "TGLS",
+      "name": "Tecnoglass Holdings Inc.",
+      "close": 56.86,
+      "chg": 4.87,
+      "vol": 509744.0,
+      "mcap": 2522566505.0,
+      "float": 23530886.0,
+      "volm": 4.88,
+      "rvol": 0.92,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
       ],
       "hits": 1
     },
     {
       "ticker": "PANL",
       "name": "Pangaea Logistics Solutions Ltd.",
-      "close": 7.91,
-      "chg": -4.93,
-      "vol": 470897.0,
-      "mcap": 517897503.0,
+      "close": 8.29,
+      "chg": 4.8,
+      "vol": 470823.0,
+      "mcap": 542777544.0,
       "float": 31303417.0,
-      "volm": 3.79,
-      "rvol": 1.04,
+      "volm": 3.84,
+      "rvol": 1.08,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
@@ -1777,15 +973,15 @@
       "hits": 1
     },
     {
-      "ticker": "CVI",
-      "name": "CVR Energy Inc.",
-      "close": 24.68,
-      "chg": -5.55,
-      "vol": 2825559.0,
-      "mcap": 2740611367.0,
-      "float": 32396449.0,
-      "volm": 5.78,
-      "rvol": 1.71,
+      "ticker": "ECO",
+      "name": "Okeanis Eco Tankers Corp.",
+      "close": 76.36,
+      "chg": 4.79,
+      "vol": 649892.0,
+      "mcap": 2928311616.0,
+      "float": 20001093.0,
+      "volm": 3.78,
+      "rvol": 0.95,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
@@ -1794,15 +990,15 @@
       "hits": 1
     },
     {
-      "ticker": "SEZL",
-      "name": "Sezzle Inc.",
-      "close": 141.85,
-      "chg": -5.68,
-      "vol": 627304.0,
-      "mcap": 4792175481.0,
-      "float": 18700294.0,
-      "volm": 7.86,
-      "rvol": 1.07,
+      "ticker": "HSHP",
+      "name": "Himalaya Shipping Ltd.",
+      "close": 15.56,
+      "chg": 4.5,
+      "vol": 250707.0,
+      "mcap": 733965189.0,
+      "float": 28243887.0,
+      "volm": 2.74,
+      "rvol": 0.7,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
@@ -1811,33 +1007,750 @@
       "hits": 1
     },
     {
-      "ticker": "BRVE",
-      "name": "Braveheart Bio, Inc.",
-      "close": 31.93,
-      "chg": -6.8,
-      "vol": 558101.0,
-      "mcap": 2869560276.0,
-      "float": 21070733.0,
-      "volm": 10.02,
-      "rvol": 0.68,
+      "ticker": "FIX",
+      "name": "Comfort Systems USA, Inc.",
+      "close": 1152.99,
+      "chg": 4.42,
+      "vol": 534351.0,
+      "mcap": 40338395103.0,
+      "float": 34592833.0,
+      "volm": 4.72,
+      "rvol": 1.24,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "GTE",
+      "name": "Gran Tierra Energy Inc.",
+      "close": 9.77,
+      "chg": 4.27,
+      "vol": 491239.0,
+      "mcap": 345680309.0,
+      "float": 34053709.0,
+      "volm": 4.04,
+      "rvol": 1.1,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "RDWR",
+      "name": "Radware Ltd.",
+      "close": 44.62,
+      "chg": 4.25,
+      "vol": 860510.0,
+      "mcap": 1877720627.0,
+      "float": 33976022.0,
+      "volm": 5.74,
+      "rvol": 1.63,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
         "mom_1m_small"
       ],
       "hits": 1,
-      "perf_1m": 56.44
+      "perf_1m": 42.97
+    },
+    {
+      "ticker": "INSW",
+      "name": "International Seaways, Inc.",
+      "close": 93.89,
+      "chg": 4.24,
+      "vol": 724005.0,
+      "mcap": 4802975412.0,
+      "float": 43425530.0,
+      "volm": 3.64,
+      "rvol": 0.97,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
     },
     {
       "ticker": "PWP",
       "name": "Perella Weinberg Partners",
-      "close": 9.75,
-      "chg": -7.67,
-      "vol": 2014164.0,
-      "mcap": 965471031.0,
+      "close": 10.16,
+      "chg": 4.21,
+      "vol": 2479977.0,
+      "mcap": 1006070286.0,
       "float": 74090604.0,
-      "volm": 5.5,
-      "rvol": 1.51,
+      "volm": 5.76,
+      "rvol": 1.81,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "TMCI",
+      "name": "Treace Medical Concepts, Inc.",
+      "close": 5.28,
+      "chg": 4.14,
+      "vol": 587872.0,
+      "mcap": 346154664.0,
+      "float": 48050204.0,
+      "volm": 10.46,
+      "rvol": 0.6,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_1w_small"
+      ],
+      "hits": 1,
+      "perf_w": 25.71
+    },
+    {
+      "ticker": "WBI",
+      "name": "WaterBridge Infrastructure LLC",
+      "close": 27.99,
+      "chg": 3.97,
+      "vol": 687144.0,
+      "mcap": 3461431111.0,
+      "float": 31294675.0,
+      "volm": 4.27,
+      "rvol": 1.29,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "IESC",
+      "name": "IES Holdings, Inc.",
+      "close": 177.79,
+      "chg": 3.92,
+      "vol": 301288.0,
+      "mcap": 7095942126.0,
+      "float": 39023940.0,
+      "volm": 5.57,
+      "rvol": 0.78,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CSTL",
+      "name": "Castle Biosciences, Inc.",
+      "close": 36.76,
+      "chg": 3.84,
+      "vol": 215157.0,
+      "mcap": 1132880415.0,
+      "float": 30201934.0,
+      "volm": 5.03,
+      "rvol": 0.5,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "FIVE",
+      "name": "Five Below, Inc.",
+      "close": 192.88,
+      "chg": 3.69,
+      "vol": 1381700.0,
+      "mcap": 10292209594.0,
+      "float": 52426834.0,
+      "volm": 4.94,
+      "rvol": 0.83,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CVLT",
+      "name": "Commvault Systems, Inc.",
+      "close": 173.18,
+      "chg": 3.6,
+      "vol": 746931.0,
+      "mcap": 7085242263.0,
+      "float": 40390105.0,
+      "volm": 4.98,
+      "rvol": 1.02,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AAMI",
+      "name": "Acadian Asset Management Inc.",
+      "close": 84.64,
+      "chg": 3.46,
+      "vol": 284268.0,
+      "mcap": 2988027223.0,
+      "float": 35120638.0,
+      "volm": 3.9,
+      "rvol": 0.96,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ARW",
+      "name": "Arrow Electronics, Inc.",
+      "close": 169.38,
+      "chg": 3.29,
+      "vol": 835910.0,
+      "mcap": 8563431394.0,
+      "float": 50133019.0,
+      "volm": 3.86,
+      "rvol": 1.89,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "SBLK",
+      "name": "Star Bulk Carriers Corp.",
+      "close": 26.65,
+      "chg": 3.09,
+      "vol": 960263.0,
+      "mcap": 3093302339.0,
+      "float": 85858183.0,
+      "volm": 3.01,
+      "rvol": 0.85,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "TNK",
+      "name": "Teekay Tankers Ltd.",
+      "close": 84.56,
+      "chg": 3.03,
+      "vol": 294730.0,
+      "mcap": 2934854138.0,
+      "float": 24008457.0,
+      "volm": 3.18,
+      "rvol": 0.89,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "SIBN",
+      "name": "SI-BONE, Inc.",
+      "close": 24.81,
+      "chg": 2.69,
+      "vol": 646665.0,
+      "mcap": 1119255674.0,
+      "float": 42901069.0,
+      "volm": 4.01,
+      "rvol": 1.01,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AXGN",
+      "name": "Axogen, Inc.",
+      "close": 65.66,
+      "chg": 2.67,
+      "vol": 1415364.0,
+      "mcap": 3921918906.0,
+      "float": 58265386.0,
+      "volm": 3.74,
+      "rvol": 1.03,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AAON",
+      "name": "AAON, Inc.",
+      "close": 84.89,
+      "chg": 2.51,
+      "vol": 1044393.0,
+      "mcap": 7000244139.0,
+      "float": 68913334.0,
+      "volm": 5.71,
+      "rvol": 0.77,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "GKOS",
+      "name": "Glaukos Corporation",
+      "close": 267.82,
+      "chg": 2.46,
+      "vol": 767901.0,
+      "mcap": 15854107338.0,
+      "float": 56846665.0,
+      "volm": 4.24,
+      "rvol": 0.42,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_6m_large"
+      ],
+      "hits": 1,
+      "perf_6m": 107.66
+    },
+    {
+      "ticker": "IBTA",
+      "name": "Ibotta, Inc.",
+      "close": 54.79,
+      "chg": 2.45,
+      "vol": 280216.0,
+      "mcap": 1285496026.0,
+      "float": 8400607.0,
+      "volm": 4.25,
+      "rvol": 0.61,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "EME",
+      "name": "EMCOR Group, Inc.",
+      "close": 653.24,
+      "chg": 2.36,
+      "vol": 383184.0,
+      "mcap": 28600155945.0,
+      "float": 43461997.0,
+      "volm": 3.51,
+      "rvol": 1.17,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "SPHR",
+      "name": "Sphere Entertainment Co.",
+      "close": 146.2,
+      "chg": 2.32,
+      "vol": 1276263.0,
+      "mcap": 5250569470.0,
+      "float": 27124228.0,
+      "volm": 4.98,
+      "rvol": 1.45,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ALSN",
+      "name": "Allison Transmission Holdings, Inc.",
+      "close": 121.62,
+      "chg": 2.29,
+      "vol": 1101039.0,
+      "mcap": 9989129183.0,
+      "float": 81459827.0,
+      "volm": 3.98,
+      "rvol": 1.52,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CAR",
+      "name": "Avis Budget Group, Inc.",
+      "close": 137.21,
+      "chg": 2.28,
+      "vol": 1015048.0,
+      "mcap": 4848702854.0,
+      "float": 34775717.0,
+      "volm": 5.51,
+      "rvol": 3.47,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "SBCF",
+      "name": "Seacoast Banking Corporation of Florida",
+      "close": 27.56,
+      "chg": 2.15,
+      "vol": 1854763.0,
+      "mcap": 2659046040.0,
+      "float": 94692454.0,
+      "volm": 2.75,
+      "rvol": 1.99,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ANIP",
+      "name": "ANI Pharmaceuticals, Inc.",
+      "close": 71.79,
+      "chg": 2.08,
+      "vol": 264574.0,
+      "mcap": 1631771927.0,
+      "float": 19972435.0,
+      "volm": 3.01,
+      "rvol": 0.78,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "DUOL",
+      "name": "Duolingo, Inc.",
+      "close": 164.4,
+      "chg": 1.92,
+      "vol": 743861.0,
+      "mcap": 7756063864.0,
+      "float": 40127596.0,
+      "volm": 5.86,
+      "rvol": 0.72,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "OSPN",
+      "name": "OneSpan Inc.",
+      "close": 24.72,
+      "chg": 1.85,
+      "vol": 499863.0,
+      "mcap": 912039242.0,
+      "float": 36148603.0,
+      "volm": 4.37,
+      "rvol": 0.93,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ARDT",
+      "name": "Ardent Health, Inc.",
+      "close": 17.49,
+      "chg": 1.8,
+      "vol": 842250.0,
+      "mcap": 2464977436.0,
+      "float": 21968037.0,
+      "volm": 4.25,
+      "rvol": 0.75,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "SLDE",
+      "name": "Slide Insurance Holdings, Inc.",
+      "close": 26.0,
+      "chg": 1.76,
+      "vol": 1478824.0,
+      "mcap": 3048464799.0,
+      "float": 73761360.0,
+      "volm": 3.96,
+      "rvol": 0.99,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CHRD",
+      "name": "Chord Energy Corporation",
+      "close": 114.98,
+      "chg": 1.63,
+      "vol": 941995.0,
+      "mcap": 6115003522.0,
+      "float": 50914298.0,
+      "volm": 3.27,
+      "rvol": 0.8,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "BLZE",
+      "name": "Backblaze, Inc.",
+      "close": 9.04,
+      "chg": 1.23,
+      "vol": 865740.0,
+      "mcap": 571328026.0,
+      "float": 59800914.0,
+      "volm": 8.2,
+      "rvol": 0.58,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "RSKD",
+      "name": "Riskified Ltd.",
+      "close": 10.3,
+      "chg": 1.18,
+      "vol": 1099277.0,
+      "mcap": 1376148804.0,
+      "float": 82670339.0,
+      "volm": 4.88,
+      "rvol": 0.53,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AUGO",
+      "name": "Aura Minerals Inc.",
+      "close": 65.6,
+      "chg": 1.11,
+      "vol": 636928.0,
+      "mcap": 5500877478.0,
+      "float": 35468753.0,
+      "volm": 5.71,
+      "rvol": 0.89,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "WHD",
+      "name": "Cactus, Inc. Class A Common Stock",
+      "close": 54.69,
+      "chg": 0.98,
+      "vol": 643535.0,
+      "mcap": 4390558196.0,
+      "float": 69825387.0,
+      "volm": 3.74,
+      "rvol": 1.3,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "SGHT",
+      "name": "Sight Sciences, Inc.",
+      "close": 13.66,
+      "chg": 0.96,
+      "vol": 609081.0,
+      "mcap": 759208793.0,
+      "float": 36198158.0,
+      "volm": 5.38,
+      "rvol": 0.82,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_6m_small"
+      ],
+      "hits": 1,
+      "perf_6m": 166.8
+    },
+    {
+      "ticker": "VCEL",
+      "name": "Vericel Corporation",
+      "close": 62.13,
+      "chg": 0.93,
+      "vol": 424369.0,
+      "mcap": 3170479674.0,
+      "float": 50421066.0,
+      "volm": 3.31,
+      "rvol": 0.73,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "PUBM",
+      "name": "PubMatic, Inc.",
+      "close": 22.55,
+      "chg": 0.89,
+      "vol": 388253.0,
+      "mcap": 1033663832.0,
+      "float": 37200666.0,
+      "volm": 5.17,
+      "rvol": 0.53,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ATI",
+      "name": "ATI Inc.",
+      "close": 204.17,
+      "chg": 0.71,
+      "vol": 1629332.0,
+      "mcap": 27730921735.0,
+      "float": 134389796.0,
+      "volm": 4.5,
+      "rvol": 0.78,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "strongest_10b_jk"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "SCCO",
+      "name": "Southern Copper Corporation",
+      "close": 133.9,
+      "chg": 0.68,
+      "vol": 2494557.0,
+      "mcap": 114255977551.0,
+      "float": 84755887.0,
+      "volm": 3.8,
+      "rvol": 1.61,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "PARR",
+      "name": "Par Pacific Holdings, Inc. Common Stock",
+      "close": 59.92,
+      "chg": 0.6,
+      "vol": 918095.0,
+      "mcap": 3000611604.0,
+      "float": 48659571.0,
+      "volm": 4.43,
+      "rvol": 1.32,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ELF",
+      "name": "e.l.f. Beauty, Inc.",
+      "close": 109.22,
+      "chg": 0.43,
+      "vol": 843152.0,
+      "mcap": 6460104849.0,
+      "float": 57045731.0,
+      "volm": 5.03,
+      "rvol": 0.71,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "KNSA",
+      "name": "Kiniksa Pharmaceuticals International, plc",
+      "close": 104.13,
+      "chg": 0.12,
+      "vol": 505029.0,
+      "mcap": 8181671501.0,
+      "float": 45530686.0,
+      "volm": 3.87,
+      "rvol": 0.62,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "KNTK",
+      "name": "Kinetik Holdings Inc.",
+      "close": 56.66,
+      "chg": -0.09,
+      "vol": 1740626.0,
+      "mcap": 9258842171.0,
+      "float": 65237952.0,
+      "volm": 2.42,
+      "rvol": 0.92,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
@@ -1848,13 +1761,13 @@
     {
       "ticker": "HGV",
       "name": "Hilton Grand Vacations Inc.",
-      "close": 38.69,
-      "chg": -7.77,
-      "vol": 2485611.0,
-      "mcap": 2933581221.0,
+      "close": 38.6,
+      "chg": -0.23,
+      "vol": 1548381.0,
+      "mcap": 2926757019.0,
       "float": 61809831.0,
-      "volm": 3.44,
-      "rvol": 1.51,
+      "volm": 3.43,
+      "rvol": 0.87,
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
@@ -1863,19 +1776,225 @@
       "hits": 1
     },
     {
-      "ticker": "ABSI",
-      "name": "Absci Corporation",
-      "close": 6.86,
-      "chg": -33.32,
-      "vol": 88115896.0,
-      "mcap": 1184172559.0,
-      "float": 149119357.0,
-      "volm": 10.72,
-      "rvol": 20.02,
-      "pm_chg": 4.76,
-      "pm_vol": 62664.0,
+      "ticker": "TRIN",
+      "name": "Trinity Capital Inc.",
+      "close": 15.84,
+      "chg": -0.25,
+      "vol": 1325758.0,
+      "mcap": 1565247656.0,
+      "float": 94927785.0,
+      "volm": 1.83,
+      "rvol": 1.38,
+      "pm_chg": null,
+      "pm_vol": null,
       "scans": [
-        "premarket_gappers"
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "NXST",
+      "name": "Nexstar Media Group, Inc.",
+      "close": 196.73,
+      "chg": -0.48,
+      "vol": 454599.0,
+      "mcap": 6063420734.0,
+      "float": 28684642.0,
+      "volm": 4.2,
+      "rvol": 0.9,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "PICS",
+      "name": "PicS N.V.",
+      "close": 4.85,
+      "chg": -0.61,
+      "vol": 277160.0,
+      "mcap": 628499592.0,
+      "float": 22152580.0,
+      "volm": 10.29,
+      "rvol": 0.57,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ETON",
+      "name": "Eton Pharmaceuticals, Inc.",
+      "close": 66.65,
+      "chg": -0.69,
+      "vol": 466362.0,
+      "mcap": 1922333619.0,
+      "float": 27421174.0,
+      "volm": 6.37,
+      "rvol": 0.57,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_6m_small"
+      ],
+      "hits": 1,
+      "perf_6m": 100.09
+    },
+    {
+      "ticker": "IMAX",
+      "name": "Imax Corporation",
+      "close": 49.37,
+      "chg": -0.82,
+      "vol": 941371.0,
+      "mcap": 2725367291.0,
+      "float": 44826853.0,
+      "volm": 3.35,
+      "rvol": 0.95,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "NESR",
+      "name": "National Energy Services Reunited Corp",
+      "close": 18.11,
+      "chg": -0.93,
+      "vol": 1460498.0,
+      "mcap": 1849450659.0,
+      "float": 93081234.0,
+      "volm": 4.88,
+      "rvol": 1.11,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "LIFE",
+      "name": "Ethos Technologies Inc.",
+      "close": 40.91,
+      "chg": -1.06,
+      "vol": 2107182.0,
+      "mcap": 2659771596.0,
+      "float": 16803854.0,
+      "volm": 6.98,
+      "rvol": 0.91,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "mom_6m_small"
+      ],
+      "hits": 1,
+      "perf_6m": 157.3
+    },
+    {
+      "ticker": "COCO",
+      "name": "The Vita Coco Company, Inc.",
+      "close": 58.23,
+      "chg": -1.22,
+      "vol": 1151300.0,
+      "mcap": 3322828497.0,
+      "float": 48104035.0,
+      "volm": 6.09,
+      "rvol": 0.96,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "AGRO",
+      "name": "Adecoagro S.A.",
+      "close": 8.17,
+      "chg": -1.33,
+      "vol": 508780.0,
+      "mcap": 1178787748.0,
+      "float": 31141105.0,
+      "volm": 3.9,
+      "rvol": 1.23,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "YOU",
+      "name": "Clear Secure, Inc.",
+      "close": 52.53,
+      "chg": -1.33,
+      "vol": 2179829.0,
+      "mcap": 6897078394.0,
+      "float": 92468609.0,
+      "volm": 6.37,
+      "rvol": 1.18,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "PHAT",
+      "name": "Phathom Pharmaceuticals, Inc.",
+      "close": 5.39,
+      "chg": -2.71,
+      "vol": 682267.0,
+      "mcap": 438161326.0,
+      "float": 51476298.0,
+      "volm": 8.61,
+      "rvol": 0.79,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "LIF",
+      "name": "Life360, Inc.",
+      "close": 34.6,
+      "chg": -3.35,
+      "vol": 1350518.0,
+      "mcap": 2828733932.0,
+      "float": 78869439.0,
+      "volm": 5.15,
+      "rvol": 1.84,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "CVI",
+      "name": "CVR Energy Inc.",
+      "close": 23.58,
+      "chg": -4.46,
+      "vol": 3314966.0,
+      "mcap": 2618461058.0,
+      "float": 32396449.0,
+      "volm": 5.85,
+      "rvol": 1.84,
+      "pm_chg": null,
+      "pm_vol": null,
+      "scans": [
+        "fundamental_growth"
       ],
       "hits": 1
     }
