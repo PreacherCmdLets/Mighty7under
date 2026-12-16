@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-16T06:46:25.190810+00:00",
-  "updated_label": "2026-12-16 00:46 CST",
+  "updated_utc": "2026-12-16T09:36:44.227289+00:00",
+  "updated_label": "2026-12-16 03:36 CST",
   "source": "TradingView Screener",
   "scans": [
     {
@@ -129,9 +129,9 @@
       "group": "Pre-Market",
       "mcap_group": null,
       "timeframe": null,
-      "count": 0,
-      "ok": false,
-      "skipped": true
+      "count": 3,
+      "ok": true,
+      "skipped": false
     },
     {
       "id": "daily_tightness",
@@ -159,9 +159,9 @@
       "pm_vol": null,
       "scans": [
         "mom_3m_small",
+        "fundamental_growth",
         "mom_6m_small",
-        "strongest_jk",
-        "fundamental_growth"
+        "strongest_jk"
       ],
       "hits": 4,
       "perf_3m": 76.45,
@@ -180,13 +180,13 @@
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
-        "mom_1m_small",
         "mom_1w_small",
-        "fundamental_growth"
+        "fundamental_growth",
+        "mom_1m_small"
       ],
       "hits": 3,
-      "perf_1m": 50.71,
-      "perf_w": 26.35
+      "perf_w": 26.35,
+      "perf_1m": 50.71
     },
     {
       "ticker": "DCTH",
@@ -201,8 +201,8 @@
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
-        "strongest_jk",
         "fundamental_growth",
+        "strongest_jk",
         "daily_tightness"
       ],
       "hits": 3
@@ -259,12 +259,12 @@
       "pm_chg": null,
       "pm_vol": null,
       "scans": [
-        "mom_1m_small",
-        "mom_1w_small"
+        "mom_1w_small",
+        "mom_1m_small"
       ],
       "hits": 2,
-      "perf_1m": 52.03,
-      "perf_w": 41.61
+      "perf_w": 41.61,
+      "perf_1m": 52.03
     },
     {
       "ticker": "ATRC",
@@ -920,6 +920,23 @@
       "pm_vol": null,
       "scans": [
         "daily_tightness"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "close": 743.26,
+      "chg": 0.49,
+      "vol": 42431576.0,
+      "mcap": 952067278696.0,
+      "float": 1276692684.0,
+      "volm": 7.37,
+      "rvol": 1.11,
+      "pm_chg": 3.46,
+      "pm_vol": 69401.0,
+      "scans": [
+        "premarket_gappers"
       ],
       "hits": 1
     },
@@ -1726,6 +1743,23 @@
       "hits": 1
     },
     {
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "close": 82.25,
+      "chg": -4.58,
+      "vol": 96877617.0,
+      "mcap": 93626390576.0,
+      "float": 1123334775.0,
+      "volm": 9.7,
+      "rvol": 0.82,
+      "pm_chg": 3.22,
+      "pm_vol": 405945.0,
+      "scans": [
+        "premarket_gappers"
+      ],
+      "hits": 1
+    },
+    {
       "ticker": "PANL",
       "name": "Pangaea Logistics Solutions Ltd.",
       "close": 7.91,
@@ -1825,6 +1859,23 @@
       "pm_vol": null,
       "scans": [
         "fundamental_growth"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ABSI",
+      "name": "Absci Corporation",
+      "close": 6.86,
+      "chg": -33.32,
+      "vol": 88115896.0,
+      "mcap": 1184172559.0,
+      "float": 149119357.0,
+      "volm": 10.72,
+      "rvol": 20.02,
+      "pm_chg": 4.76,
+      "pm_vol": 62664.0,
+      "scans": [
+        "premarket_gappers"
       ],
       "hits": 1
     }
