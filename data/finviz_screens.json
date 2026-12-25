@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-24T19:39:49.008010+00:00",
-  "updated_label": "2026-12-24 13:39 CST",
+  "updated_utc": "2026-12-25T01:44:10.670551+00:00",
+  "updated_label": "2026-12-24 19:44 CST",
   "source": "Finviz",
   "screens": [
     {
@@ -15,7 +15,7 @@
       "id": "high_tight_flag",
       "label": "High Tight Flag",
       "group": "Themes & Squeeze",
-      "count": 18,
+      "count": 23,
       "ok": true,
       "url": "https://finviz.com/screener.ashx?v=111&f=cap_smallover,ind_stocksonly,sh_avgvol_o1000,sh_float_u100,sh_short_o30&ft=4"
     },
@@ -23,7 +23,7 @@
       "id": "pm_hottest",
       "label": "PM Hottest",
       "group": "Themes & Squeeze",
-      "count": 18,
+      "count": 23,
       "ok": true,
       "url": "https://finviz.com/screener.ashx?v=111&f=cap_smallover,sh_avgvol_o1000,sh_float_u100,sh_short_o30&ft=4"
     },
@@ -31,7 +31,7 @@
       "id": "net_pos_inst",
       "label": "Net-Positive Institution",
       "group": "Institutional & Growth",
-      "count": 3,
+      "count": 0,
       "ok": true,
       "url": "https://finviz.com/screener.ashx?v=111&f=cap_midover,fa_salesqoq_high,fa_salesyoyttm_high,sh_avgvol_o500,sh_curvol_o2000,sh_insttrans_pos,ta_highlow20d_b5h,ta_highlow50d_b5h,ta_volatility_wo4&ft=4"
     },
@@ -39,7 +39,7 @@
       "id": "adr_weekly",
       "label": "ADR% Weekly",
       "group": "Institutional & Growth",
-      "count": 7,
+      "count": 4,
       "ok": true,
       "url": "https://finviz.com/screener.ashx?v=111&f=cap_midover,fa_salesqoq_high,fa_salesyoyttm_high,sh_avgvol_o2000,sh_curvol_o1000,sh_insttrans_pos,ta_highlow20d_a5h,ta_highlow50d_a5h,ta_volatility_wo4&ft=4"
     },
@@ -63,7 +63,7 @@
       "id": "bull_snorts",
       "label": "Bull Snorts",
       "group": "Momentum & Setups",
-      "count": 2,
+      "count": 1,
       "ok": true,
       "url": "https://finviz.com/screener.ashx?v=111&f=sh_avgvol_o500,sh_price_o20,sh_relvol_o3&ft=4"
     },
@@ -95,7 +95,7 @@
       "id": "pm_base",
       "label": "PM Base",
       "group": "Momentum & Setups",
-      "count": 5,
+      "count": 4,
       "ok": true,
       "url": "https://finviz.com/screener.ashx?v=111&f=cap_smallover,sh_avgvol_o1000,sh_curvol_o1000,sh_insttrans_pos,sh_price_o1,ta_alltime_b70h,ta_highlow50d_a15h,ta_highlow52w_b30h,ta_perf_ytddown,ta_sma200_-20to20-a,ta_volatility_wo4&ft=4"
     },
@@ -110,19 +110,19 @@
   ],
   "rows": [
     {
-      "ticker": "CBRS",
-      "name": "Cerebras Systems Inc",
+      "ticker": "QMCO",
+      "name": "Quantum Corp",
       "sector": "Technology",
-      "industry": "Semiconductors",
-      "close": 131.31,
-      "chg": 0.0078,
-      "vol": 2480763.0,
-      "mcap": 30110000000.0,
+      "industry": "Computer Hardware",
+      "close": 20.86,
+      "chg": 0.0659,
+      "vol": 1076805.0,
+      "mcap": 825170000.0,
       "pe": null,
       "screens": [
-        "net_pos_inst",
-        "adr_weekly",
-        "ipo"
+        "high_tight_flag",
+        "pm_hottest",
+        "doublers"
       ],
       "hits": 3
     },
@@ -133,7 +133,7 @@
       "industry": "Health Information Services",
       "close": 131.26,
       "chg": 0.0009,
-      "vol": 323185.0,
+      "vol": 156692.0,
       "mcap": 10670000000.0,
       "pe": 66.11,
       "screens": [
@@ -150,7 +150,7 @@
       "industry": "Software - Infrastructure",
       "close": 46.05,
       "chg": -0.0093,
-      "vol": 907076.0,
+      "vol": 479247.0,
       "mcap": 3550000000.0,
       "pe": 71.42,
       "screens": [
@@ -161,13 +161,46 @@
       "hits": 3
     },
     {
+      "ticker": "AXTI",
+      "name": "AXT Inc",
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment & Materials",
+      "close": 35.21,
+      "chg": -0.038,
+      "vol": 2974747.0,
+      "mcap": 2310000000.0,
+      "pe": 77.73,
+      "screens": [
+        "high_tight_flag",
+        "pm_hottest",
+        "doublers"
+      ],
+      "hits": 3
+    },
+    {
+      "ticker": "PLAY",
+      "name": "Dave & Buster's Entertainment Inc",
+      "sector": "Consumer Cyclical",
+      "industry": "Leisure",
+      "close": 9.44,
+      "chg": 0.0789,
+      "vol": 1042412.0,
+      "mcap": 329280000.0,
+      "pe": null,
+      "screens": [
+        "high_tight_flag",
+        "pm_hottest"
+      ],
+      "hits": 2
+    },
+    {
       "ticker": "EROC",
       "name": "ERock Inc",
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
       "close": 8.77,
       "chg": 0.0669,
-      "vol": 1492260.0,
+      "vol": 815092.0,
       "mcap": 1920000000.0,
       "pe": null,
       "screens": [
@@ -183,7 +216,7 @@
       "industry": "Software - Application",
       "close": 24.85,
       "chg": 0.0376,
-      "vol": 226426.0,
+      "vol": 172768.0,
       "mcap": 1140000000.0,
       "pe": null,
       "screens": [
@@ -199,7 +232,7 @@
       "industry": "Oil & Gas Equipment & Services",
       "close": 6.08,
       "chg": 0.027,
-      "vol": 1992750.0,
+      "vol": 887541.0,
       "mcap": 761570000.0,
       "pe": null,
       "screens": [
@@ -215,7 +248,7 @@
       "industry": "Software - Infrastructure",
       "close": 40.01,
       "chg": 0.0254,
-      "vol": 4747258.0,
+      "vol": 4018499.0,
       "mcap": 16670000000.0,
       "pe": null,
       "screens": [
@@ -231,7 +264,7 @@
       "industry": "Specialty Industrial Machinery",
       "close": 7.9,
       "chg": 0.0233,
-      "vol": 1515832.0,
+      "vol": 1210902.0,
       "mcap": 426450000.0,
       "pe": null,
       "screens": [
@@ -247,7 +280,7 @@
       "industry": "Drug Manufacturers - Specialty & Generic",
       "close": 69.28,
       "chg": 0.0227,
-      "vol": 259396.0,
+      "vol": 169726.0,
       "mcap": 2000000000.0,
       "pe": 45.9,
       "screens": [
@@ -263,7 +296,7 @@
       "industry": "Coking Coal",
       "close": 6.88,
       "chg": 0.0178,
-      "vol": 1771046.0,
+      "vol": 1221053.0,
       "mcap": 402570000.0,
       "pe": null,
       "screens": [
@@ -279,12 +312,28 @@
       "industry": "Oil & Gas Midstream",
       "close": 316.52,
       "chg": 0.0172,
-      "vol": 531309.0,
+      "vol": 331538.0,
       "mcap": 67880000000.0,
       "pe": 27.97,
       "screens": [
         "fundies",
         "new_high"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "UROY",
+      "name": "Uranium Royalty Corp",
+      "sector": "Energy",
+      "industry": "Uranium",
+      "close": 2.46,
+      "chg": 0.0165,
+      "vol": 1345323.0,
+      "mcap": 937430000.0,
+      "pe": 106.49,
+      "screens": [
+        "high_tight_flag",
+        "pm_hottest"
       ],
       "hits": 2
     },
@@ -295,7 +344,7 @@
       "industry": "Software - Infrastructure",
       "close": 43.0,
       "chg": 0.0153,
-      "vol": 421419.0,
+      "vol": 180776.0,
       "mcap": 3220000000.0,
       "pe": 59.02,
       "screens": [
@@ -311,7 +360,7 @@
       "industry": "Internet Content & Information",
       "close": 4.16,
       "chg": 0.0146,
-      "vol": 834357.0,
+      "vol": 557236.0,
       "mcap": 2060000000.0,
       "pe": null,
       "screens": [
@@ -327,12 +376,28 @@
       "industry": "Software - Infrastructure",
       "close": 202.14,
       "chg": 0.0137,
-      "vol": 2227273.0,
+      "vol": 1858272.0,
       "mcap": 148510000000.0,
       "pe": 65.82,
       "screens": [
         "doublers",
         "new_high"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "SYM",
+      "name": "Symbotic Inc",
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "close": 34.07,
+      "chg": 0.0134,
+      "vol": 645879.0,
+      "mcap": 20640000000.0,
+      "pe": 163.09,
+      "screens": [
+        "high_tight_flag",
+        "pm_hottest"
       ],
       "hits": 2
     },
@@ -343,7 +408,7 @@
       "industry": "Biotechnology",
       "close": 9.28,
       "chg": 0.0131,
-      "vol": 1030933.0,
+      "vol": 831362.0,
       "mcap": 792970000.0,
       "pe": null,
       "screens": [
@@ -359,7 +424,7 @@
       "industry": "Rental & Leasing Services",
       "close": 18.36,
       "chg": 0.0121,
-      "vol": 2058679.0,
+      "vol": 1483283.0,
       "mcap": 4670000000.0,
       "pe": 138.99,
       "screens": [
@@ -375,7 +440,7 @@
       "industry": "REIT - Residential",
       "close": 36.66,
       "chg": 0.0099,
-      "vol": 1026138.0,
+      "vol": 471420.0,
       "mcap": 12340000000.0,
       "pe": null,
       "screens": [
@@ -391,7 +456,7 @@
       "industry": "Internet Content & Information",
       "close": 13.64,
       "chg": 0.0089,
-      "vol": 418032.0,
+      "vol": 298220.0,
       "mcap": 545680000.0,
       "pe": null,
       "screens": [
@@ -407,12 +472,28 @@
       "industry": "Software - Infrastructure",
       "close": 500.95,
       "chg": 0.0088,
-      "vol": 2708450.0,
+      "vol": 2294173.0,
       "mcap": 411280000000.0,
       "pe": 812.44,
       "screens": [
         "doublers",
         "new_high"
+      ],
+      "hits": 2
+    },
+    {
+      "ticker": "CBRS",
+      "name": "Cerebras Systems Inc",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "close": 131.31,
+      "chg": 0.0078,
+      "vol": 1809553.0,
+      "mcap": 30110000000.0,
+      "pe": null,
+      "screens": [
+        "adr_weekly",
+        "ipo"
       ],
       "hits": 2
     },
@@ -423,28 +504,12 @@
       "industry": "Oil & Gas E&P",
       "close": 10.75,
       "chg": 0.0075,
-      "vol": 957289.0,
+      "vol": 479815.0,
       "mcap": 3160000000.0,
       "pe": 7.58,
       "screens": [
         "high_tight_flag",
         "pm_hottest"
-      ],
-      "hits": 2
-    },
-    {
-      "ticker": "QXO",
-      "name": "QXO Inc",
-      "sector": "Industrials",
-      "industry": "Industrial Distribution",
-      "close": 10.81,
-      "chg": 0.0075,
-      "vol": 6203610.0,
-      "mcap": 11240000000.0,
-      "pe": null,
-      "screens": [
-        "net_pos_inst",
-        "adr_weekly"
       ],
       "hits": 2
     },
@@ -455,7 +520,7 @@
       "industry": "Software - Infrastructure",
       "close": 34.57,
       "chg": 0.0073,
-      "vol": 3129720.0,
+      "vol": 1643359.0,
       "mcap": 11990000000.0,
       "pe": null,
       "screens": [
@@ -471,7 +536,7 @@
       "industry": "Credit Services",
       "close": 18.38,
       "chg": 0.0071,
-      "vol": 2247191.0,
+      "vol": 1744821.0,
       "mcap": 1820000000.0,
       "pe": 31.16,
       "screens": [
@@ -487,7 +552,7 @@
       "industry": "Specialty Retail",
       "close": 56.89,
       "chg": 0.0064,
-      "vol": 819422.0,
+      "vol": 478241.0,
       "mcap": 1080000000.0,
       "pe": 16.83,
       "screens": [
@@ -503,7 +568,7 @@
       "industry": "Medical Devices",
       "close": 67.41,
       "chg": 0.0054,
-      "vol": 266319.0,
+      "vol": 195890.0,
       "mcap": 4030000000.0,
       "pe": null,
       "screens": [
@@ -519,28 +584,12 @@
       "industry": "Furnishings, Fixtures & Appliances",
       "close": 245.93,
       "chg": 0.0052,
-      "vol": 722017.0,
+      "vol": 383430.0,
       "mcap": 34650000000.0,
       "pe": 41.28,
       "screens": [
         "fundies",
         "doublers"
-      ],
-      "hits": 2
-    },
-    {
-      "ticker": "BULL",
-      "name": "Webull Corp",
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "close": 3.99,
-      "chg": 0.005,
-      "vol": 5232713.0,
-      "mcap": 2160000000.0,
-      "pe": 60.0,
-      "screens": [
-        "net_pos_inst",
-        "adr_weekly"
       ],
       "hits": 2
     },
@@ -551,7 +600,7 @@
       "industry": "Medical Care Facilities",
       "close": 45.61,
       "chg": 0.0026,
-      "vol": 213790.0,
+      "vol": 94303.0,
       "mcap": 5770000000.0,
       "pe": 27.53,
       "screens": [
@@ -567,7 +616,7 @@
       "industry": "Oil & Gas Midstream",
       "close": 20.54,
       "chg": 0.0015,
-      "vol": 311586.0,
+      "vol": 164168.0,
       "mcap": 5960000000.0,
       "pe": 4.98,
       "screens": [
@@ -583,7 +632,7 @@
       "industry": "Software - Infrastructure",
       "close": 27.39,
       "chg": 0.0,
-      "vol": 2132385.0,
+      "vol": 1506187.0,
       "mcap": 5860000000.0,
       "pe": 16.59,
       "screens": [
@@ -599,7 +648,7 @@
       "industry": "Medical Devices",
       "close": 279.22,
       "chg": -0.0008,
-      "vol": 282188.0,
+      "vol": 156887.0,
       "mcap": 16530000000.0,
       "pe": null,
       "screens": [
@@ -615,7 +664,7 @@
       "industry": "Oil & Gas E&P",
       "close": 11.03,
       "chg": -0.0018,
-      "vol": 553506.0,
+      "vol": 284109.0,
       "mcap": 1190000000.0,
       "pe": 5.13,
       "screens": [
@@ -631,7 +680,7 @@
       "industry": "Gold",
       "close": 17.11,
       "chg": -0.0075,
-      "vol": 846173.0,
+      "vol": 612874.0,
       "mcap": 1590000000.0,
       "pe": null,
       "screens": [
@@ -647,7 +696,7 @@
       "industry": "Biotechnology",
       "close": 25.74,
       "chg": -0.0081,
-      "vol": 1292204.0,
+      "vol": 844706.0,
       "mcap": 5690000000.0,
       "pe": null,
       "screens": [
@@ -663,7 +712,7 @@
       "industry": "Electrical Equipment & Parts",
       "close": 6.11,
       "chg": -0.0089,
-      "vol": 3530350.0,
+      "vol": 2580352.0,
       "mcap": 489290000.0,
       "pe": null,
       "screens": [
@@ -679,7 +728,7 @@
       "industry": "Semiconductors",
       "close": 26.89,
       "chg": -0.0099,
-      "vol": 873609.0,
+      "vol": 528154.0,
       "mcap": 1440000000.0,
       "pe": null,
       "screens": [
@@ -695,7 +744,7 @@
       "industry": "Furnishings, Fixtures & Appliances",
       "close": 21.15,
       "chg": -0.0112,
-      "vol": 2327630.0,
+      "vol": 1174616.0,
       "mcap": 1390000000.0,
       "pe": null,
       "screens": [
@@ -711,7 +760,7 @@
       "industry": "Solar",
       "close": 4.58,
       "chg": -0.0214,
-      "vol": 2000464.0,
+      "vol": 1332798.0,
       "mcap": 310970000.0,
       "pe": null,
       "screens": [
@@ -727,7 +776,7 @@
       "industry": "Information Technology Services",
       "close": 8.14,
       "chg": -0.1123,
-      "vol": 2737114.0,
+      "vol": 2031021.0,
       "mcap": 368640000.0,
       "pe": null,
       "screens": [
@@ -737,13 +786,28 @@
       "hits": 2
     },
     {
+      "ticker": "ONDL",
+      "name": "Defiance Daily Target 2X Long ONDS ETF",
+      "sector": null,
+      "industry": null,
+      "close": 1.81,
+      "chg": 0.1908,
+      "vol": 1371273.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
       "ticker": "MSTU",
       "name": "T-Rex 2X Long MSTR Daily Target ETF",
       "sector": null,
       "industry": null,
       "close": 5.62,
       "chg": 0.1421,
-      "vol": 23048183.0,
+      "vol": 14819794.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -758,7 +822,7 @@
       "industry": null,
       "close": 2.54,
       "chg": 0.139,
-      "vol": 19978149.0,
+      "vol": 15042581.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -773,7 +837,7 @@
       "industry": "Software - Infrastructure",
       "close": 21.83,
       "chg": 0.1376,
-      "vol": 2059707.0,
+      "vol": 1500004.0,
       "mcap": 1500000000.0,
       "pe": 107.11,
       "screens": [
@@ -788,7 +852,7 @@
       "industry": null,
       "close": 6.23,
       "chg": 0.1046,
-      "vol": 19700838.0,
+      "vol": 12927472.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -803,7 +867,7 @@
       "industry": null,
       "close": 4.77,
       "chg": 0.1016,
-      "vol": 13971530.0,
+      "vol": 8823443.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -818,7 +882,7 @@
       "industry": null,
       "close": 0.5,
       "chg": 0.087,
-      "vol": 1538503.0,
+      "vol": 1228325.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -833,7 +897,7 @@
       "industry": null,
       "close": 1.41,
       "chg": 0.0846,
-      "vol": 935900.0,
+      "vol": 683285.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -848,7 +912,7 @@
       "industry": "Specialty Industrial Machinery",
       "close": 10.75,
       "chg": 0.0739,
-      "vol": 7811421.0,
+      "vol": 6045762.0,
       "mcap": 4370000000.0,
       "pe": null,
       "screens": [
@@ -863,7 +927,7 @@
       "industry": "Software - Application",
       "close": 65.9,
       "chg": 0.0731,
-      "vol": 34009120.0,
+      "vol": 25095847.0,
       "mcap": 27830000000.0,
       "pe": null,
       "screens": [
@@ -878,7 +942,7 @@
       "industry": null,
       "close": 5.89,
       "chg": 0.069,
-      "vol": 2740824.0,
+      "vol": 1954904.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -893,26 +957,11 @@
       "industry": null,
       "close": 4.33,
       "chg": 0.0665,
-      "vol": 6622048.0,
+      "vol": 3661712.0,
       "mcap": null,
       "pe": null,
       "screens": [
         "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "QMCO",
-      "name": "Quantum Corp",
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "close": 20.86,
-      "chg": 0.0659,
-      "vol": 987693.0,
-      "mcap": 825170000.0,
-      "pe": null,
-      "screens": [
-        "doublers"
       ],
       "hits": 1
     },
@@ -923,7 +972,7 @@
       "industry": null,
       "close": 9.35,
       "chg": 0.0649,
-      "vol": 9930659.0,
+      "vol": 5405110.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -938,7 +987,7 @@
       "industry": null,
       "close": 42.42,
       "chg": 0.0616,
-      "vol": 1107074.0,
+      "vol": 577228.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -953,7 +1002,7 @@
       "industry": null,
       "close": 1.42,
       "chg": 0.0597,
-      "vol": 28874168.0,
+      "vol": 22630930.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -968,7 +1017,7 @@
       "industry": null,
       "close": 42.23,
       "chg": 0.0563,
-      "vol": 5113762.0,
+      "vol": 3610358.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -983,7 +1032,7 @@
       "industry": "Advertising Agencies",
       "close": 33.27,
       "chg": 0.0562,
-      "vol": 1840552.0,
+      "vol": 1341937.0,
       "mcap": 4780000000.0,
       "pe": 28.04,
       "screens": [
@@ -998,7 +1047,7 @@
       "industry": null,
       "close": 28.1,
       "chg": 0.0536,
-      "vol": 66211137.0,
+      "vol": 37502623.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1013,7 +1062,7 @@
       "industry": null,
       "close": 26.92,
       "chg": 0.0528,
-      "vol": 3096669.0,
+      "vol": 1381039.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1028,7 +1077,7 @@
       "industry": null,
       "close": 38.2,
       "chg": 0.0523,
-      "vol": 3601896.0,
+      "vol": 1550975.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1043,7 +1092,7 @@
       "industry": null,
       "close": 13.1,
       "chg": 0.0522,
-      "vol": 19900646.0,
+      "vol": 7094766.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1058,7 +1107,7 @@
       "industry": null,
       "close": 21.92,
       "chg": 0.0518,
-      "vol": 2849740.0,
+      "vol": 1531001.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1073,7 +1122,7 @@
       "industry": null,
       "close": 14.22,
       "chg": 0.0518,
-      "vol": 1176536.0,
+      "vol": 823933.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1088,7 +1137,7 @@
       "industry": null,
       "close": 43.12,
       "chg": 0.0515,
-      "vol": 7146699.0,
+      "vol": 3206534.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1103,7 +1152,7 @@
       "industry": null,
       "close": 5.13,
       "chg": 0.0512,
-      "vol": 7398622.0,
+      "vol": 5113931.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1118,7 +1167,7 @@
       "industry": null,
       "close": 11.71,
       "chg": 0.0493,
-      "vol": 736662.0,
+      "vol": 594497.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1133,7 +1182,7 @@
       "industry": "Oil & Gas Midstream",
       "close": 46.08,
       "chg": 0.0461,
-      "vol": 705420.0,
+      "vol": 538180.0,
       "mcap": 4700000000.0,
       "pe": 71.09,
       "screens": [
@@ -1148,7 +1197,7 @@
       "industry": null,
       "close": 1.98,
       "chg": 0.0449,
-      "vol": 4617310.0,
+      "vol": 3432979.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1163,7 +1212,7 @@
       "industry": null,
       "close": 2.84,
       "chg": 0.0442,
-      "vol": 2778508.0,
+      "vol": 1822997.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1178,7 +1227,7 @@
       "industry": "Specialty Industrial Machinery",
       "close": 52.46,
       "chg": 0.0421,
-      "vol": 294594.0,
+      "vol": 226930.0,
       "mcap": 2370000000.0,
       "pe": null,
       "screens": [
@@ -1193,7 +1242,7 @@
       "industry": null,
       "close": 6.19,
       "chg": 0.0403,
-      "vol": 1629081.0,
+      "vol": 1046680.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1208,7 +1257,7 @@
       "industry": null,
       "close": 2.64,
       "chg": 0.0402,
-      "vol": 507424.0,
+      "vol": 343836.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1223,7 +1272,7 @@
       "industry": null,
       "close": 3.37,
       "chg": 0.0401,
-      "vol": 2738890.0,
+      "vol": 1814296.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1232,17 +1281,17 @@
       "hits": 1
     },
     {
-      "ticker": "MP",
-      "name": "MP Materials Corp",
-      "sector": "Basic Materials",
-      "industry": "Other Industrial Metals & Mining",
-      "close": 41.56,
-      "chg": 0.0369,
-      "vol": 22791454.0,
-      "mcap": 7410000000.0,
+      "ticker": "ORCU",
+      "name": "Direxion Daily ORCL Bull 2X ETF",
+      "sector": null,
+      "industry": null,
+      "close": 4.31,
+      "chg": 0.0361,
+      "vol": 1162401.0,
+      "mcap": null,
       "pe": null,
       "screens": [
-        "bull_snorts"
+        "liquid_etfs"
       ],
       "hits": 1
     },
@@ -1253,22 +1302,7 @@
       "industry": null,
       "close": 3.46,
       "chg": 0.0359,
-      "vol": 567101.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "DRN",
-      "name": "Direxion Daily Real Estate Bull 3X ETF",
-      "sector": null,
-      "industry": null,
-      "close": 11.01,
-      "chg": 0.0357,
-      "vol": 488364.0,
+      "vol": 248028.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1283,11 +1317,26 @@
       "industry": "Financial Data & Stock Exchanges",
       "close": 101.72,
       "chg": 0.0355,
-      "vol": 5835735.0,
+      "vol": 4177407.0,
       "mcap": 26930000000.0,
       "pe": null,
       "screens": [
         "gappers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "ORCX",
+      "name": "Defiance Daily Target 2X Long ORCL ETF",
+      "sector": null,
+      "industry": null,
+      "close": 12.03,
+      "chg": 0.0344,
+      "vol": 584683.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
       ],
       "hits": 1
     },
@@ -1298,7 +1347,7 @@
       "industry": "Entertainment",
       "close": 8.77,
       "chg": 0.0342,
-      "vol": 8049075.0,
+      "vol": 9657012.0,
       "mcap": 44240000000.0,
       "pe": null,
       "screens": [
@@ -1313,7 +1362,7 @@
       "industry": null,
       "close": 27.2,
       "chg": 0.0342,
-      "vol": 205496.0,
+      "vol": 159500.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1328,7 +1377,7 @@
       "industry": null,
       "close": 8.53,
       "chg": 0.0339,
-      "vol": 2310710.0,
+      "vol": 1373718.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1343,7 +1392,7 @@
       "industry": null,
       "close": 12.56,
       "chg": 0.0337,
-      "vol": 3134537.0,
+      "vol": 1545655.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1358,7 +1407,7 @@
       "industry": null,
       "close": 4.63,
       "chg": 0.0335,
-      "vol": 2039433.0,
+      "vol": 808435.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1373,7 +1422,7 @@
       "industry": null,
       "close": 35.56,
       "chg": 0.0334,
-      "vol": 8204598.0,
+      "vol": 4139540.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1388,7 +1437,7 @@
       "industry": null,
       "close": 15.65,
       "chg": 0.033,
-      "vol": 2668566.0,
+      "vol": 1361319.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1403,7 +1452,7 @@
       "industry": null,
       "close": 15.0,
       "chg": 0.0323,
-      "vol": 8496465.0,
+      "vol": 5418879.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1418,7 +1467,7 @@
       "industry": null,
       "close": 7.4,
       "chg": 0.0278,
-      "vol": 1482364.0,
+      "vol": 933116.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1433,7 +1482,7 @@
       "industry": "Software - Application",
       "close": 157.05,
       "chg": 0.0271,
-      "vol": 103319211.0,
+      "vol": 73545008.0,
       "mcap": 2099230000000.0,
       "pe": null,
       "screens": [
@@ -1448,7 +1497,7 @@
       "industry": null,
       "close": 29.21,
       "chg": 0.0271,
-      "vol": 1218117.0,
+      "vol": 600974.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1463,7 +1512,7 @@
       "industry": null,
       "close": 6.44,
       "chg": 0.0255,
-      "vol": 6992252.0,
+      "vol": 3788435.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1478,7 +1527,7 @@
       "industry": null,
       "close": 67.23,
       "chg": 0.0252,
-      "vol": 875664.0,
+      "vol": 639785.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1493,7 +1542,7 @@
       "industry": "Specialty Industrial Machinery",
       "close": 15.97,
       "chg": 0.025,
-      "vol": 1610584.0,
+      "vol": 1176694.0,
       "mcap": 11980000000.0,
       "pe": 125.65,
       "screens": [
@@ -1508,7 +1557,7 @@
       "industry": "Computer Hardware",
       "close": 369.71,
       "chg": 0.0248,
-      "vol": 2901227.0,
+      "vol": 1629531.0,
       "mcap": 230530000000.0,
       "pe": 15.55,
       "screens": [
@@ -1523,7 +1572,7 @@
       "industry": null,
       "close": 11.67,
       "chg": 0.0246,
-      "vol": 505018.0,
+      "vol": 375609.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1538,7 +1587,7 @@
       "industry": "Software - Infrastructure",
       "close": 56.62,
       "chg": 0.0244,
-      "vol": 989368.0,
+      "vol": 786959.0,
       "mcap": 5920000000.0,
       "pe": 414.19,
       "screens": [
@@ -1553,7 +1602,7 @@
       "industry": "Capital Markets",
       "close": 47.91,
       "chg": 0.0233,
-      "vol": 6382451.0,
+      "vol": 3511734.0,
       "mcap": 12290000000.0,
       "pe": 26.89,
       "screens": [
@@ -1568,7 +1617,7 @@
       "industry": null,
       "close": 27.14,
       "chg": 0.0222,
-      "vol": 691275.0,
+      "vol": 401553.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1583,7 +1632,7 @@
       "industry": "Oil & Gas Midstream",
       "close": 38.17,
       "chg": 0.022,
-      "vol": 1567687.0,
+      "vol": 832562.0,
       "mcap": 82320000000.0,
       "pe": 12.68,
       "screens": [
@@ -1598,7 +1647,7 @@
       "industry": null,
       "close": 30.6,
       "chg": 0.022,
-      "vol": 2722261.0,
+      "vol": 1665279.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1613,7 +1662,7 @@
       "industry": "Biotechnology",
       "close": 152.44,
       "chg": 0.0219,
-      "vol": 272909.0,
+      "vol": 206156.0,
       "mcap": 9950000000.0,
       "pe": 32.29,
       "screens": [
@@ -1628,7 +1677,7 @@
       "industry": "Biotechnology",
       "close": 36.72,
       "chg": 0.0206,
-      "vol": 337086.0,
+      "vol": 305514.0,
       "mcap": 2760000000.0,
       "pe": null,
       "screens": [
@@ -1643,7 +1692,7 @@
       "industry": "REIT - Healthcare Facilities",
       "close": 66.31,
       "chg": 0.0195,
-      "vol": 1423252.0,
+      "vol": 825145.0,
       "mcap": 15520000000.0,
       "pe": 135.83,
       "screens": [
@@ -1658,7 +1707,7 @@
       "industry": "Communication Equipment",
       "close": 50.92,
       "chg": 0.0194,
-      "vol": 9045653.0,
+      "vol": 5940103.0,
       "mcap": 66890000000.0,
       "pe": 16.6,
       "screens": [
@@ -1673,7 +1722,7 @@
       "industry": "Credit Services",
       "close": 685.49,
       "chg": 0.018,
-      "vol": 969388.0,
+      "vol": 415148.0,
       "mcap": 597180000000.0,
       "pe": 35.85,
       "screens": [
@@ -1688,7 +1737,7 @@
       "industry": null,
       "close": 29.65,
       "chg": 0.018,
-      "vol": 1637565.0,
+      "vol": 1164179.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1703,7 +1752,7 @@
       "industry": "Entertainment",
       "close": 39.92,
       "chg": 0.0171,
-      "vol": 1010283.0,
+      "vol": 481987.0,
       "mcap": 4630000000.0,
       "pe": 16.31,
       "screens": [
@@ -1718,7 +1767,7 @@
       "industry": "Telecom Services",
       "close": 31.08,
       "chg": 0.0167,
-      "vol": 492674.0,
+      "vol": 232350.0,
       "mcap": 11820000000.0,
       "pe": 13.42,
       "screens": [
@@ -1733,7 +1782,7 @@
       "industry": null,
       "close": 12.34,
       "chg": 0.0165,
-      "vol": 716270.0,
+      "vol": 648019.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1748,7 +1797,7 @@
       "industry": "Communication Equipment",
       "close": 133.23,
       "chg": 0.0163,
-      "vol": 9251736.0,
+      "vol": 7186669.0,
       "mcap": 525250000000.0,
       "pe": 35.46,
       "screens": [
@@ -1763,7 +1812,7 @@
       "industry": "REIT - Healthcare Facilities",
       "close": 45.12,
       "chg": 0.0158,
-      "vol": 243438.0,
+      "vol": 123366.0,
       "mcap": 2540000000.0,
       "pe": 4.72,
       "screens": [
@@ -1778,26 +1827,11 @@
       "industry": "REIT - Specialty",
       "close": 204.29,
       "chg": 0.0155,
-      "vol": 610952.0,
+      "vol": 284938.0,
       "mcap": 94740000000.0,
       "pe": 28.78,
       "screens": [
         "new_high"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "BLSH",
-      "name": "Bullish",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "close": 26.2,
-      "chg": 0.0155,
-      "vol": 1357430.0,
-      "mcap": 3940000000.0,
-      "pe": null,
-      "screens": [
-        "pm_base"
       ],
       "hits": 1
     },
@@ -1808,7 +1842,7 @@
       "industry": "Other Industrial Metals & Mining",
       "close": 9.35,
       "chg": 0.0152,
-      "vol": 5288697.0,
+      "vol": 3602011.0,
       "mcap": 2660000000.0,
       "pe": 34.29,
       "screens": [
@@ -1823,7 +1857,7 @@
       "industry": "REIT - Healthcare Facilities",
       "close": 266.81,
       "chg": 0.0152,
-      "vol": 952083.0,
+      "vol": 488724.0,
       "mcap": 195730000000.0,
       "pe": null,
       "screens": [
@@ -1838,7 +1872,7 @@
       "industry": "Credit Services",
       "close": 447.41,
       "chg": 0.0151,
-      "vol": 1997916.0,
+      "vol": 1056018.0,
       "mcap": 829000000000.0,
       "pe": 36.6,
       "screens": [
@@ -1853,7 +1887,7 @@
       "industry": "Insurance - Property & Casualty",
       "close": 23.33,
       "chg": 0.015,
-      "vol": 466083.0,
+      "vol": 340188.0,
       "mcap": 2670000000.0,
       "pe": 356.18,
       "screens": [
@@ -1868,7 +1902,7 @@
       "industry": "Software - Application",
       "close": 184.79,
       "chg": 0.015,
-      "vol": 500635.0,
+      "vol": 315808.0,
       "mcap": 7560000000.0,
       "pe": 95.67,
       "screens": [
@@ -1883,7 +1917,7 @@
       "industry": null,
       "close": 25.01,
       "chg": 0.015,
-      "vol": 1289504.0,
+      "vol": 875287.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1898,7 +1932,7 @@
       "industry": null,
       "close": 55.78,
       "chg": 0.0146,
-      "vol": 2249387.0,
+      "vol": 1263397.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1913,7 +1947,7 @@
       "industry": "Engineering & Construction",
       "close": 94.36,
       "chg": 0.0142,
-      "vol": 223333.0,
+      "vol": 177610.0,
       "mcap": 4490000000.0,
       "pe": 40.7,
       "screens": [
@@ -1928,7 +1962,7 @@
       "industry": "Entertainment",
       "close": 227.05,
       "chg": 0.0142,
-      "vol": 367758.0,
+      "vol": 187883.0,
       "mcap": 42820000000.0,
       "pe": 60.44,
       "screens": [
@@ -1943,7 +1977,7 @@
       "industry": null,
       "close": 6.58,
       "chg": 0.0139,
-      "vol": 1096048.0,
+      "vol": 871132.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1958,7 +1992,7 @@
       "industry": null,
       "close": 10.31,
       "chg": 0.0138,
-      "vol": 3223069.0,
+      "vol": 2218821.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -1973,7 +2007,7 @@
       "industry": "Auto Parts",
       "close": 125.59,
       "chg": 0.0137,
-      "vol": 213443.0,
+      "vol": 100783.0,
       "mcap": 10320000000.0,
       "pe": 18.02,
       "screens": [
@@ -1988,11 +2022,26 @@
       "industry": "Asset Management",
       "close": 52.35,
       "chg": 0.0136,
-      "vol": 583185.0,
+      "vol": 281837.0,
       "mcap": 83650000000.0,
       "pe": 17.87,
       "screens": [
         "fundies"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "OKLL",
+      "name": "Defiance Daily Target 2x Long OKLO ETF",
+      "sector": null,
+      "industry": null,
+      "close": 2.23,
+      "chg": 0.0136,
+      "vol": 1256916.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
       ],
       "hits": 1
     },
@@ -2003,7 +2052,7 @@
       "industry": null,
       "close": 2.27,
       "chg": 0.0134,
-      "vol": 5770071.0,
+      "vol": 3311965.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -2018,7 +2067,7 @@
       "industry": "Oil & Gas Midstream",
       "close": 51.32,
       "chg": 0.013,
-      "vol": 729050.0,
+      "vol": 385132.0,
       "mcap": 11430000000.0,
       "pe": 5.47,
       "screens": [
@@ -2033,7 +2082,7 @@
       "industry": "Biotechnology",
       "close": 105.72,
       "chg": 0.0128,
-      "vol": 342471.0,
+      "vol": 255864.0,
       "mcap": 10040000000.0,
       "pe": null,
       "screens": [
@@ -2048,7 +2097,7 @@
       "industry": "Restaurants",
       "close": 63.45,
       "chg": 0.0124,
-      "vol": 294349.0,
+      "vol": 193490.0,
       "mcap": 1420000000.0,
       "pe": 20.96,
       "screens": [
@@ -2063,7 +2112,7 @@
       "industry": null,
       "close": 11.67,
       "chg": 0.0121,
-      "vol": 27868126.0,
+      "vol": 20245395.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -2078,11 +2127,26 @@
       "industry": "Drug Manufacturers - Specialty & Generic",
       "close": 33.99,
       "chg": 0.0119,
-      "vol": 650896.0,
+      "vol": 475999.0,
       "mcap": 7060000000.0,
       "pe": 9.41,
       "screens": [
         "new_high"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "NVDX",
+      "name": "T-Rex 2X Long NVIDIA Daily Target ETF",
+      "sector": null,
+      "industry": null,
+      "close": 6.36,
+      "chg": 0.0119,
+      "vol": 5154319.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
       ],
       "hits": 1
     },
@@ -2093,7 +2157,7 @@
       "industry": "Insurance Brokers",
       "close": 46.43,
       "chg": 0.0118,
-      "vol": 306047.0,
+      "vol": 222111.0,
       "mcap": 3020000000.0,
       "pe": null,
       "screens": [
@@ -2108,7 +2172,7 @@
       "industry": "Diagnostics & Research",
       "close": 728.27,
       "chg": 0.0118,
-      "vol": 489710.0,
+      "vol": 314280.0,
       "mcap": 269840000000.0,
       "pe": 38.42,
       "screens": [
@@ -2123,7 +2187,7 @@
       "industry": "Software - Application",
       "close": 20.68,
       "chg": 0.0117,
-      "vol": 846376.0,
+      "vol": 564300.0,
       "mcap": 5550000000.0,
       "pe": null,
       "screens": [
@@ -2138,7 +2202,7 @@
       "industry": "Computer Hardware",
       "close": 234.54,
       "chg": 0.0117,
-      "vol": 3489490.0,
+      "vol": 2119673.0,
       "mcap": 296320000000.0,
       "pe": 62.97,
       "screens": [
@@ -2153,7 +2217,7 @@
       "industry": "Advertising Agencies",
       "close": 20.99,
       "chg": 0.0116,
-      "vol": 218142.0,
+      "vol": 176748.0,
       "mcap": 1200000000.0,
       "pe": 13.01,
       "screens": [
@@ -2168,7 +2232,7 @@
       "industry": "Capital Markets",
       "close": 76.64,
       "chg": 0.0116,
-      "vol": 15428329.0,
+      "vol": 12256331.0,
       "mcap": 69010000000.0,
       "pe": 35.38,
       "screens": [
@@ -2183,7 +2247,7 @@
       "industry": "Marine Shipping",
       "close": 89.93,
       "chg": 0.0116,
-      "vol": 288076.0,
+      "vol": 172380.0,
       "mcap": 3450000000.0,
       "pe": 5.1,
       "screens": [
@@ -2198,7 +2262,7 @@
       "industry": "Metal Fabrication",
       "close": 224.32,
       "chg": 0.0113,
-      "vol": 574647.0,
+      "vol": 363447.0,
       "mcap": 30470000000.0,
       "pe": 55.95,
       "screens": [
@@ -2213,7 +2277,7 @@
       "industry": null,
       "close": 42.0,
       "chg": 0.0113,
-      "vol": 51345.0,
+      "vol": 25074.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -2228,7 +2292,7 @@
       "industry": null,
       "close": 23.33,
       "chg": 0.0113,
-      "vol": 643084.0,
+      "vol": 377521.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -2243,7 +2307,7 @@
       "industry": "Medical Instruments & Supplies",
       "close": 20.68,
       "chg": 0.0112,
-      "vol": 1443236.0,
+      "vol": 1034974.0,
       "mcap": 5820000000.0,
       "pe": null,
       "screens": [
@@ -2258,7 +2322,7 @@
       "industry": "Utilities - Diversified",
       "close": 50.94,
       "chg": 0.0111,
-      "vol": 997898.0,
+      "vol": 572127.0,
       "mcap": 40220000000.0,
       "pe": 422.39,
       "screens": [
@@ -2273,7 +2337,7 @@
       "industry": "Software - Infrastructure",
       "close": 142.82,
       "chg": 0.0111,
-      "vol": 1157804.0,
+      "vol": 602048.0,
       "mcap": 29880000000.0,
       "pe": null,
       "screens": [
@@ -2288,7 +2352,7 @@
       "industry": "Computer Hardware",
       "close": 140.69,
       "chg": 0.0108,
-      "vol": 1181997.0,
+      "vol": 740068.0,
       "mcap": 47080000000.0,
       "pe": 163.5,
       "screens": [
@@ -2303,7 +2367,7 @@
       "industry": "Software - Application",
       "close": 32.7,
       "chg": 0.0105,
-      "vol": 1389832.0,
+      "vol": 1089734.0,
       "mcap": 8640000000.0,
       "pe": null,
       "screens": [
@@ -2318,7 +2382,7 @@
       "industry": "Drug Manufacturers - Specialty & Generic",
       "close": 66.95,
       "chg": 0.01,
-      "vol": 507693.0,
+      "vol": 391020.0,
       "mcap": 11250000000.0,
       "pe": null,
       "screens": [
@@ -2333,7 +2397,7 @@
       "industry": "Software - Infrastructure",
       "close": 259.64,
       "chg": 0.01,
-      "vol": 3398900.0,
+      "vol": 2607353.0,
       "mcap": 267580000000.0,
       "pe": 2788.83,
       "screens": [
@@ -2348,7 +2412,7 @@
       "industry": "Oil & Gas Midstream",
       "close": 52.54,
       "chg": 0.01,
-      "vol": 313552.0,
+      "vol": 177016.0,
       "mcap": 30560000000.0,
       "pe": 21.89,
       "screens": [
@@ -2363,7 +2427,7 @@
       "industry": "Entertainment",
       "close": 136.27,
       "chg": 0.0099,
-      "vol": 3467123.0,
+      "vol": 2164983.0,
       "mcap": 232750000000.0,
       "pe": 24.2,
       "screens": [
@@ -2378,7 +2442,7 @@
       "industry": "Oil & Gas Midstream",
       "close": 50.09,
       "chg": 0.0095,
-      "vol": 154219.0,
+      "vol": 81986.0,
       "mcap": 2150000000.0,
       "pe": 4.47,
       "screens": [
@@ -2393,7 +2457,7 @@
       "industry": "Software - Infrastructure",
       "close": 34.37,
       "chg": 0.0094,
-      "vol": 1989635.0,
+      "vol": 1039578.0,
       "mcap": 19970000000.0,
       "pe": 37.89,
       "screens": [
@@ -2408,7 +2472,7 @@
       "industry": "Internet Content & Information",
       "close": 736.89,
       "chg": 0.0091,
-      "vol": 5371687.0,
+      "vol": 3809661.0,
       "mcap": 1883670000000.0,
       "pe": 25.13,
       "screens": [
@@ -2423,7 +2487,7 @@
       "industry": "Insurance - Property & Casualty",
       "close": 26.65,
       "chg": 0.0087,
-      "vol": 244452.0,
+      "vol": 186397.0,
       "mcap": 3120000000.0,
       "pe": 6.06,
       "screens": [
@@ -2438,7 +2502,7 @@
       "industry": "Software - Application",
       "close": 179.99,
       "chg": 0.0085,
-      "vol": 5934055.0,
+      "vol": 4674189.0,
       "mcap": 231640000000.0,
       "pe": 109.8,
       "screens": [
@@ -2453,7 +2517,7 @@
       "industry": "Semiconductors",
       "close": 185.4,
       "chg": 0.0082,
-      "vol": 1659679.0,
+      "vol": 1213320.0,
       "mcap": 26370000000.0,
       "pe": 585.6,
       "screens": [
@@ -2468,7 +2532,7 @@
       "industry": "Software - Application",
       "close": 71.42,
       "chg": 0.0082,
-      "vol": 250235.0,
+      "vol": 108969.0,
       "mcap": 6030000000.0,
       "pe": 9.52,
       "screens": [
@@ -2483,7 +2547,7 @@
       "industry": "Entertainment",
       "close": 197.5,
       "chg": 0.0082,
-      "vol": 669191.0,
+      "vol": 332610.0,
       "mcap": 46540000000.0,
       "pe": null,
       "screens": [
@@ -2498,7 +2562,7 @@
       "industry": "Biotechnology",
       "close": 184.72,
       "chg": 0.0078,
-      "vol": 694293.0,
+      "vol": 552294.0,
       "mcap": 39950000000.0,
       "pe": null,
       "screens": [
@@ -2513,7 +2577,7 @@
       "industry": "Integrated Freight & Logistics",
       "close": 202.91,
       "chg": 0.0077,
-      "vol": 237536.0,
+      "vol": 96537.0,
       "mcap": 26200000000.0,
       "pe": 25.76,
       "screens": [
@@ -2528,26 +2592,11 @@
       "industry": "Medical Care Facilities",
       "close": 36.62,
       "chg": 0.0072,
-      "vol": 362593.0,
+      "vol": 290425.0,
       "mcap": 3400000000.0,
       "pe": null,
       "screens": [
         "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AMZU",
-      "name": "Direxion Daily AMZN Bull 2X ETF",
-      "sector": null,
-      "industry": null,
-      "close": 38.7,
-      "chg": 0.0068,
-      "vol": 376894.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
       ],
       "hits": 1
     },
@@ -2558,7 +2607,7 @@
       "industry": "Building Products & Equipment",
       "close": 27.41,
       "chg": 0.0066,
-      "vol": 883019.0,
+      "vol": 369030.0,
       "mcap": 16230000000.0,
       "pe": null,
       "screens": [
@@ -2573,26 +2622,11 @@
       "industry": "Medical Devices",
       "close": 70.82,
       "chg": 0.0064,
-      "vol": 735345.0,
+      "vol": 624159.0,
       "mcap": 9320000000.0,
       "pe": null,
       "screens": [
         "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "GLLD",
-      "name": "MicroSectors Gold 3X Leveraged ETNs",
-      "sector": null,
-      "industry": null,
-      "close": 4.79,
-      "chg": 0.0063,
-      "vol": 348098.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
       ],
       "hits": 1
     },
@@ -2603,7 +2637,7 @@
       "industry": "Software - Application",
       "close": 50.56,
       "chg": 0.0058,
-      "vol": 629280.0,
+      "vol": 294025.0,
       "mcap": 3740000000.0,
       "pe": 14.4,
       "screens": [
@@ -2618,7 +2652,7 @@
       "industry": "Auto Manufacturers",
       "close": 13.15,
       "chg": 0.0054,
-      "vol": 17489107.0,
+      "vol": 14426658.0,
       "mcap": 19250000000.0,
       "pe": null,
       "screens": [
@@ -2633,7 +2667,7 @@
       "industry": "Entertainment",
       "close": 59.44,
       "chg": 0.0047,
-      "vol": 115786.0,
+      "vol": 94778.0,
       "mcap": 3820000000.0,
       "pe": null,
       "screens": [
@@ -2648,7 +2682,7 @@
       "industry": "Utilities - Renewable",
       "close": 29.45,
       "chg": 0.0044,
-      "vol": 583748.0,
+      "vol": 441317.0,
       "mcap": 5970000000.0,
       "pe": 50.08,
       "screens": [
@@ -2663,7 +2697,7 @@
       "industry": "Oil & Gas Midstream",
       "close": 109.31,
       "chg": 0.0044,
-      "vol": 217664.0,
+      "vol": 117772.0,
       "mcap": 5590000000.0,
       "pe": 5.17,
       "screens": [
@@ -2678,7 +2712,7 @@
       "industry": "Biotechnology",
       "close": 35.4,
       "chg": 0.0043,
-      "vol": 509467.0,
+      "vol": 421323.0,
       "mcap": 4850000000.0,
       "pe": null,
       "screens": [
@@ -2693,7 +2727,7 @@
       "industry": "Software - Application",
       "close": 98.76,
       "chg": 0.0043,
-      "vol": 1758093.0,
+      "vol": 1105399.0,
       "mcap": 26050000000.0,
       "pe": null,
       "screens": [
@@ -2708,7 +2742,7 @@
       "industry": "Software - Infrastructure",
       "close": 26.38,
       "chg": 0.0042,
-      "vol": 293030.0,
+      "vol": 224276.0,
       "mcap": 973290000.0,
       "pe": 14.55,
       "screens": [
@@ -2723,7 +2757,7 @@
       "industry": "Aerospace & Defense",
       "close": 56.65,
       "chg": 0.0039,
-      "vol": 498843.0,
+      "vol": 346052.0,
       "mcap": 24400000000.0,
       "pe": null,
       "screens": [
@@ -2738,7 +2772,7 @@
       "industry": "Oil & Gas Refining & Marketing",
       "close": 366.14,
       "chg": 0.0039,
-      "vol": 575974.0,
+      "vol": 242593.0,
       "mcap": 99690000000.0,
       "pe": 7.16,
       "screens": [
@@ -2753,7 +2787,7 @@
       "industry": "Software - Infrastructure",
       "close": 396.92,
       "chg": 0.0039,
-      "vol": 1171229.0,
+      "vol": 570107.0,
       "mcap": 141270000000.0,
       "pe": null,
       "screens": [
@@ -2768,7 +2802,7 @@
       "industry": "Drug Manufacturers - Specialty & Generic",
       "close": 105.38,
       "chg": 0.0038,
-      "vol": 137310.0,
+      "vol": 110944.0,
       "mcap": 8280000000.0,
       "pe": 80.4,
       "screens": [
@@ -2783,26 +2817,11 @@
       "industry": "Biotechnology",
       "close": 23.52,
       "chg": 0.0038,
-      "vol": 909295.0,
+      "vol": 641288.0,
       "mcap": 2230000000.0,
       "pe": null,
       "screens": [
         "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AVS",
-      "name": "Direxion Daily AVGO Bear 1X ETF",
-      "sector": null,
-      "industry": null,
-      "close": 6.7,
-      "chg": 0.0038,
-      "vol": 2874321.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
       ],
       "hits": 1
     },
@@ -2813,7 +2832,7 @@
       "industry": "Biotechnology",
       "close": 50.63,
       "chg": 0.003,
-      "vol": 496711.0,
+      "vol": 397478.0,
       "mcap": 3730000000.0,
       "pe": null,
       "screens": [
@@ -2828,7 +2847,7 @@
       "industry": "Biotechnology",
       "close": 69.55,
       "chg": 0.0023,
-      "vol": 212004.0,
+      "vol": 160385.0,
       "mcap": 3820000000.0,
       "pe": null,
       "screens": [
@@ -2843,7 +2862,7 @@
       "industry": "Drug Manufacturers - Specialty & Generic",
       "close": 32.83,
       "chg": 0.0021,
-      "vol": 372694.0,
+      "vol": 299122.0,
       "mcap": 4220000000.0,
       "pe": null,
       "screens": [
@@ -2858,7 +2877,7 @@
       "industry": "Electronics & Computer Distribution",
       "close": 172.72,
       "chg": 0.0021,
-      "vol": 57605.0,
+      "vol": 45486.0,
       "mcap": 4980000000.0,
       "pe": 28.98,
       "screens": [
@@ -2873,7 +2892,7 @@
       "industry": "Rental & Leasing Services",
       "close": 82.47,
       "chg": 0.0019,
-      "vol": 776691.0,
+      "vol": 471265.0,
       "mcap": 33770000000.0,
       "pe": 23.27,
       "screens": [
@@ -2888,7 +2907,7 @@
       "industry": "Computer Hardware",
       "close": 87.46,
       "chg": 0.0017,
-      "vol": 51198901.0,
+      "vol": 38648390.0,
       "mcap": 99560000000.0,
       "pe": 5.61,
       "screens": [
@@ -2903,7 +2922,7 @@
       "industry": "Software - Infrastructure",
       "close": 208.16,
       "chg": 0.0016,
-      "vol": 7316904.0,
+      "vol": 5980502.0,
       "mcap": 501560000000.0,
       "pe": 145.89,
       "screens": [
@@ -2918,7 +2937,7 @@
       "industry": null,
       "close": 6.12,
       "chg": 0.0016,
-      "vol": 6105903.0,
+      "vol": 3583093.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -2933,7 +2952,7 @@
       "industry": "Aerospace & Defense",
       "close": 155.15,
       "chg": 0.0015,
-      "vol": 44156917.0,
+      "vol": 31996332.0,
       "mcap": 2107100000000.0,
       "pe": null,
       "screens": [
@@ -2948,26 +2967,11 @@
       "industry": "Telecom Services",
       "close": 87.77,
       "chg": 0.0015,
-      "vol": 228706.0,
+      "vol": 157114.0,
       "mcap": 11380000000.0,
       "pe": null,
       "screens": [
         "new_high"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ARKG",
-      "name": "ARK Genomic Revolution ETF",
-      "sector": null,
-      "industry": null,
-      "close": 45.75,
-      "chg": 0.0011,
-      "vol": 742600.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
       ],
       "hits": 1
     },
@@ -2978,7 +2982,7 @@
       "industry": "Insurance Brokers",
       "close": 20.06,
       "chg": 0.001,
-      "vol": 253226.0,
+      "vol": 61445.0,
       "mcap": 4360000000.0,
       "pe": 72.81,
       "screens": [
@@ -2993,7 +2997,7 @@
       "industry": "Aerospace & Defense",
       "close": 21.97,
       "chg": 0.0009,
-      "vol": 670255.0,
+      "vol": 299219.0,
       "mcap": 2180000000.0,
       "pe": null,
       "screens": [
@@ -3008,7 +3012,7 @@
       "industry": "Biotechnology",
       "close": 38.2,
       "chg": 0.0008,
-      "vol": 402027.0,
+      "vol": 279644.0,
       "mcap": 4780000000.0,
       "pe": null,
       "screens": [
@@ -3023,7 +3027,7 @@
       "industry": "Electronic Components",
       "close": 80.6,
       "chg": 0.0006,
-      "vol": 728790.0,
+      "vol": 584436.0,
       "mcap": 8940000000.0,
       "pe": null,
       "screens": [
@@ -3038,7 +3042,7 @@
       "industry": "Travel Services",
       "close": 40.37,
       "chg": 0.0002,
-      "vol": 384688.0,
+      "vol": 297772.0,
       "mcap": 2650000000.0,
       "pe": null,
       "screens": [
@@ -3068,7 +3072,7 @@
       "industry": null,
       "close": 1.01,
       "chg": 0.0,
-      "vol": 2324924.0,
+      "vol": 2138387.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3083,7 +3087,22 @@
       "industry": null,
       "close": 1.53,
       "chg": 0.0,
-      "vol": 216973.0,
+      "vol": 109892.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "PLTD",
+      "name": "Direxion Daily PLTR Bear 1X ETF",
+      "sector": null,
+      "industry": null,
+      "close": 4.06,
+      "chg": 0.0,
+      "vol": 4861358.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3098,7 +3117,7 @@
       "industry": "Diagnostics & Research",
       "close": 82.63,
       "chg": -0.0005,
-      "vol": 583721.0,
+      "vol": 386348.0,
       "mcap": 4340000000.0,
       "pe": 34.51,
       "screens": [
@@ -3113,7 +3132,7 @@
       "industry": "Biotechnology",
       "close": 114.09,
       "chg": -0.0007,
-      "vol": 356055.0,
+      "vol": 209882.0,
       "mcap": 7460000000.0,
       "pe": null,
       "screens": [
@@ -3128,7 +3147,7 @@
       "industry": "Trucking",
       "close": 29.73,
       "chg": -0.0007,
-      "vol": 762854.0,
+      "vol": 175137.0,
       "mcap": 4910000000.0,
       "pe": null,
       "screens": [
@@ -3143,26 +3162,11 @@
       "industry": null,
       "close": 15.8,
       "chg": -0.0013,
-      "vol": 928663.0,
+      "vol": 520675.0,
       "mcap": null,
       "pe": null,
       "screens": [
         "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "RDDT",
-      "name": "Reddit Inc",
-      "sector": "Communication Services",
-      "industry": "Internet Content & Information",
-      "close": 115.27,
-      "chg": -0.0016,
-      "vol": 1969213.0,
-      "mcap": 22260000000.0,
-      "pe": 23.52,
-      "screens": [
-        "adr_weekly"
       ],
       "hits": 1
     },
@@ -3173,7 +3177,7 @@
       "industry": "Biotechnology",
       "close": 65.91,
       "chg": -0.0018,
-      "vol": 500994.0,
+      "vol": 378080.0,
       "mcap": 9960000000.0,
       "pe": 97.89,
       "screens": [
@@ -3188,7 +3192,7 @@
       "industry": "Drug Manufacturers - Specialty & Generic",
       "close": 20.79,
       "chg": -0.0024,
-      "vol": 845290.0,
+      "vol": 639758.0,
       "mcap": 3800000000.0,
       "pe": null,
       "screens": [
@@ -3203,7 +3207,7 @@
       "industry": "Software - Infrastructure",
       "close": 230.47,
       "chg": -0.0026,
-      "vol": 976954.0,
+      "vol": 734764.0,
       "mcap": 40320000000.0,
       "pe": 110.69,
       "screens": [
@@ -3218,7 +3222,7 @@
       "industry": "Medical Care Facilities",
       "close": 27.75,
       "chg": -0.0032,
-      "vol": 1031923.0,
+      "vol": 687147.0,
       "mcap": 3630000000.0,
       "pe": null,
       "screens": [
@@ -3233,7 +3237,7 @@
       "industry": null,
       "close": 40.56,
       "chg": -0.0042,
-      "vol": 436665.0,
+      "vol": 311124.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3248,7 +3252,7 @@
       "industry": null,
       "close": 35.15,
       "chg": -0.0045,
-      "vol": 173910.0,
+      "vol": 101540.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3263,11 +3267,26 @@
       "industry": "Oil & Gas Refining & Marketing",
       "close": 365.52,
       "chg": -0.0048,
-      "vol": 1502071.0,
+      "vol": 639237.0,
       "mcap": 101940000000.0,
       "pe": 8.22,
       "screens": [
         "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "PLTZ",
+      "name": "Defiance Daily Target 2x Short PLTR ETF",
+      "sector": null,
+      "industry": null,
+      "close": 4.99,
+      "chg": -0.0049,
+      "vol": 963050.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
       ],
       "hits": 1
     },
@@ -3278,7 +3297,7 @@
       "industry": "Biotechnology",
       "close": 250.86,
       "chg": -0.005,
-      "vol": 4073951.0,
+      "vol": 2923919.0,
       "mcap": 101500000000.0,
       "pe": null,
       "screens": [
@@ -3293,7 +3312,7 @@
       "industry": null,
       "close": 1.83,
       "chg": -0.0054,
-      "vol": 3924703.0,
+      "vol": 2953301.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3308,7 +3327,7 @@
       "industry": "Advertising Agencies",
       "close": 33.71,
       "chg": -0.0059,
-      "vol": 946009.0,
+      "vol": 721880.0,
       "mcap": 5710000000.0,
       "pe": 44.73,
       "screens": [
@@ -3323,7 +3342,7 @@
       "industry": "Biotechnology",
       "close": 40.7,
       "chg": -0.0076,
-      "vol": 355991.0,
+      "vol": 261731.0,
       "mcap": 4620000000.0,
       "pe": null,
       "screens": [
@@ -3338,7 +3357,7 @@
       "industry": "Computer Hardware",
       "close": 359.77,
       "chg": -0.0079,
-      "vol": 2777411.0,
+      "vol": 2463152.0,
       "mcap": 134670000000.0,
       "pe": 13.98,
       "screens": [
@@ -3353,7 +3372,7 @@
       "industry": "Computer Hardware",
       "close": 601.03,
       "chg": -0.0084,
-      "vol": 1496643.0,
+      "vol": 1338260.0,
       "mcap": 137970000000.0,
       "pe": 31.57,
       "screens": [
@@ -3368,7 +3387,7 @@
       "industry": "Marine Shipping",
       "close": 33.33,
       "chg": -0.0092,
-      "vol": 788007.0,
+      "vol": 398727.0,
       "mcap": 4020000000.0,
       "pe": 4.76,
       "screens": [
@@ -3383,7 +3402,7 @@
       "industry": "Aerospace & Defense",
       "close": 36.35,
       "chg": -0.0093,
-      "vol": 882000.0,
+      "vol": 488299.0,
       "mcap": 5430000000.0,
       "pe": null,
       "screens": [
@@ -3398,7 +3417,7 @@
       "industry": "Biotechnology",
       "close": 4.08,
       "chg": -0.0097,
-      "vol": 1732963.0,
+      "vol": 1359339.0,
       "mcap": 742240000.0,
       "pe": null,
       "screens": [
@@ -3413,7 +3432,7 @@
       "industry": null,
       "close": 10.85,
       "chg": -0.01,
-      "vol": 918148.0,
+      "vol": 466822.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3428,7 +3447,7 @@
       "industry": null,
       "close": 4.67,
       "chg": -0.0106,
-      "vol": 35057771.0,
+      "vol": 24209388.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3443,7 +3462,7 @@
       "industry": "Apparel Retail",
       "close": 186.39,
       "chg": -0.0108,
-      "vol": 779358.0,
+      "vol": 412414.0,
       "mcap": 7780000000.0,
       "pe": 14.19,
       "screens": [
@@ -3458,7 +3477,7 @@
       "industry": null,
       "close": 20.59,
       "chg": -0.011,
-      "vol": 589200.0,
+      "vol": 278137.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3473,7 +3492,7 @@
       "industry": null,
       "close": 2.65,
       "chg": -0.0112,
-      "vol": 4708309.0,
+      "vol": 3672514.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3488,7 +3507,7 @@
       "industry": "Biotechnology",
       "close": 120.19,
       "chg": -0.012,
-      "vol": 425988.0,
+      "vol": 326402.0,
       "mcap": 8150000000.0,
       "pe": null,
       "screens": [
@@ -3503,26 +3522,11 @@
       "industry": "Biotechnology",
       "close": 100.92,
       "chg": -0.0127,
-      "vol": 361214.0,
+      "vol": 256287.0,
       "mcap": 6080000000.0,
       "pe": null,
       "screens": [
         "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "DRAM",
-      "name": "Roundhill Memory ETF",
-      "sector": null,
-      "industry": null,
-      "close": 40.37,
-      "chg": -0.0127,
-      "vol": 9600196.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
       ],
       "hits": 1
     },
@@ -3533,7 +3537,7 @@
       "industry": "Semiconductors",
       "close": 481.1,
       "chg": -0.0134,
-      "vol": 9074532.0,
+      "vol": 6689973.0,
       "mcap": 789050000000.0,
       "pe": 104.57,
       "screens": [
@@ -3548,11 +3552,26 @@
       "industry": "Semiconductors",
       "close": 760.19,
       "chg": -0.0141,
-      "vol": 15473381.0,
+      "vol": 11960250.0,
       "mcap": 859510000000.0,
       "pe": 6.86,
       "screens": [
         "doublers"
+      ],
+      "hits": 1
+    },
+    {
+      "ticker": "NVDQ",
+      "name": "T-Rex 2X Inverse NVIDIA Daily Target ETF",
+      "sector": null,
+      "industry": null,
+      "close": 10.34,
+      "chg": -0.0143,
+      "vol": 617340.0,
+      "mcap": null,
+      "pe": null,
+      "screens": [
+        "liquid_etfs"
       ],
       "hits": 1
     },
@@ -3563,7 +3582,7 @@
       "industry": null,
       "close": 9.55,
       "chg": -0.0144,
-      "vol": 1066972.0,
+      "vol": 670426.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3578,7 +3597,7 @@
       "industry": "Aerospace & Defense",
       "close": 32.32,
       "chg": -0.0146,
-      "vol": 482956.0,
+      "vol": 212601.0,
       "mcap": 5240000000.0,
       "pe": 56.15,
       "screens": [
@@ -3593,7 +3612,7 @@
       "industry": null,
       "close": 9.46,
       "chg": -0.0146,
-      "vol": 967293.0,
+      "vol": 547026.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3608,7 +3627,7 @@
       "industry": "Oil & Gas Refining & Marketing",
       "close": 60.92,
       "chg": -0.0147,
-      "vol": 859243.0,
+      "vol": 418024.0,
       "mcap": 7390000000.0,
       "pe": 2.72,
       "screens": [
@@ -3623,7 +3642,7 @@
       "industry": "Electrical Equipment & Parts",
       "close": 23.7,
       "chg": -0.0158,
-      "vol": 2907742.0,
+      "vol": 1676548.0,
       "mcap": 7210000000.0,
       "pe": 57.52,
       "screens": [
@@ -3638,7 +3657,7 @@
       "industry": "Software - Infrastructure",
       "close": 42.56,
       "chg": -0.016,
-      "vol": 305861.0,
+      "vol": 212529.0,
       "mcap": 1380000000.0,
       "pe": null,
       "screens": [
@@ -3653,7 +3672,7 @@
       "industry": null,
       "close": 5.51,
       "chg": -0.0161,
-      "vol": 2056412.0,
+      "vol": 956204.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3668,22 +3687,7 @@
       "industry": null,
       "close": 6.62,
       "chg": -0.0163,
-      "vol": 27204102.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "ERY",
-      "name": "Direxion Daily Energy Bear 2X ETF",
-      "sector": null,
-      "industry": null,
-      "close": 8.98,
-      "chg": -0.0164,
-      "vol": 8758951.0,
+      "vol": 15465197.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3698,7 +3702,7 @@
       "industry": null,
       "close": 14.91,
       "chg": -0.0171,
-      "vol": 378328.0,
+      "vol": 186580.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3713,7 +3717,7 @@
       "industry": null,
       "close": 22.54,
       "chg": -0.0179,
-      "vol": 581303.0,
+      "vol": 271123.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3728,7 +3732,7 @@
       "industry": "Biotechnology",
       "close": 2.7,
       "chg": -0.0182,
-      "vol": 1375306.0,
+      "vol": 1018358.0,
       "mcap": 809020000.0,
       "pe": null,
       "screens": [
@@ -3743,7 +3747,7 @@
       "industry": "Utilities - Renewable",
       "close": 17.28,
       "chg": -0.0204,
-      "vol": 2776235.0,
+      "vol": 2008092.0,
       "mcap": 5100000000.0,
       "pe": null,
       "screens": [
@@ -3758,7 +3762,7 @@
       "industry": "Restaurants",
       "close": 12.28,
       "chg": -0.0207,
-      "vol": 2016821.0,
+      "vol": 1082313.0,
       "mcap": 1460000000.0,
       "pe": 83.31,
       "screens": [
@@ -3773,7 +3777,7 @@
       "industry": "Biotechnology",
       "close": 122.13,
       "chg": -0.0223,
-      "vol": 600511.0,
+      "vol": 447521.0,
       "mcap": 8330000000.0,
       "pe": null,
       "screens": [
@@ -3788,7 +3792,7 @@
       "industry": "Electrical Equipment & Parts",
       "close": 212.42,
       "chg": -0.0234,
-      "vol": 4373981.0,
+      "vol": 2568101.0,
       "mcap": 62800000000.0,
       "pe": 131.54,
       "screens": [
@@ -3803,7 +3807,7 @@
       "industry": "Biotechnology",
       "close": 26.33,
       "chg": -0.0234,
-      "vol": 1285710.0,
+      "vol": 984930.0,
       "mcap": 4460000000.0,
       "pe": null,
       "screens": [
@@ -3818,7 +3822,7 @@
       "industry": null,
       "close": 36.86,
       "chg": -0.0244,
-      "vol": 1111676.0,
+      "vol": 818854.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3833,7 +3837,7 @@
       "industry": null,
       "close": 1.12,
       "chg": -0.0261,
-      "vol": 658818.0,
+      "vol": 360121.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3848,7 +3852,7 @@
       "industry": null,
       "close": 17.71,
       "chg": -0.0264,
-      "vol": 2193824.0,
+      "vol": 1316016.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3863,7 +3867,7 @@
       "industry": null,
       "close": 13.49,
       "chg": -0.0267,
-      "vol": 17299990.0,
+      "vol": 12258611.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3878,22 +3882,7 @@
       "industry": null,
       "close": 7.68,
       "chg": -0.0278,
-      "vol": 4589366.0,
-      "mcap": null,
-      "pe": null,
-      "screens": [
-        "liquid_etfs"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "FAZ",
-      "name": "Direxion Financial Bear 3X ETF",
-      "sector": null,
-      "industry": null,
-      "close": 33.45,
-      "chg": -0.0282,
-      "vol": 422962.0,
+      "vol": 2936298.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3908,7 +3897,7 @@
       "industry": "Semiconductors",
       "close": 2.36,
       "chg": -0.0288,
-      "vol": 19181175.0,
+      "vol": 13958447.0,
       "mcap": 547670000.0,
       "pe": null,
       "screens": [
@@ -3923,7 +3912,7 @@
       "industry": null,
       "close": 9.69,
       "chg": -0.0291,
-      "vol": 4241466.0,
+      "vol": 2833651.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3938,7 +3927,7 @@
       "industry": null,
       "close": 4.95,
       "chg": -0.0313,
-      "vol": 8480686.0,
+      "vol": 4680748.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3953,7 +3942,7 @@
       "industry": null,
       "close": 6.54,
       "chg": -0.0342,
-      "vol": 413910.0,
+      "vol": 342479.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -3968,7 +3957,7 @@
       "industry": "Utilities - Renewable",
       "close": 34.61,
       "chg": -0.0359,
-      "vol": 9730686.0,
+      "vol": 8912590.0,
       "mcap": 10480000000.0,
       "pe": null,
       "screens": [
@@ -3983,24 +3972,9 @@
       "industry": "Semiconductor Equipment & Materials",
       "close": 50.7,
       "chg": -0.0369,
-      "vol": 763600.0,
+      "vol": 638926.0,
       "mcap": 1660000000.0,
       "pe": null,
-      "screens": [
-        "doublers"
-      ],
-      "hits": 1
-    },
-    {
-      "ticker": "AXTI",
-      "name": "AXT Inc",
-      "sector": "Technology",
-      "industry": "Semiconductor Equipment & Materials",
-      "close": 35.21,
-      "chg": -0.038,
-      "vol": 3920064.0,
-      "mcap": 2310000000.0,
-      "pe": 77.73,
       "screens": [
         "doublers"
       ],
@@ -4013,7 +3987,7 @@
       "industry": null,
       "close": 8.36,
       "chg": -0.0391,
-      "vol": 1225406.0,
+      "vol": 720685.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -4028,7 +4002,7 @@
       "industry": null,
       "close": 2.59,
       "chg": -0.0407,
-      "vol": 1568571.0,
+      "vol": 442774.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -4043,7 +4017,7 @@
       "industry": null,
       "close": 15.0,
       "chg": -0.0415,
-      "vol": 1307889.0,
+      "vol": 799216.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -4058,7 +4032,7 @@
       "industry": "Semiconductors",
       "close": 47.25,
       "chg": -0.0439,
-      "vol": 687671.0,
+      "vol": 573706.0,
       "mcap": 4300000000.0,
       "pe": null,
       "screens": [
@@ -4073,7 +4047,7 @@
       "industry": null,
       "close": 1.99,
       "chg": -0.0478,
-      "vol": 14942834.0,
+      "vol": 10769368.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -4088,7 +4062,7 @@
       "industry": null,
       "close": 9.68,
       "chg": -0.0482,
-      "vol": 2264639.0,
+      "vol": 1661219.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -4103,7 +4077,7 @@
       "industry": null,
       "close": 5.79,
       "chg": -0.0524,
-      "vol": 2188701.0,
+      "vol": 1674468.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -4118,7 +4092,7 @@
       "industry": null,
       "close": 5.79,
       "chg": -0.0539,
-      "vol": 1666740.0,
+      "vol": 1276358.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -4133,7 +4107,7 @@
       "industry": null,
       "close": 4.58,
       "chg": -0.0557,
-      "vol": 2997097.0,
+      "vol": 2181708.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -4148,7 +4122,7 @@
       "industry": null,
       "close": 3.47,
       "chg": -0.0571,
-      "vol": 25605818.0,
+      "vol": 16467362.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -4163,7 +4137,7 @@
       "industry": null,
       "close": 5.77,
       "chg": -0.0587,
-      "vol": 3591676.0,
+      "vol": 2243924.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -4178,7 +4152,7 @@
       "industry": null,
       "close": 3.47,
       "chg": -0.0596,
-      "vol": 60061547.0,
+      "vol": 44581051.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -4193,7 +4167,7 @@
       "industry": null,
       "close": 8.79,
       "chg": -0.0669,
-      "vol": 802296.0,
+      "vol": 278456.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -4208,7 +4182,7 @@
       "industry": null,
       "close": 3.95,
       "chg": -0.0814,
-      "vol": 3678735.0,
+      "vol": 2276088.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -4223,7 +4197,7 @@
       "industry": null,
       "close": 6.98,
       "chg": -0.1017,
-      "vol": 1339753.0,
+      "vol": 690695.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -4238,7 +4212,7 @@
       "industry": null,
       "close": 8.5,
       "chg": -0.1405,
-      "vol": 10969714.0,
+      "vol": 5736158.0,
       "mcap": null,
       "pe": null,
       "screens": [
@@ -4253,7 +4227,7 @@
       "industry": null,
       "close": 21.23,
       "chg": -0.172,
-      "vol": 1040078.0,
+      "vol": 583979.0,
       "mcap": null,
       "pe": null,
       "screens": [
